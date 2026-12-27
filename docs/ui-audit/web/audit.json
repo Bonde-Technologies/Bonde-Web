@@ -3,7 +3,7 @@
   "website_baseline": "f7070018e699bfa796f69aed9c9a38b78e4a1cbc",
   "branch": "feat/mobile-figma-ui-remediation",
   "mode": "audit_only_no_implementation",
-  "scope": "S01 wishlist/separation, S02 header/navigation/hero and S03 From Request to Done reviewed; remaining web segments pending.",
+  "scope": "S01 wishlist/separation, S02 header/navigation/hero, S03 From Request to Done and S04 More Than a Wallet reviewed; remaining web segments pending.",
   "authority": "checklist.md is the single live checklist; this JSON is a dated evidence snapshot.",
   "live_url": "https://www.usebonde.com/",
   "constraints": [
@@ -14,9 +14,9 @@
     "Finish the segment audits and consolidate the checklist before implementation."
   ],
   "counts": {
-    "open_confirmed_ui_gaps": 17,
-    "open_confirmed_flow_gaps": 6,
-    "open_design_decisions_or_approvals": 5,
+    "open_confirmed_ui_gaps": 22,
+    "open_confirmed_flow_gaps": 7,
+    "open_design_decisions_or_approvals": 6,
     "open_responsive_reviews": 1,
     "approved_exceptions": 4
   },
@@ -497,6 +497,113 @@
         "segments/03-request-to-done/reference/steps-desktop-figma-crop.png",
         "segments/03-request-to-done/reference/steps-mobile-figma-canvas.jpg",
         "src/components/marketing/steps.tsx"
+      ]
+    },
+    {
+      "id": "WEB-034",
+      "segment": "S04 — More Than a Wallet",
+      "kind": "confirmed_ui_gap",
+      "status": "open",
+      "title": "Four feature themes and section copy are replaced by six different cards",
+      "observation": "Figma uses DESIGNED TO DO MORE / More Than a Wallet with four numbered themes: Cards that follows your rules, AI that gets things done, Every naira, accounted for, You’re always in control. Current uses FEATURES / Everything your money needs, in one app plus an added summary and six themes: AI money insights, Virtual cards, Instant transfers, Smart budgets, Bank-grade security, Real-time alerts. The feature count, order, descriptions and emphasis differ. The wording “Cards that follows” is verbatim reference copy; grammar can be resolved in copy sign-off.",
+      "acceptance": "Restore the owning four-theme narrative, labels, order and supporting copy. Reconcile grammar and supported claims in WEB-040 before final text sign-off. Do not remove real product features merely because they are not featured in this marketing section.",
+      "evidence": [
+        "src/components/marketing/feature-grid.tsx",
+        "src/components/marketing/landing-page.tsx",
+        "segments/04-more-than-a-wallet/reference/features-desktop-figma-crop.png",
+        "segments/04-more-than-a-wallet/reference/features-mobile-figma-canvas.jpg"
+      ]
+    },
+    {
+      "id": "WEB-035",
+      "segment": "S04 — More Than a Wallet",
+      "kind": "confirmed_ui_gap",
+      "status": "open",
+      "title": "Asymmetric illustrated panel layout is replaced by a uniform icon grid",
+      "observation": "Figma desktop uses a narrower Cards panel beside a wider AI/phone panel, with Budgeting and Control panels below. Mobile stacks those four panels in the same narrative order, retaining their illustrations. Current has six equal-purpose cards in a three-column grid at1024/1440px, two columns at768px and one column at320/390px. Panel proportions, height hierarchy and internal composition differ.",
+      "acceptance": "Reproduce the owning desktop panel spans and mobile stacking, preserving illustration/text balance and natural height. Reconcile tablet interpolation explicitly and keep compact layouts free of horizontal overflow.",
+      "evidence": [
+        "src/components/marketing/feature-grid.tsx",
+        "segments/04-more-than-a-wallet/responsive-metrics.json",
+        "segments/04-more-than-a-wallet/desktop-figma-vs-current.jpg",
+        "segments/04-more-than-a-wallet/mobile-figma-vs-current.jpg"
+      ]
+    },
+    {
+      "id": "WEB-036",
+      "segment": "S04 — More Than a Wallet",
+      "kind": "confirmed_ui_gap",
+      "status": "open",
+      "title": "Card, phone, spending bar and approval artwork are missing",
+      "observation": "Figma illustrates the four themes with a tilted blue virtual card and rules strip, a large AI phone mockup, an orange Spending Limit progress panel, and an Upcoming Renewal preview with Decline/Approve. Current contains only six small Lucide icons and no image assets inside the feature section.",
+      "acceptance": "Use the owning artwork/compositions with responsive sizing/cropping and appropriate alternative text or decorative semantics. Mock approval buttons, card details and balances remain marketing artwork; do not turn them into real financial controls or populate real account information.",
+      "evidence": [
+        "src/components/marketing/feature-grid.tsx",
+        "segments/04-more-than-a-wallet/reference/features-desktop-figma-crop.png",
+        "segments/04-more-than-a-wallet/reference/features-mobile-figma-canvas.jpg",
+        "segments/04-more-than-a-wallet/responsive-metrics.json"
+      ]
+    },
+    {
+      "id": "WEB-037",
+      "segment": "S04 — More Than a Wallet",
+      "kind": "confirmed_ui_gap",
+      "status": "open",
+      "title": "Heading alignment, typography and feature-label hierarchy differ",
+      "observation": "Figma section heading is left aligned Geist Medium48px/108% desktop and34px/108% mobile, preceded by a small eyebrow with orange dot. Feature panels have orange numbered category labels and larger, lighter-weight titles. Current section heading is centered system sans36px/40px weight600 desktop and30px/36px weight600 mobile; its six cards have compact bold titles and icon badges instead of numbered categories. Shared Geist mapping defect remains WEB-004.",
+      "acceptance": "Match owning section and panel type hierarchy, alignment, colors, category labels and readable wrapping. Cross-reference WEB-004 without duplicating the font root cause; keep the approved wishlist form unchanged. Inspector tracking values -200%/-100% are suspect and require visual reconciliation rather than literal copying.",
+      "evidence": [
+        "src/components/marketing/section.tsx",
+        "src/components/ui/card.tsx",
+        "segments/04-more-than-a-wallet/reference/desktop-heading-inspector.txt",
+        "segments/04-more-than-a-wallet/reference/mobile-heading-inspector.txt",
+        "segments/04-more-than-a-wallet/responsive-metrics.json"
+      ]
+    },
+    {
+      "id": "WEB-038",
+      "segment": "S04 — More Than a Wallet",
+      "kind": "confirmed_ui_gap",
+      "status": "open",
+      "title": "Section spacing, panel surfaces and decorative treatment differ",
+      "observation": "Figma desktop Features inspector is1440×1190, padding104px top/bottom and100px sides, gap48px. Mobile is390×1926.8, side padding16px, gap32px and named spacing-7xl top/bottom tokens. Current section is836px tall at1440px and1640px tall at390px, with96px/64px vertical padding respectively, centered max-w-6xl content and24px grid gaps. Current panels are uniform solid raised cards; reference panels use subtle outlines, textures, richer internal spacing and artwork-led backgrounds. Heights reflect different content and are not independent fixed-height targets.",
+      "acceptance": "Reconcile section/content width, spacing, panel borders/radii, surface contrast, textures and clipping from the owning frames. Resolve named spacing tokens before implementation; retain natural mobile scrolling and avoid hard-coded heights on reflowing text.",
+      "evidence": [
+        "src/components/marketing/section.tsx",
+        "src/components/marketing/feature-grid.tsx",
+        "src/components/ui/card.tsx",
+        "segments/04-more-than-a-wallet/reference/desktop-section-inspector.txt",
+        "segments/04-more-than-a-wallet/reference/mobile-section-inspector.txt",
+        "segments/04-more-than-a-wallet/responsive-metrics.json"
+      ]
+    },
+    {
+      "id": "WEB-039",
+      "segment": "S04 — More Than a Wallet",
+      "kind": "confirmed_flow_gap",
+      "status": "open",
+      "title": "Feature titles are absent from heading navigation",
+      "observation": "All six current feature titles are DIV elements from CardTitle, with no h3 or heading role beneath the section h2. The browser accessibility snapshot presents them as ordinary text rather than navigable feature headings. This is an accessibility improvement identified in the UI/flow review, not a semantic property inferred from the static Figma canvas.",
+      "acceptance": "Give each restored feature panel an appropriate heading beneath the section heading and verify reading order across desktop/mobile. Keep decorative graphics out of duplicate announcements and avoid fake focusable controls in the illustrated renewal preview.",
+      "evidence": [
+        "src/components/ui/card.tsx",
+        "src/components/marketing/feature-grid.tsx",
+        "segments/04-more-than-a-wallet/current/features-dom.txt",
+        "segments/04-more-than-a-wallet/responsive-metrics.json"
+      ]
+    },
+    {
+      "id": "WEB-040",
+      "segment": "S04 — More Than a Wallet",
+      "kind": "design_approval",
+      "status": "open",
+      "title": "Feature claims, copy accuracy and illustrated currencies need reconciliation",
+      "observation": "Figma describes card rules/limits/restrictions, purchase assistance with user approval, monthly/card budgets and pause/manage controls. Current copy adds universal-looking claims such as transfers to any bank in seconds, adaptive budget nudges, end-to-end encryption and every transaction confirmed instantly. This UI audit does not establish provider/security acceptance for those promises. Figma also pairs Every naira wording with dollar amounts in artwork and contains grammar such as Cards that follows your rules.",
+      "acceptance": "Before marketing sign-off, confirm honest wording for supported assisted purchases, card/budget controls, approvals and security/transfer claims; resolve grammar and whether dollar-denominated illustrative amounts under naira copy are intentional. Preserve approval-based assistance rather than inventing automatic retail checkout. Keep provider validation, signing and deployment deferred; no live tests or financial actions are required for this audit.",
+      "evidence": [
+        "src/components/marketing/feature-grid.tsx",
+        "segments/04-more-than-a-wallet/reference/features-desktop-figma-crop.png",
+        "segments/04-more-than-a-wallet/reference/features-mobile-figma-canvas.jpg"
       ]
     }
   ],

@@ -66,8 +66,8 @@
     "AGENTS.md": "e826354eabba00942da892982069f936dbb118e9c8dc094c2e6894d03ca35814"
   },
   "evidence_sha256": {
-    "docs/ui-audit/web/audit.json": "a392b86c8aa584960290953b5ce1bdf09822d43c947b592b7626b8ed07edeace",
-    "docs/ui-audit/web/checklist.md": "432d7fd07c0a719d7d034dcfc0c3bb35a6dbb92e5a1143156b27829c925f878c",
+    "docs/ui-audit/web/audit.json": "793fcbb2d29fe3dd5dff130d82b19698f8f44d1f72eaaed2974f06646158988f",
+    "docs/ui-audit/web/checklist.md": "2cbe46822d5e07cebf59efab904b791337e991b214d9f458b8cc05efa3c25ca6",
     "docs/ui-audit/web/segments/01-wishlist/desktop-metrics.json": "a65b0122618c9bd0299a1d0e4e0ab17f565be8948bb01043d147a7584d8b9ca5",
     "docs/ui-audit/web/segments/01-wishlist/live-observation.json": "57986ac240a736bc8dc2c3e5864cfc9ced863c984859f1f8e336d1e96390fa82",
     "docs/ui-audit/web/segments/01-wishlist/figma-measurements.json": "f697c2d446024d5ad50510da579c0d7b0a6d35420027e3923650ea07515c1bb1",
@@ -85,7 +85,7 @@
     "docs/ui-audit/web/segments/01-wishlist/current/wishlist-320x568.jpg": "fb9e035a946b555e62fd753774164bbcc2384ae20258f1b5f2fefc5011521456",
     "docs/ui-audit/web/segments/01-wishlist/current/live-desktop-1440x1038.jpg": "8019dc9aaaa168a306a32ba3623328f54f4e9495e88a2ddd1b704541375b3178",
     "docs/ui-audit/web/segments/01-wishlist/current/wishlist-1024x768.jpg": "ec18b35ae8c65ee01ee6430d4e4932eec7a470eb212d6baf157288383efdef8e",
-    "docs/ui-audit/web/verify_audit.py": "26bd0e073e933255d3116733962a6d019dbc23fa67c383c6ded4096318efff8c",
+    "docs/ui-audit/web/verify_audit.py": "68fa5a268b385045f470bef0eeb4d8408003d88eed67da5e5eb32ce6b87f8720",
     "docs/ui-audit/web/approvals/2026-12-27-wishlist-form.json": "8e40f02f18adf0cebb3ece96d368b271a2cb26c5a6c11a6f1b47b9b584acdd65",
     "docs/ui-audit/web/segments/02-header-navigation-hero/menu-observation.json": "8768e2d68c8ef6464dbdb71dc6f69abe66dcb99b33428623c14640b90b40a3e5",
     "docs/ui-audit/web/segments/02-header-navigation-hero/index.html": "669d2b9217536ca67768cafe6eb17a24a594fa15e480808ffc50ec1c7caa255d",
@@ -128,7 +128,25 @@
     "docs/ui-audit/web/segments/03-request-to-done/current/steps-dom.txt": "fb99c860b8d67a53afcf547843f4ebe29dfa39f7bf385604e5de056dbdfb7b5a",
     "docs/ui-audit/web/segments/03-request-to-done/current/steps-320x568.jpg": "3cffc246cda36299030fc18928ce513ee3cdc059ddc25fa90f63a6a620ebd2ae",
     "docs/ui-audit/web/segments/03-request-to-done/current/steps-390x844.jpg": "8292aea86eababd056d9ad53fe3255b19a67b3f61963c0fa67cef288c5f95728",
-    "docs/ui-audit/web/segments/03-request-to-done/current/steps-768x1024.jpg": "de0f735e768667ade4aa46c401434c48f769180fcb2b552745b94e93bd9456a6"
+    "docs/ui-audit/web/segments/03-request-to-done/current/steps-768x1024.jpg": "de0f735e768667ade4aa46c401434c48f769180fcb2b552745b94e93bd9456a6",
+    "docs/ui-audit/web/segments/04-more-than-a-wallet/index.html": "e8d45f9a91661d45e99225d087ddba1163cd9b26fb074fb98dd0dc99c6f8246f",
+    "docs/ui-audit/web/segments/04-more-than-a-wallet/mobile-figma-vs-current.jpg": "09e5c90f2f6d03810d83148d3ed49dc8b3ac3680f7c2ce50da36faa47e52ee88",
+    "docs/ui-audit/web/segments/04-more-than-a-wallet/desktop-figma-vs-current.jpg": "742b603ed98c604f6a7f7a2d12a55970180c6872408f51374273f4929e8c1466",
+    "docs/ui-audit/web/segments/04-more-than-a-wallet/responsive-metrics.json": "3fbb4ead5e448a3b54e8426691d1e7f431d331a938e6ecb20d1dff47a8c59ece",
+    "docs/ui-audit/web/segments/04-more-than-a-wallet/figma-and-preview.json": "13b12a048f1de7912771eb61ed0d32c501b13a61d6d5506b617dac6dcdeec21b",
+    "docs/ui-audit/web/segments/04-more-than-a-wallet/reference/mobile-section-fit-inspector.jpg": "559de356f9fe7feb5665e80943aa8fea7d77cd082c4074880e361b0f556be837",
+    "docs/ui-audit/web/segments/04-more-than-a-wallet/reference/mobile-section-inspector.txt": "26b53a69f8ea590025761494325ae8d49b9801703451813a09ff692b31bfa419",
+    "docs/ui-audit/web/segments/04-more-than-a-wallet/reference/mobile-heading-inspector.txt": "97232df38dd8a212ab1599b1271f194ff421e36b09c3df28ae4b8b6357f879b9",
+    "docs/ui-audit/web/segments/04-more-than-a-wallet/reference/features-desktop-figma-crop.png": "11e3a813f6aac0f161b8c4d389e79b6cea25de7e2f5743cababef1296e10e360",
+    "docs/ui-audit/web/segments/04-more-than-a-wallet/reference/desktop-heading-inspector.txt": "9eb39d6e98318d682bb249e8e64603cff2c33927cd76b52e3d3e1106678b0856",
+    "docs/ui-audit/web/segments/04-more-than-a-wallet/reference/desktop-section-inspector.txt": "56c123900641f15bd41ab0d894df9c25e3d81ff8980d85a0a1a2eb457a77c0ed",
+    "docs/ui-audit/web/segments/04-more-than-a-wallet/reference/features-mobile-figma-canvas.jpg": "5c7ce83e5ea2d22871ef39851ff994767cce8bb7f03ef51cb1f65ec6300e4c1e",
+    "docs/ui-audit/web/segments/04-more-than-a-wallet/current/features-320x568.jpg": "7f7789b0606ec921a84b74ba2f918b20b307c9036815b792d9a8ce85980f885f",
+    "docs/ui-audit/web/segments/04-more-than-a-wallet/current/features-768x1024.jpg": "ccfc463f107ccf90fe5735d7c874f7aa2f8d3b7c712c0067df7af6c22d289b83",
+    "docs/ui-audit/web/segments/04-more-than-a-wallet/current/features-390x844.jpg": "9d8f322960f9cbe338a58e562c29b7ef5441af8f2f8985d0cc4ff38d66a48359",
+    "docs/ui-audit/web/segments/04-more-than-a-wallet/current/features-dom.txt": "fb99c860b8d67a53afcf547843f4ebe29dfa39f7bf385604e5de056dbdfb7b5a",
+    "docs/ui-audit/web/segments/04-more-than-a-wallet/current/features-1440x1100.jpg": "29ade694e4d93a2ff3c7cf8780f0fb6c4e10d63261dc0def04127d2ec8570fd6",
+    "docs/ui-audit/web/segments/04-more-than-a-wallet/current/features-1024x768.jpg": "71dd903c78b988519c0e4c1e772d0147bf3100347eed4e8f40d9f6386dadeb05"
   },
   "context_source_sha256": {
     "../Bonde-Backend/src/modules/marketing/marketing.dto.ts": "4542a5272ba01886b45f7421cad54147a78b1146d82d7fc5737f04d214fbdce4",
@@ -138,7 +156,8 @@
   "segments_reviewed": [
     "S01 wishlist and separation",
     "S02 main header/navigation/hero",
-    "S03 From Request to Done"
+    "S03 From Request to Done",
+    "S04 More Than a Wallet"
   ],
   "wishlist_form_approved": "2026-12-27"
 }
