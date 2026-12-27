@@ -3,7 +3,7 @@
   "website_baseline": "f7070018e699bfa796f69aed9c9a38b78e4a1cbc",
   "branch": "feat/mobile-figma-ui-remediation",
   "mode": "audit_only_no_implementation",
-  "scope": "S01 live wishlist + separation/entry boundaries reviewed; main-site segments remain unreviewed.",
+  "scope": "S01 wishlist/separation and S02 main-site header/navigation/hero reviewed; remaining web segments pending.",
   "authority": "checklist.md is the single live checklist; this JSON is a dated evidence snapshot.",
   "live_url": "https://www.usebonde.com/",
   "constraints": [
@@ -14,15 +14,16 @@
     "Finish the segment audits and consolidate the checklist before implementation."
   ],
   "counts": {
-    "confirmed_ui_gaps": 7,
-    "confirmed_flow_gaps": 3,
-    "design_decisions_or_approvals": 3,
-    "responsive_reviews": 1
+    "open_confirmed_ui_gaps": 12,
+    "open_confirmed_flow_gaps": 5,
+    "open_design_decisions_or_approvals": 4,
+    "open_responsive_reviews": 1,
+    "approved_exceptions": 4
   },
   "findings": [
     {
       "id": "WEB-001",
-      "segment": "S01 \u2014 Live wishlist and signup entry",
+      "segment": "S01 — Live wishlist and signup entry",
       "kind": "confirmed_flow_gap",
       "status": "open",
       "title": "Wishlist/main-site separation is not implemented independently",
@@ -37,7 +38,7 @@
     },
     {
       "id": "WEB-002",
-      "segment": "S01 \u2014 Live wishlist and signup entry",
+      "segment": "S01 — Live wishlist and signup entry",
       "kind": "confirmed_flow_gap",
       "status": "open",
       "title": "Wishlist SEO still advertises main-site routes",
@@ -50,7 +51,7 @@
     },
     {
       "id": "WEB-003",
-      "segment": "S01 \u2014 Live wishlist and signup entry",
+      "segment": "S01 — Live wishlist and signup entry",
       "kind": "confirmed_flow_gap",
       "status": "open",
       "title": "Join-wishlist CTA fragment has no destination",
@@ -64,12 +65,12 @@
     },
     {
       "id": "WEB-004",
-      "segment": "S01 \u2014 Live wishlist and signup entry",
+      "segment": "S01 — Live wishlist and signup entry",
       "kind": "confirmed_ui_gap",
       "status": "open",
       "title": "Geist loads but the page renders the system font",
       "observation": "Live www.usebonde.com and the local preview both expose --font-geist-sans, but computed h1/body controls use the system font stack. globals.css does not bind the Tailwind sans token to the loaded Geist variable. Figma specifies Geist.",
-      "acceptance": "Wire the intended font token and verify computed type and wrapping across the site, preserving required glyph fallback.",
+      "acceptance": "Wire the intended font token and verify computed type and wrapping across the site, preserving required glyph fallback. Preserve the explicitly approved wishlist form appearance; scope shared font work so it does not silently restyle approved controls.",
       "evidence": [
         "src/app/layout.tsx:14",
         "src/app/globals.css:55",
@@ -79,11 +80,11 @@
     },
     {
       "id": "WEB-005",
-      "segment": "S01 \u2014 Live wishlist and signup entry",
+      "segment": "S01 — Live wishlist and signup entry",
       "kind": "confirmed_ui_gap",
       "status": "open",
       "title": "Hero title size, weight and width differ",
-      "observation": "At 1440\u00d71038, live/local h1 is 72px/800 with 79.2px line-height in an 896px-wide box, wrapping to three lines. Figma is Geist 64px/700, 80px line-height, 1024px wide and two lines.",
+      "observation": "At 1440×1038, live/local h1 is 72px/800 with 79.2px line-height in an 896px-wide box, wrapping to three lines. Figma is Geist 64px/700, 80px line-height, 1024px wide and two lines.",
       "acceptance": "Match the measured owning desktop title and recheck responsive wrapping after font correction.",
       "evidence": [
         "segments/01-wishlist/figma-measurements.json",
@@ -93,7 +94,7 @@
     },
     {
       "id": "WEB-006",
-      "segment": "S01 \u2014 Live wishlist and signup entry",
+      "segment": "S01 — Live wishlist and signup entry",
       "kind": "confirmed_ui_gap",
       "status": "open",
       "title": "Supporting copy is narrower, smaller and darker",
@@ -108,55 +109,58 @@
     },
     {
       "id": "WEB-007",
-      "segment": "S01 \u2014 Live wishlist and signup entry",
+      "segment": "S01 — Live wishlist and signup entry",
       "kind": "design_api_decision",
-      "status": "open",
+      "status": "approved_exception",
       "title": "Email-only design versus four required signup fields",
       "observation": "Figma shows one email field. The current live page requires first name, last name, email and phone. The backend JoinWaitlistDto also requires all four, so removing three inputs from the UI alone would break signup.",
-      "acceptance": "After the full audit, settle email-only collection with a compatible backend contract or approve a designed progressive/details flow. Preserve real signup requirements until that decision is implemented.",
+      "acceptance": "Approved as-is by the user on 2026-12-27; retain existing form. Approval concerns UI/collection design only, not live provider/email validation.",
       "evidence": [
         "src/components/waitlist/waitlist-form.tsx:38",
         "../Bonde-Backend/src/modules/marketing/marketing.dto.ts:13",
         "../Bonde-Backend/src/modules/marketing/marketing.service.ts:42",
         "segments/01-wishlist/reference/wishlist-desktop-figma-2x.png"
-      ]
+      ],
+      "approval": "approvals/2026-12-27-wishlist-form.json"
     },
     {
       "id": "WEB-008",
-      "segment": "S01 \u2014 Live wishlist and signup entry",
+      "segment": "S01 — Live wishlist and signup entry",
       "kind": "confirmed_ui_gap",
-      "status": "open",
+      "status": "approved_exception",
       "title": "Primary action geometry and label differ",
-      "observation": "Figma action is 418\u00d756px, radius 28px, Geist 16px/600. Current action is 420\u00d752px, radius 14px and a 14px/600 system-font label.",
-      "acceptance": "Match the action tokens at the design viewport and retain text growth, disabled/loading feedback and usable tap/focus targets.",
+      "observation": "Figma action is 418×56px, radius 28px, Geist 16px/600. Current action is 420×52px, radius 14px and a 14px/600 system-font label.",
+      "acceptance": "Approved as-is by the user on 2026-12-27; retain existing form. Approval concerns UI/collection design only, not live provider/email validation.",
       "evidence": [
         "segments/01-wishlist/figma-measurements.json",
         "segments/01-wishlist/desktop-metrics.json",
         "src/components/waitlist/waitlist-form.tsx:227"
-      ]
+      ],
+      "approval": "approvals/2026-12-27-wishlist-form.json"
     },
     {
       "id": "WEB-009",
-      "segment": "S01 \u2014 Live wishlist and signup entry",
+      "segment": "S01 — Live wishlist and signup entry",
       "kind": "confirmed_ui_gap",
-      "status": "open",
+      "status": "approved_exception",
       "title": "Email field treatment differs from the pill design",
-      "observation": "The Figma email field is 418\u00d756px and pill-shaped with its mail icon/placeholder. Current fields are 54px high with 14px corners, dark rectangular treatment and visible labels. Field-count requirements are tracked separately in WEB-007.",
-      "acceptance": "Match the owning field surface, icon alignment and geometry for whichever signup flow is approved; retain accessible labels and validation relationships.",
+      "observation": "The Figma email field is 418×56px and pill-shaped with its mail icon/placeholder. Current fields are 54px high with 14px corners, dark rectangular treatment and visible labels. Field-count requirements are tracked separately in WEB-007.",
+      "acceptance": "Approved as-is by the user on 2026-12-27; retain existing form. Approval concerns UI/collection design only, not live provider/email validation.",
       "evidence": [
         "segments/01-wishlist/figma-measurements.json",
         "segments/01-wishlist/desktop-metrics.json",
         "src/components/waitlist/waitlist-form.tsx:208"
-      ]
+      ],
+      "approval": "approvals/2026-12-27-wishlist-form.json"
     },
     {
       "id": "WEB-010",
-      "segment": "S01 \u2014 Live wishlist and signup entry",
+      "segment": "S01 — Live wishlist and signup entry",
       "kind": "confirmed_ui_gap",
       "status": "open",
-      "title": "Wishlist accent uses a different orange",
-      "observation": "Figma action fill is #FF4B00. The wishlist uses a separate #FF5722 accent for its submit/social controls.",
-      "acceptance": "Use the owning Figma tokens for each wishlist surface/state; preserve the actual backdrop artwork rather than replacing every orange in the artwork.",
+      "title": "Surrounding wishlist accents differ; approved form excluded",
+      "observation": "Non-form wishlist accents/social treatment use #FF5722 rather than the owning Figma orange. The form and its submit color are now approved as-is.",
+      "acceptance": "Reconcile only surrounding page/social accents to Figma. Preserve the approved form and original artwork.",
       "evidence": [
         "src/app/globals.css:91",
         "segments/01-wishlist/figma-measurements.json"
@@ -164,12 +168,12 @@
     },
     {
       "id": "WEB-011",
-      "segment": "S01 \u2014 Live wishlist and signup entry",
+      "segment": "S01 — Live wishlist and signup entry",
       "kind": "confirmed_ui_gap",
       "status": "open",
-      "title": "Desktop composition and footer no longer fit the reference frame",
-      "observation": "The 1440\u00d71038 live viewport produces a 1221px-tall page. The logo/hero positions, expanded form footprint, backdrop crop, social size/position and footer rhythm visibly differ from the 1038px Figma frame. Vertical scrolling on small phones alone is not classified as a defect.",
-      "acceptance": "Restore the measured desktop composition after the font/form decision, then preserve natural scrolling and reflow on short/mobile screens.",
+      "title": "Wishlist surrounding composition differs; expanded form is approved",
+      "observation": "Logo/hero placement, backdrop crop, social positioning and footer rhythm differ. The four-field form footprint and resulting additional document height are approved consequences, not defects.",
+      "acceptance": "Reconcile surrounding composition while keeping the approved form unchanged. Do not force the expanded form into the email-only 1038px frame or remove natural scrolling.",
       "evidence": [
         "segments/01-wishlist/wishlist-figma-vs-live.jpg",
         "segments/01-wishlist/desktop-metrics.json",
@@ -178,12 +182,12 @@
     },
     {
       "id": "WEB-012",
-      "segment": "S01 \u2014 Live wishlist and signup entry",
+      "segment": "S01 — Live wishlist and signup entry",
       "kind": "design_approval",
       "status": "open",
-      "title": "Extra legal/contact links and signup reassurance copy",
-      "observation": "Current wishlist adds Privacy, Terms, Contact and a no-spam/unsubscribe statement beyond the reference frame. Required legal accessibility and mobile legal links must remain supported through separation.",
-      "acceptance": "Approve their visual placement and wording as deliberate extensions, or provide an updated frame. Keep legal destinations available.",
+      "title": "Extra legal/contact footer placement needs review",
+      "observation": "Privacy, Terms and Contact footer links extend the reference. Signup reassurance copy inside the existing form is now approved.",
+      "acceptance": "Reconcile/approve footer placement while keeping legal destinations available. Retain approved form reassurance copy.",
       "evidence": [
         "src/components/waitlist/waitlist-page.tsx:111",
         "src/components/waitlist/waitlist-form.tsx:254",
@@ -192,32 +196,204 @@
     },
     {
       "id": "WEB-013",
-      "segment": "S01 \u2014 Live wishlist and signup entry",
+      "segment": "S01 — Live wishlist and signup entry",
       "kind": "design_approval",
-      "status": "open",
+      "status": "approved_exception",
       "title": "Web success, duplicate and error feedback need a reference/approval",
-      "observation": "The form implements an inline success/duplicate card and error/loading states. The Figma \u201cThank you for joining the waitlist\u201d selection is an email template, not evidence for a missing web modal. The matching backend confirmation template and mail call exist in source. Successful signup, email delivery and server-error states were not executed.",
-      "acceptance": "Review/approve the actual website feedback states and reconcile the confirmation email separately. Do not invent a missing modal or claim email delivery passed.",
+      "observation": "The form implements an inline success/duplicate card and error/loading states. The Figma “Thank you for joining the waitlist” selection is an email template, not evidence for a missing web modal. The matching backend confirmation template and mail call exist in source. Successful signup, email delivery and server-error states were not executed.",
+      "acceptance": "Approved as-is by the user on 2026-12-27; retain existing form. Approval concerns UI/collection design only, not live provider/email validation.",
       "evidence": [
         "src/components/waitlist/waitlist-form.tsx:112",
         "../Bonde-Backend/src/common/mail/templates/waitlist-confirmation.ts",
         "../Bonde-Backend/src/modules/marketing/marketing.service.ts:42",
         "segments/01-wishlist/reference/welcome-email-inspector.jpg"
-      ]
+      ],
+      "approval": "approvals/2026-12-27-wishlist-form.json"
     },
     {
       "id": "WEB-014",
-      "segment": "S01 \u2014 Live wishlist and signup entry",
+      "segment": "S01 — Live wishlist and signup entry",
       "kind": "responsive_review",
       "status": "open",
       "title": "Responsive wishlist variants need explicit design reconciliation",
-      "observation": "Verified widths 320, 390, 768 and 1024px show no horizontal document overflow. Narrow h1 is 24px, tablet 60px, desktop 72px; the extra fields create long vertical pages. The two located wishlist hero frames are desktop 1440\u00d71038; no dedicated small-screen wishlist frame was identified in this scoped search.",
-      "acceptance": "After desktop corrections and the remaining Figma inventory, review compact/mobile/tablet and large-text/keyboard behavior against any dedicated frames or approve the adaptation.",
+      "observation": "Verified widths 320, 390, 768 and 1024px show no horizontal document overflow. Narrow h1 is 24px, tablet 60px, desktop 72px; the extra fields create long vertical pages. The two located wishlist hero frames are desktop 1440×1038; no dedicated small-screen wishlist frame was identified in this scoped search. Current form reflow is included in the user approval; surrounding page/type responsiveness remains to reconcile.",
+      "acceptance": "Review only remaining surrounding page/type adaptations and keyboard/large-text behavior. Keep approved form layout and natural vertical scrolling.",
       "evidence": [
         "segments/01-wishlist/responsive-metrics.json",
         "segments/01-wishlist/current/wishlist-320x568.jpg",
         "segments/01-wishlist/current/wishlist-390x844.jpg",
         "segments/01-wishlist/current/wishlist-768x1024.jpg"
+      ]
+    },
+    {
+      "id": "WEB-015",
+      "segment": "S02 — Main website header/navigation and hero",
+      "kind": "confirmed_ui_gap",
+      "status": "open",
+      "title": "Header shell, placement and control styling differ",
+      "observation": "Figma has an inset rounded glass header inside the hero, orange logo, centered navigation and a large orange pill action; mobile uses a rounded shell and orange pill hamburger. Current header is a full-width sticky 65px bar, with a smaller rounded-rectangle action and a plain 32px mobile icon.",
+      "acceptance": "Reproduce the owning desktop and mobile header shells, spacing, action and menu treatment; preserve accessible navigation and an explicit responsive breakpoint. Sticky behavior itself is not disproved by a static frame.",
+      "evidence": [
+        "src/components/layout/site-header.tsx",
+        "segments/02-header-navigation-hero/reference/header-hero-desktop-figma.png",
+        "segments/02-header-navigation-hero/reference/header-hero-mobile-figma-2x.png"
+      ]
+    },
+    {
+      "id": "WEB-016",
+      "segment": "S02 — Main website header/navigation and hero",
+      "kind": "confirmed_flow_gap",
+      "status": "open",
+      "title": "Primary navigation and FAQ destination are absent",
+      "observation": "Figma desktop has “How it works”, “features”, “FAQ”. Current desktop has no section links; expanded mobile navigation has only Get started. Existing features/how-it-works IDs are present; no faq ID/FAQ section exists in the current landing page.",
+      "acceptance": "Restore appropriate section navigation on desktop and mobile, create the intended FAQ target during its segment, and verify scroll/focus/active behavior. Preserve the live wishlist boundary; do not expose main-site links there.",
+      "evidence": [
+        "src/components/layout/site-header.tsx",
+        "src/components/marketing/landing-page.tsx",
+        "segments/02-header-navigation-hero/responsive-metrics.json",
+        "segments/02-header-navigation-hero/menu-observation.json"
+      ]
+    },
+    {
+      "id": "WEB-017",
+      "segment": "S02 — Main website header/navigation and hero",
+      "kind": "confirmed_ui_gap",
+      "status": "open",
+      "title": "Hero headline, supporting copy and introduction badge differ",
+      "observation": "Figma says “The AI Wallet / Protects Your Money” with the “Meet BONDE / A smarter way to manage your money” desktop badge and copy “Let AI handle your finances, make secure payments, and manage your spending, while you stay in control of every decision”. Current title is “Your money, with an AI that actually gets you.”, badge “AI-powered money, finally” and different supporting copy. Mobile Figma omits the desktop introduction badge; current mobile retains its badge.",
+      "acceptance": "Match the owning desktop/mobile wording, badge composition and visibility; keep claims consistent with supported product flows.",
+      "evidence": [
+        "src/components/marketing/hero.tsx",
+        "src/config/site.ts",
+        "segments/02-header-navigation-hero/reference/header-hero-desktop-figma.png",
+        "segments/02-header-navigation-hero/reference/header-hero-mobile-figma-2x.png"
+      ]
+    },
+    {
+      "id": "WEB-018",
+      "segment": "S02 — Main website header/navigation and hero",
+      "kind": "confirmed_ui_gap",
+      "status": "open",
+      "title": "Hero typography, alignment and color hierarchy differ",
+      "observation": "Desktop Figma first title line is Geist Regular 72px/100px, centered, with a peach second line. Mobile title is Geist Regular 42px and 110% leading. Current desktop h1 is system sans 60px/60px weight600 in a 512px-wide left column; mobile is 36px/40px weight600, left aligned and white. Shared Geist mapping defect remains WEB-004, not a second root-cause fix.",
+      "acceptance": "Restore measured title hierarchy, centering and supporting type across reference viewports while retaining natural compact reflow. Cross-reference WEB-004 and isolate the approved wishlist form. Do not copy the suspicious mobile inspector -130% tracking literally without visual reconciliation.",
+      "evidence": [
+        "segments/02-header-navigation-hero/responsive-metrics.json",
+        "segments/02-header-navigation-hero/reference/heading-inspector.txt",
+        "segments/02-header-navigation-hero/reference/mobile-heading-inspector.txt"
+      ]
+    },
+    {
+      "id": "WEB-019",
+      "segment": "S02 — Main website header/navigation and hero",
+      "kind": "confirmed_ui_gap",
+      "status": "open",
+      "title": "Hero layout and vertical composition differ",
+      "observation": "Figma centers introduction, headline, supporting copy and store actions above overlapping phone artwork. Current lg layout is two columns with left text and a right card, and becomes a long left-aligned stack below lg. At 1440px current next section starts around 716px; Figma hero occupies roughly the first 1022px of the exported landing page.",
+      "acceptance": "Match centered desktop/mobile composition, spacing, hero bounds and artwork crop; use dedicated mobile frame as the reference and preserve scrolling on short devices. Approximate hero bounds come from the exported image, not a measured inspector token.",
+      "evidence": [
+        "src/components/marketing/hero.tsx",
+        "segments/02-header-navigation-hero/desktop-figma-vs-current.jpg",
+        "segments/02-header-navigation-hero/mobile-figma-vs-current.jpg"
+      ]
+    },
+    {
+      "id": "WEB-020",
+      "segment": "S02 — Main website header/navigation and hero",
+      "kind": "confirmed_ui_gap",
+      "status": "open",
+      "title": "Generic wallet panel replaces Figma app artwork",
+      "observation": "Figma uses three overlapping app phone mockups plus a card, showing Home, AI and wallet/card UI. Current ProductPreview is a single generic balance/transaction panel with unrelated layout. This is decorative marketing artwork, not a requirement to connect real financial data.",
+      "acceptance": "Use the owning Figma assets/composition with responsive sizing, legible cropping and appropriate decorative accessibility. Retain approved assets rather than reconstructing sample account/card details as functional UI.",
+      "evidence": [
+        "src/components/marketing/product-preview.tsx",
+        "segments/02-header-navigation-hero/reference/header-hero-desktop-figma.png",
+        "segments/02-header-navigation-hero/reference/header-hero-mobile-figma-2x.png"
+      ]
+    },
+    {
+      "id": "WEB-021",
+      "segment": "S02 — Main website header/navigation and hero",
+      "kind": "confirmed_ui_gap",
+      "status": "open",
+      "title": "Hero backdrop and surfaces differ",
+      "observation": "Figma uses a rounded dark hero panel with a warm textured orange glow behind the phones, fine vertical lines and subtle speckling. Current uses a square-edged section with a generic CSS grid and broad top glow on the page background.",
+      "acceptance": "Match owning backdrop, inset corners, glow placement and layering at desktop and mobile without introducing overflow or obstructing text.",
+      "evidence": [
+        "src/components/marketing/hero.tsx",
+        "src/app/globals.css",
+        "segments/02-header-navigation-hero/desktop-figma-vs-current.jpg"
+      ]
+    },
+    {
+      "id": "WEB-022",
+      "segment": "S02 — Main website header/navigation and hero",
+      "kind": "confirmed_ui_gap",
+      "status": "open",
+      "title": "Main-site action palette and geometry differ",
+      "observation": "Current header/hero actions use the shared muted primary token (dark oklch(0.68 0.14 36.57)) and compact rounded rectangles. Figma uses a vivid orange pill header action; hero store actions use store-specific black badges. Current fallback actions add Get started/See features below the copy. Store availability/destination is tracked separately from appearance in WEB-024/026.",
+      "acceptance": "Match main-site control tokens, dimensions, labels and placement for the agreed pre-release CTA treatment. Keep approved wishlist controls unchanged.",
+      "evidence": [
+        "src/app/globals.css",
+        "src/components/ui/button.tsx",
+        "src/components/marketing/hero.tsx",
+        "segments/02-header-navigation-hero/reference/header-hero-desktop-figma.png"
+      ]
+    },
+    {
+      "id": "WEB-023",
+      "segment": "S02 — Main website header/navigation and hero",
+      "kind": "confirmed_flow_gap",
+      "status": "open",
+      "title": "Mobile disclosure does not dismiss with Escape",
+      "observation": "At 390px the menu opens and exposes its Get started link; Escape leaves Close menu and aria-expanded=true. Source has only click toggling and CTA-click dismissal; no Escape handler. This is an interaction improvement, not a claim of a Figma-specified animation or modal requirement.",
+      "acceptance": "When implementing navigation, support Escape to dismiss and restore focus to the menu button; verify button toggle, keyboard traversal, CTA handoff and state after responsive breakpoint changes.",
+      "evidence": [
+        "segments/02-header-navigation-hero/menu-observation.json",
+        "src/components/layout/site-header.tsx"
+      ]
+    },
+    {
+      "id": "WEB-024",
+      "segment": "S02 — Main website header/navigation and hero",
+      "kind": "design_approval",
+      "status": "open",
+      "title": "Get started destination needs pre-release intent",
+      "observation": "Current header and hero Get started both reach /contact, which renders the general Let’s talk name/email/message form. Figma shows a Get started header action and store-led hero, but a working prototype destination was not established in this audit. Contact may be a deliberate temporary handoff; it is not account creation.",
+      "acceptance": "Choose an explicit honest pre-release destination/label after the audit, normally the separate live wishlist if that is the intended acquisition flow. Do not silently promise account creation or publish the main site.",
+      "evidence": [
+        "segments/02-header-navigation-hero/contact-handoff.txt",
+        "segments/02-header-navigation-hero/current/get-started-contact.jpg",
+        "src/components/layout/site-header.tsx"
+      ]
+    },
+    {
+      "id": "WEB-025",
+      "segment": "S02 — Main website header/navigation and hero",
+      "kind": "design_approval",
+      "status": "open",
+      "title": "Theme selector and light/system variants are app-only adaptations",
+      "observation": "Current main header adds a light/dark/system theme menu. Located Figma desktop/mobile header references show the dark design without a theme selector. No light-mode marketing design was established by this segment.",
+      "acceptance": "Approve retaining a designed theme control and light/system adaptations, or keep the main marketing treatment aligned to the dark reference. Wishlist form approval does not approve unrelated main-site states.",
+      "evidence": [
+        "src/components/theme/theme-toggle.tsx",
+        "src/components/layout/site-header.tsx",
+        "segments/02-header-navigation-hero/reference/header-hero-desktop-figma.png"
+      ]
+    },
+    {
+      "id": "WEB-026",
+      "segment": "S02 — Main website header/navigation and hero",
+      "kind": "design_approval",
+      "status": "open",
+      "title": "Store badges and release destinations remain deferred",
+      "observation": "Figma hero has Google Play and App Store badges on desktop/mobile. Current StoreButtons returns null with empty URLs (as observed in this no-secret isolated preview); even configured buttons use generic download icons rather than branded badges. Production store URL availability was not inspected, and no store release is authorized.",
+      "acceptance": "Before eventual launch, supply verified store destinations and owning badge artwork. For pre-release review agree a clear unavailable/coming-soon or wishlist treatment; do not fabricate links or require signing/deployment now.",
+      "evidence": [
+        "src/components/marketing/store-buttons.tsx",
+        "src/config/site.ts",
+        "segments/02-header-navigation-hero/responsive-metrics.json",
+        "segments/02-header-navigation-hero/reference/header-hero-mobile-figma-2x.png"
       ]
     }
   ],
@@ -228,5 +404,23 @@
     "Local privacy navigation and main /features route observed; shared legal header already returns to wishlist and does not expose a full marketing navigation menu.",
     "No horizontal document overflow at four confirmed responsive sizes.",
     "A viewport attempt targeting a non-current preview did not apply. Incorrect preliminary captures/metrics were replaced; final responsive records verify actual width/height before saving."
+  ],
+  "approvals": [
+    {
+      "date": "2026-12-27",
+      "quote": "For the wishlist, we want to keep the current form as it is, that's an approved change",
+      "scope": "Keep current first name, last name, email and phone form, its existing field/button appearance, reassurance copy, validation/loading/success/duplicate/error treatment and responsive reflow. UI approval does not certify successful signup or email delivery. Surrounding page, footer and main-site separation are not blanket-approved.",
+      "closed_ids": [
+        "WEB-007",
+        "WEB-008",
+        "WEB-009",
+        "WEB-013"
+      ],
+      "constraints": [
+        "Wishlist remains live at www.usebonde.com; main site stays separate.",
+        "No UI/flow changes during this audit.",
+        "Mobile signing and deployment deferred."
+      ]
+    }
   ]
 }

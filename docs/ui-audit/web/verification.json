@@ -66,8 +66,8 @@
     "AGENTS.md": "e826354eabba00942da892982069f936dbb118e9c8dc094c2e6894d03ca35814"
   },
   "evidence_sha256": {
-    "docs/ui-audit/web/audit.json": "f26e75e9f075a5cdd07f50946785b78e43afb5d7fd9e0f42f60b06aa3d51360a",
-    "docs/ui-audit/web/checklist.md": "cc5177d100a138a3f84cf1fee93c8be23bb871e0e9534eca2299549071077f34",
+    "docs/ui-audit/web/audit.json": "10fc5bf73e3f710046904f9e19681dabecb49d399c9b961e9911cc837eff2f9b",
+    "docs/ui-audit/web/checklist.md": "f3aa7f486827883d4b99ad3810e5288a4e9589b841410dbf566ff9265d410270",
     "docs/ui-audit/web/segments/01-wishlist/desktop-metrics.json": "a65b0122618c9bd0299a1d0e4e0ab17f565be8948bb01043d147a7584d8b9ca5",
     "docs/ui-audit/web/segments/01-wishlist/live-observation.json": "57986ac240a736bc8dc2c3e5864cfc9ced863c984859f1f8e336d1e96390fa82",
     "docs/ui-audit/web/segments/01-wishlist/figma-measurements.json": "f697c2d446024d5ad50510da579c0d7b0a6d35420027e3923650ea07515c1bb1",
@@ -85,11 +85,39 @@
     "docs/ui-audit/web/segments/01-wishlist/current/wishlist-320x568.jpg": "fb9e035a946b555e62fd753774164bbcc2384ae20258f1b5f2fefc5011521456",
     "docs/ui-audit/web/segments/01-wishlist/current/live-desktop-1440x1038.jpg": "8019dc9aaaa168a306a32ba3623328f54f4e9495e88a2ddd1b704541375b3178",
     "docs/ui-audit/web/segments/01-wishlist/current/wishlist-1024x768.jpg": "ec18b35ae8c65ee01ee6430d4e4932eec7a470eb212d6baf157288383efdef8e",
-    "docs/ui-audit/web/verify_audit.py": "04bae16624738570ebd7ea4d3760285e48f3e49b7abcabbef0d849a9a58d7c3d"
+    "docs/ui-audit/web/verify_audit.py": "00cab18a311f85156ca4c5eec6c6a9986c9d213a8904808ba71b470870dd2873",
+    "docs/ui-audit/web/approvals/2026-12-27-wishlist-form.json": "8e40f02f18adf0cebb3ece96d368b271a2cb26c5a6c11a6f1b47b9b584acdd65",
+    "docs/ui-audit/web/segments/02-header-navigation-hero/menu-observation.json": "8768e2d68c8ef6464dbdb71dc6f69abe66dcb99b33428623c14640b90b40a3e5",
+    "docs/ui-audit/web/segments/02-header-navigation-hero/index.html": "669d2b9217536ca67768cafe6eb17a24a594fa15e480808ffc50ec1c7caa255d",
+    "docs/ui-audit/web/segments/02-header-navigation-hero/contact-handoff.txt": "cebe60b212ccd65fd3396fca004cece26400a70f088c7033c93ebd8c03340431",
+    "docs/ui-audit/web/segments/02-header-navigation-hero/mobile-figma-vs-current.jpg": "98adc87c42114de947c17ebaac004bac5e5eba05040d85fd4e5b4f9d00e2dff9",
+    "docs/ui-audit/web/segments/02-header-navigation-hero/desktop-figma-vs-current.jpg": "e178119b945bd2a7618a56b5f48fd4b584a4ba4efe7dfdf95ee57ccf3bf505cf",
+    "docs/ui-audit/web/segments/02-header-navigation-hero/responsive-metrics.json": "e3e87661ee95c654bfc2121929a3122757f6e64ec13d7a6ad34d86b053fd23a9",
+    "docs/ui-audit/web/segments/02-header-navigation-hero/figma-and-preview.json": "cd5aab4859ea96e9e5a272be69f1f9e1d467d86cd3939e266030d936ff747431",
+    "docs/ui-audit/web/segments/02-header-navigation-hero/reference/mobile-heading-inspector.txt": "2f62314b20b5d7189c1e5828c88a300b70073886269400a7267a78fe073c153f",
+    "docs/ui-audit/web/segments/02-header-navigation-hero/reference/mobile-hero-inspector.txt": "2694ddec34be1b0aeb5b69bd2eb867aa2e8e8e6c47c1e21d98ae0fda67bec44e",
+    "docs/ui-audit/web/segments/02-header-navigation-hero/reference/heading-inspector.txt": "40fa54dc660d63e3ca1161766d111d478130815438e030f1ea5b073e52563108",
+    "docs/ui-audit/web/segments/02-header-navigation-hero/reference/header-hero-mobile-figma-2x.png": "dcb15d79f5786355f64865860c41933b180cebaf1141c06042ef24f168c05cd1",
+    "docs/ui-audit/web/segments/02-header-navigation-hero/reference/heading-inspector.jpg": "9d895abda57763e8c4de2d7ff85f6fbfb9736a3802dd9140f8dd817213723692",
+    "docs/ui-audit/web/segments/02-header-navigation-hero/reference/landing-desktop-figma.png": "941b530523a799008ed653002a5614d1b151e03049ff663e2c71ac774262257b",
+    "docs/ui-audit/web/segments/02-header-navigation-hero/reference/mobile-heading-inspector.jpg": "74d50b4c08f6848339c7d35c6937b5f278828bd191f35703794ef579ddd7423c",
+    "docs/ui-audit/web/segments/02-header-navigation-hero/reference/header-hero-desktop-figma.png": "e18b018661e3243fe3089be021c101fac7afe197da4922ba6b357f7a67a68adc",
+    "docs/ui-audit/web/segments/02-header-navigation-hero/current/header-hero-1024x768.jpg": "f8ca9b34c004879ad3210b028f00d3db2cb3e584d32f34290d3b7857e653dc8f",
+    "docs/ui-audit/web/segments/02-header-navigation-hero/current/get-started-contact.jpg": "866a0c048f7bc24486ab62f2e098bd09106c5a340288784b90862abe2a1f2123",
+    "docs/ui-audit/web/segments/02-header-navigation-hero/current/header-hero-768x1024.jpg": "fe714408f93a314befd24ce962419bd292f7490140610e7ef807085273e01403",
+    "docs/ui-audit/web/segments/02-header-navigation-hero/current/header-hero-1440x1100.jpg": "71992d5eecf54ce453d84ab2f9c4537025f8a611a158c742996eed3034040523",
+    "docs/ui-audit/web/segments/02-header-navigation-hero/current/header-hero-320x568.jpg": "b158bb14d9524dd3fde18a6648d60e8f954e1dd79267e533e78fcff8bb02604e",
+    "docs/ui-audit/web/segments/02-header-navigation-hero/current/header-hero-390x844.jpg": "7f340fe9d10fa55397c377c8a4f6e2912bbda2da5f52ea087cfe8e4e95a4c0b9",
+    "docs/ui-audit/web/segments/02-header-navigation-hero/current/mobile-menu-open.jpg": "5b170a8ee63b9e858845f3b5183762f10ad157fbbe4f3b174216a381d7cfa69f"
   },
   "context_source_sha256": {
     "../Bonde-Backend/src/modules/marketing/marketing.dto.ts": "4542a5272ba01886b45f7421cad54147a78b1146d82d7fc5737f04d214fbdce4",
     "../Bonde-Backend/src/modules/marketing/marketing.service.ts": "63d4ead3fef1b3fba8d979d52fb404533821667ad86b84265649d73a99763cc4",
     "../Bonde-Backend/src/common/mail/templates/waitlist-confirmation.ts": "542569f28f4b0b936f4a019d1fcb6233b560dcbea3d7046428259a5b5e3f055d"
-  }
+  },
+  "segments_reviewed": [
+    "S01 wishlist and separation",
+    "S02 main header/navigation/hero"
+  ],
+  "wishlist_form_approved": "2026-12-27"
 }

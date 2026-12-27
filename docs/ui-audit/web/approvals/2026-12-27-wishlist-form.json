@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-27",
+  "quote": "For the wishlist, we want to keep the current form as it is, that's an approved change",
+  "scope": "Keep current first name, last name, email and phone form, its existing field/button appearance, reassurance copy, validation/loading/success/duplicate/error treatment and responsive reflow. UI approval does not certify successful signup or email delivery. Surrounding page, footer and main-site separation are not blanket-approved.",
+  "closed_ids": [
+    "WEB-007",
+    "WEB-008",
+    "WEB-009",
+    "WEB-013"
+  ],
+  "constraints": [
+    "Wishlist remains live at www.usebonde.com; main site stays separate.",
+    "No UI/flow changes during this audit.",
+    "Mobile signing and deployment deferred."
+  ]
+}

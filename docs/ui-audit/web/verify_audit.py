@@ -1,4 +1,4 @@
-"""Read-only checks for the initial segmented web audit and source/evidence boundaries."""
+"""Read-only checks for the segmented web audit and source/evidence boundaries."""
 import hashlib
 import json
 import re
@@ -14,18 +14,31 @@ assert not subprocess.check_output(['git', 'diff', proof['baseline'], '--', 'src
 assert subprocess.check_output(['git', '-C', '../Bonde-Mobile', 'rev-parse', '--short=8', 'HEAD'], cwd=ROOT, text=True).strip() == proof['mobile_commit']
 assert not subprocess.check_output(['git', '-C', '../Bonde-Mobile', 'status', '--porcelain'], cwd=ROOT)
 audit = json.loads((HERE / 'audit.json').read_text())
-assert len(audit['findings']) == 14
-assert sum(x['kind'].startswith('confirmed_') for x in audit['findings']) == 10
-assert all(x['status'] == 'open' for x in audit['findings'])
-assert len(re.findall(r'^- \[ \] \*\*WEB-', (HERE / 'checklist.md').read_text(), re.M)) == 14
+assert len(audit['findings']) == 26
+assert [x['id'] for x in audit['findings']] == [f'WEB-{i:03}' for i in range(1, 27)]
+assert sum(x['status'] == 'open' and x['kind'].startswith('confirmed_') for x in audit['findings']) == 17
+assert {x['id'] for x in audit['findings'] if x['status'] == 'approved_exception'} == {'WEB-007', 'WEB-008', 'WEB-009', 'WEB-013'}
+checklist = (HERE / 'checklist.md').read_text()
+assert len(re.findall(r'^- \[ \] \*\*WEB-', checklist, re.M)) == 22
+assert len(re.findall(r'^- \[x\] \*\*WEB-', checklist, re.M)) == 4
+for f in audit['findings']:
+    checked = 'x' if f['status'] == 'approved_exception' else ' '
+    assert f"- [{checked}] **{f['id']} — {f['title']}**" in checklist
+approval = json.loads((HERE / 'approvals/2026-12-27-wishlist-form.json').read_text())
+assert len(approval['closed_ids']) == 4
+s02sizes = json.loads((HERE / 'segments/02-header-navigation-hero/responsive-metrics.json').read_text())
+assert [r['width'] for r in s02sizes] == [1440, 1024, 768, 390, 320]
+assert [r['height'] for r in s02sizes] == [1100, 768, 1024, 844, 568]
+assert all(r['documentWidth'] <= r['width'] for r in s02sizes)
+assert all(r['anchors'] == [{'exists': True, 'id': 'features'}, {'exists': True, 'id': 'how-it-works'}, {'exists': False, 'id': 'faq'}] for r in s02sizes)
 sizes = json.loads((HERE / 'segments/01-wishlist/responsive-metrics.json').read_text())
 assert [r['width'] for r in sizes] == [320, 390, 768, 1024]
 assert all(r['documentWidth'] <= r['width'] for r in sizes)
-for doc in [HERE / 'checklist.md', HERE / 'segments/01-wishlist/index.html']:
+for doc in [HERE / 'checklist.md', *HERE.glob('segments/*/index.html')]:
     text = doc.read_text()
     links = re.findall(r'\]\(([^)]+)\)', text) if doc.suffix == '.md' else re.findall(r'(?:src|href)="([^"]+)"', text)
     for link in links:
         if link.startswith(('https:', 'http:', '#')):
             continue
         assert (doc.parent / link.split('#')[0]).is_file(), (doc, link)
-print('Verified: 10 confirmed wishlist/boundary gaps, 3 design decisions and 1 responsive review; remaining web segments unreviewed, app source unchanged, mobile signing/deployment deferred.')
+print('Verified: S01 and S02 audited; 17 open confirmed gaps, 4 decisions, 1 responsive review, 4 approved form exceptions. App source unchanged; signing/deployment deferred.')

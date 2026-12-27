@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-27",
+  "desktop_frame": {
+    "node": "1381:20472",
+    "size": [
+      1440,
+      6605
+    ],
+    "background": "#161616"
+  },
+  "desktop_heading": {
+    "font": "Geist",
+    "weight": 400,
+    "size": 72,
+    "line_height": 100,
+    "width": 682,
+    "height": 100,
+    "alignment": "center",
+    "source": "reference/heading-inspector.txt"
+  },
+  "mobile_hero": {
+    "node": "1654:56282",
+    "size": [
+      380,
+      739
+    ],
+    "radius": 8.83,
+    "background": "#131315",
+    "export_scale": 2
+  },
+  "mobile_title": {
+    "font": "Geist",
+    "weight": 400,
+    "size": 42,
+    "line_height": "110%",
+    "width": 342,
+    "height": 46,
+    "tracking_inspector": "-130%; suspect, do not copy literally"
+  },
+  "navigation_labels": [
+    "How it works",
+    "features",
+    "FAQ",
+    "Get started"
+  ],
+  "figma_prototype_destination": "not established; do not infer",
+  "preview": {
+    "directory": "/tmp/bonde-main-header-audit",
+    "url": "http://127.0.0.1:3403",
+    "mode": "landing",
+    "source_byte_identical": true,
+    "env_files_copied": false,
+    "backend": "http://127.0.0.1:1",
+    "watcher": "WATCHPACK_POLLING=true to avoid host file watcher exhaustion",
+    "font": "Next Google font loading retried; loaded variables exist; rendered sans remains system due to existing unmapped Tailwind token; no font code overridden",
+    "dev_indicator": "Visible Next.js development button is preview-only"
+  }
+}
