@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-27",
+  "reference_frame": "https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1436-17010",
+  "alternate_desktop_frame": "https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1654-57942",
+  "frame_size": [
+    1440,
+    1038
+  ],
+  "export_scale": 2,
+  "heading": {
+    "node": "https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1436-17055",
+    "font": "Geist",
+    "size": 64,
+    "weight": 700,
+    "line_height": 80,
+    "width": 1024,
+    "height": 160
+  },
+  "supporting_copy": {
+    "node": "https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1436-17056",
+    "font": "Geist",
+    "size": 20,
+    "weight": 400,
+    "line_height": 30,
+    "width": 928,
+    "height": 60,
+    "color": "#C8C8C9"
+  },
+  "action": {
+    "node": "https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1436-17059",
+    "width": 418,
+    "height": 56,
+    "radius": 28,
+    "fill": "#FF4B00",
+    "text_size": 16,
+    "text_weight": 600
+  },
+  "email_field": {
+    "node": "https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1436-17058",
+    "width": 418,
+    "height": 56,
+    "type": "Email",
+    "appearance": "pill-shaped field in exported owning frame"
+  },
+  "welcome_email": {
+    "node": "https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=2010-18208",
+    "kind": "Email template, not a web success dialog",
+    "source_template": "Bonde-Backend/src/common/mail/templates/waitlist-confirmation.ts"
+  }
+}

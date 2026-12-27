@@ -1,0 +1,16 @@
+{
+  "documentHeight": 1221,
+  "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+  "formFields": [
+    "firstName",
+    "lastName",
+    "email",
+    "phone"
+  ],
+  "geistVariable": "\"Geist\", \"Geist Fallback\"",
+  "headingSize": "72px",
+  "height": 1038,
+  "sansVariable": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+  "url": "https://www.usebonde.com/",
+  "width": 1440
+}
