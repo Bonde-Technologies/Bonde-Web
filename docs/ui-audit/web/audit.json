@@ -3,7 +3,7 @@
   "website_baseline": "f7070018e699bfa796f69aed9c9a38b78e4a1cbc",
   "branch": "feat/mobile-figma-ui-remediation",
   "mode": "audit_only_no_implementation",
-  "scope": "S01 wishlist/separation and S02 main-site header/navigation/hero reviewed; remaining web segments pending.",
+  "scope": "S01 wishlist/separation, S02 header/navigation/hero and S03 From Request to Done reviewed; remaining web segments pending.",
   "authority": "checklist.md is the single live checklist; this JSON is a dated evidence snapshot.",
   "live_url": "https://www.usebonde.com/",
   "constraints": [
@@ -14,9 +14,9 @@
     "Finish the segment audits and consolidate the checklist before implementation."
   ],
   "counts": {
-    "open_confirmed_ui_gaps": 12,
-    "open_confirmed_flow_gaps": 5,
-    "open_design_decisions_or_approvals": 4,
+    "open_confirmed_ui_gaps": 17,
+    "open_confirmed_flow_gaps": 6,
+    "open_design_decisions_or_approvals": 5,
     "open_responsive_reviews": 1,
     "approved_exceptions": 4
   },
@@ -394,6 +394,109 @@
         "src/config/site.ts",
         "segments/02-header-navigation-hero/responsive-metrics.json",
         "segments/02-header-navigation-hero/reference/header-hero-mobile-figma-2x.png"
+      ]
+    },
+    {
+      "id": "WEB-027",
+      "segment": "S03 — From Request to Done",
+      "kind": "confirmed_flow_gap",
+      "status": "open",
+      "title": "Steps section is in the wrong page position",
+      "observation": "Figma places From Request to Done immediately after the hero and before More Than a Wallet. Current landing order is Hero, Features, How it works, Stats and closing CTA. The steps section therefore appears only after the full feature grid.",
+      "acceptance": "Restore the owning landing-page order during implementation and retest section navigation/anchor positions. Header navigation absence remains WEB-016, not a second missing-link finding.",
+      "evidence": [
+        "src/components/marketing/landing-page.tsx",
+        "segments/03-request-to-done/responsive-metrics.json",
+        "segments/03-request-to-done/../02-header-navigation-hero/reference/landing-desktop-figma.png"
+      ]
+    },
+    {
+      "id": "WEB-028",
+      "segment": "S03 — From Request to Done",
+      "kind": "confirmed_ui_gap",
+      "status": "open",
+      "title": "Three-step purchase story is replaced by four account-setup steps",
+      "observation": "Figma labels this SIMPLE 3-STEP SETUP / From Request to Done and describes a journey from instruction to final payment. Its cards are Tell us what you need, Choose how to pay, Purchase made safely. Current HOW IT WORKS / Up and running in four simple steps instead contains Create your account, Verify your identity, Add money, Spend and track with AI, with different descriptions throughout.",
+      "acceptance": "Reconcile section heading, eyebrow, summary, count, titles and descriptions with the owning three-step Figma story. Keep actual account onboarding intact elsewhere; this is marketing-section content, not authorization to remove real verification requirements. Resolve provider claims in WEB-033 before final copy sign-off.",
+      "evidence": [
+        "src/components/marketing/steps.tsx",
+        "src/components/marketing/landing-page.tsx",
+        "segments/03-request-to-done/reference/steps-desktop-figma-crop.png",
+        "segments/03-request-to-done/reference/steps-mobile-figma-canvas.jpg"
+      ]
+    },
+    {
+      "id": "WEB-029",
+      "segment": "S03 — From Request to Done",
+      "kind": "confirmed_ui_gap",
+      "status": "open",
+      "title": "Introduction alignment, hierarchy and typography differ",
+      "observation": "Figma desktop has a left title/eyebrow with an orange dot and a separate right summary; heading is Geist Medium 48px at 108% leading. Mobile introduction is left aligned, Geist Medium 34px at 108% leading. Current uses a centered stacked heading/summary on every viewport, 36px/40px weight600 desktop and 30px/36px weight600 mobile, with no eyebrow dot. Shared system-font mapping issue is already WEB-004.",
+      "acceptance": "Match owning introduction arrangement, title/summary widths, type hierarchy and orange-dot eyebrow on desktop/mobile. Cross-reference WEB-004 rather than creating a duplicate font fix; preserve the approved wishlist form. Figma inspector tracking -200% desktop/-100% mobile is suspect and must be visually reconciled, not copied literally.",
+      "evidence": [
+        "src/components/marketing/section.tsx",
+        "segments/03-request-to-done/reference/desktop-heading-inspector.txt",
+        "segments/03-request-to-done/reference/mobile-heading-inspector.txt",
+        "segments/03-request-to-done/responsive-metrics.json"
+      ]
+    },
+    {
+      "id": "WEB-030",
+      "segment": "S03 — From Request to Done",
+      "kind": "confirmed_ui_gap",
+      "status": "open",
+      "title": "Outlined purchase cards and responsive proportions are absent",
+      "observation": "Figma desktop has three substantial rounded outlined cards on a single row, with generous numeral/title/body spacing; its 390px mobile frame stacks three enclosed cards. Current steps are four unboxed text blocks: four columns at 1024/1440px, two columns at 768px and a single column at 320/390px, with 24px gaps and 18px/28px semibold titles. Card title scale, internal padding, texture, border, radius and visual rhythm differ.",
+      "acceptance": "Restore the three owning card surfaces, internal hierarchy and row/stack composition. Reconcile tablet interpolation without horizontal overflow; retain readable wrapping and natural vertical scrolling on compact/short screens.",
+      "evidence": [
+        "src/components/marketing/steps.tsx",
+        "segments/03-request-to-done/responsive-metrics.json",
+        "segments/03-request-to-done/desktop-figma-vs-current.jpg",
+        "segments/03-request-to-done/mobile-figma-vs-current.jpg"
+      ]
+    },
+    {
+      "id": "WEB-031",
+      "segment": "S03 — From Request to Done",
+      "kind": "confirmed_ui_gap",
+      "status": "open",
+      "title": "Large textured step numerals are replaced by small circles",
+      "observation": "Figma uses large low-glow orange textured 1, 2 and 3 artwork above each card title. Current renders plain 1–4 inside 40px bordered tinted circles with 14px semibold text. Numeral artwork, scale and placement do not match.",
+      "acceptance": "Use the owning numeral/artwork treatment and preserve the logical step reading order/accessibility. Decorative artwork should not create extra announcements or new interactive controls.",
+      "evidence": [
+        "src/components/marketing/steps.tsx",
+        "segments/03-request-to-done/reference/steps-desktop-figma-crop.png",
+        "segments/03-request-to-done/reference/steps-mobile-figma-canvas.jpg"
+      ]
+    },
+    {
+      "id": "WEB-032",
+      "segment": "S03 — From Request to Done",
+      "kind": "confirmed_ui_gap",
+      "status": "open",
+      "title": "Section width, spacing, height and surface treatment differ",
+      "observation": "Figma desktop section inspector is 1440×810 with 100px padding and a 48px gap; introduction spans 1240px. Mobile inspector is 390×1255, side padding16px, bottom32px and gap32px; top padding is the named spacing-7xl token, whose numeric value was not established. Current desktop section is 514px tall at the 1440px viewport, with 96px vertical padding and content starting at x168.5px; mobile section is 954px tall at390px, with64px vertical padding. Current adds a tinted background and top/bottom rules rather than the continuous dark Figma composition. Heights also reflect the different story/card structure and are not independent fixed-height targets.",
+      "acceptance": "Reconcile content width, padding, spacing, surface and boundaries with the owning frames after restoring content/cards. Do not force fixed heights on reflowing content; resolve named spacing tokens and check short phones/tablets.",
+      "evidence": [
+        "src/components/marketing/section.tsx",
+        "src/components/marketing/landing-page.tsx",
+        "segments/03-request-to-done/reference/desktop-section-inspector.txt",
+        "segments/03-request-to-done/reference/mobile-section-inspector.txt",
+        "segments/03-request-to-done/responsive-metrics.json"
+      ]
+    },
+    {
+      "id": "WEB-033",
+      "segment": "S03 — From Request to Done",
+      "kind": "design_approval",
+      "status": "open",
+      "title": "Instant card/provisioning and payment-safety claims need product reconciliation",
+      "observation": "Figma step2 says Bonde instantly makes a dedicated virtual card or lets the user choose an existing card; step3 promises protected actual bank credentials. Current step2 claims verification unlocks account, wallet and virtual card, all provisioned instantly. This read-only UI audit has not established that either instant-provisioning promise applies unconditionally across KYC, card eligibility and provider states. The earlier mobile scope approved a supported assisted flow with missing integrations recorded.",
+      "acceptance": "Before final marketing copy sign-off, align this purchase story and qualification wording with the supported assisted flow, card eligibility/approval steps and actual security behavior. Keep provider acceptance, signing and deployment deferred; do not add an automatic checkout or live transaction solely to reproduce the illustration.",
+      "evidence": [
+        "segments/03-request-to-done/reference/steps-desktop-figma-crop.png",
+        "segments/03-request-to-done/reference/steps-mobile-figma-canvas.jpg",
+        "src/components/marketing/steps.tsx"
       ]
     }
   ],

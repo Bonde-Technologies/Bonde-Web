@@ -16,8 +16,9 @@ Updated 2026-12-27. **Audit only; no UI or flow implementation yet.** “Wishlis
 | Segment | Coverage |
 | --- | --- |
 | S01 — Live wishlist, signup entry and separation boundary | Reviewed; current form approved as-is. Remaining surrounding-page/separation findings stay open. |
-| S02 — Main website header/navigation and hero | **Reviewed this pass:** 9 confirmed gaps and 3 pre-release/design decisions; no implementation. |
-| Remaining landing-page sections | Next: **From Request to Done** (three-step section), then More Than a Wallet, One Wallet / Cards with Purpose, Personalized Payment, FAQ, closing CTA and footer. Inventory from desktop export; each still needs its own review. |
+| S02 — Main website header/navigation and hero | **Reviewed:** 9 confirmed gaps and 3 pre-release/design decisions; no implementation. |
+| S03 — From Request to Done | **Reviewed:** 6 confirmed gaps and 1 product-copy decision; no implementation. |
+| Remaining landing-page sections | **Next: More Than a Wallet**, then One Wallet / Cards with Purpose, Personalized Payment, FAQ, closing CTA and footer. Inventory from desktop export; each still needs its own review. |
 | Connected pages: Features, How it works, About and Contact | Routes inventoried; page-by-page Figma review pending. /features was opened only to verify the separation boundary. |
 | Shared footer, legal, fallbacks/404 and cross-page/responsive flows | Full review pending. Privacy entry/return checked only within S01. |
 
@@ -107,7 +108,48 @@ The current main-site captures come from an isolated local `landing` preview wit
 - Mobile inspector reports an implausible **-130%** title tracking value; do not implement that blindly. Visual reference and measured 42px/Regular/110% leading are retained for reconciliation.
 - No claim about a missing native store release, a broken Figma prototype, live provider delivery or a requirement to connect decorative artwork to account data.
 
-**Next segment:** “From Request to Done” — inspect its three steps, copy/order, numbers, divider/grid, desktop/mobile spacing and any entry/handoff links against the current four-step section. Review only before proposing changes.
+**S02 handoff:** “From Request to Done” has now been reviewed below as S03. No implementation changes.
+
+## S03 — From Request to Done
+
+**6 confirmed gaps (5 UI, 1 page-flow)** plus **1 product-copy decision**; WEB-027–033. Shared font issue WEB-004 and missing header navigation WEB-016 remain cross-references, not duplicate counts. No application changes.
+
+[Desktop comparison](segments/03-request-to-done/desktop-figma-vs-current.jpg) · [Mobile comparison](segments/03-request-to-done/mobile-figma-vs-current.jpg) · [Evidence gallery](segments/03-request-to-done/index.html) · [Figma desktop section](https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1509-15182) · [Figma mobile section](https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1654-56442)
+
+| Aspect | Figma | Current local main site |
+| --- | --- | --- |
+| Position | Directly after hero | After Features |
+| Story | Three purchase/AI-assistance steps | Four account-setup steps |
+| Desktop introduction | Left heading, right summary | Centered heading and summary |
+| Heading | Geist Medium 48px desktop / 34px mobile; 108% leading | System sans 36px/40px desktop; 30px/36px mobile; weight600 |
+| Card layout | Three outlined cards in desktop row; stacked mobile | Four unboxed blocks; 4/2/1 columns by breakpoint |
+| Numbers | Large textured orange 1–3 | Small 40px circles 1–4 |
+| Desktop section | 1440×810; 100px padding; 48px gap | 514px height at1440px viewport; 96px vertical padding |
+
+- [ ] **WEB-027 — Steps section is in the wrong page position** (confirmed flow gap). Figma places From Request to Done immediately after the hero and before More Than a Wallet. Current landing order is Hero, Features, How it works, Stats and closing CTA. The steps section therefore appears only after the full feature grid. **Close when:** Restore the owning landing-page order during implementation and retest section navigation/anchor positions. Header navigation absence remains WEB-016, not a second missing-link finding.
+
+- [ ] **WEB-028 — Three-step purchase story is replaced by four account-setup steps** (confirmed ui gap). Figma labels this SIMPLE 3-STEP SETUP / From Request to Done and describes a journey from instruction to final payment. Its cards are Tell us what you need, Choose how to pay, Purchase made safely. Current HOW IT WORKS / Up and running in four simple steps instead contains Create your account, Verify your identity, Add money, Spend and track with AI, with different descriptions throughout. **Close when:** Reconcile section heading, eyebrow, summary, count, titles and descriptions with the owning three-step Figma story. Keep actual account onboarding intact elsewhere; this is marketing-section content, not authorization to remove real verification requirements. Resolve provider claims in WEB-033 before final copy sign-off.
+
+- [ ] **WEB-029 — Introduction alignment, hierarchy and typography differ** (confirmed ui gap). Figma desktop has a left title/eyebrow with an orange dot and a separate right summary; heading is Geist Medium 48px at 108% leading. Mobile introduction is left aligned, Geist Medium 34px at 108% leading. Current uses a centered stacked heading/summary on every viewport, 36px/40px weight600 desktop and 30px/36px weight600 mobile, with no eyebrow dot. Shared system-font mapping issue is already WEB-004. **Close when:** Match owning introduction arrangement, title/summary widths, type hierarchy and orange-dot eyebrow on desktop/mobile. Cross-reference WEB-004 rather than creating a duplicate font fix; preserve the approved wishlist form. Figma inspector tracking -200% desktop/-100% mobile is suspect and must be visually reconciled, not copied literally.
+
+- [ ] **WEB-030 — Outlined purchase cards and responsive proportions are absent** (confirmed ui gap). Figma desktop has three substantial rounded outlined cards on a single row, with generous numeral/title/body spacing; its 390px mobile frame stacks three enclosed cards. Current steps are four unboxed text blocks: four columns at 1024/1440px, two columns at 768px and a single column at 320/390px, with 24px gaps and 18px/28px semibold titles. Card title scale, internal padding, texture, border, radius and visual rhythm differ. **Close when:** Restore the three owning card surfaces, internal hierarchy and row/stack composition. Reconcile tablet interpolation without horizontal overflow; retain readable wrapping and natural vertical scrolling on compact/short screens.
+
+- [ ] **WEB-031 — Large textured step numerals are replaced by small circles** (confirmed ui gap). Figma uses large low-glow orange textured 1, 2 and 3 artwork above each card title. Current renders plain 1–4 inside 40px bordered tinted circles with 14px semibold text. Numeral artwork, scale and placement do not match. **Close when:** Use the owning numeral/artwork treatment and preserve the logical step reading order/accessibility. Decorative artwork should not create extra announcements or new interactive controls.
+
+- [ ] **WEB-032 — Section width, spacing, height and surface treatment differ** (confirmed ui gap). Figma desktop section inspector is 1440×810 with 100px padding and a 48px gap; introduction spans 1240px. Mobile inspector is 390×1255, side padding16px, bottom32px and gap32px; top padding is the named spacing-7xl token, whose numeric value was not established. Current desktop section is 514px tall at the 1440px viewport, with 96px vertical padding and content starting at x168.5px; mobile section is 954px tall at390px, with64px vertical padding. Current adds a tinted background and top/bottom rules rather than the continuous dark Figma composition. Heights also reflect the different story/card structure and are not independent fixed-height targets. **Close when:** Reconcile content width, padding, spacing, surface and boundaries with the owning frames after restoring content/cards. Do not force fixed heights on reflowing content; resolve named spacing tokens and check short phones/tablets.
+
+- [ ] **WEB-033 — Instant card/provisioning and payment-safety claims need product reconciliation** (design approval). Figma step2 says Bonde instantly makes a dedicated virtual card or lets the user choose an existing card; step3 promises protected actual bank credentials. Current step2 claims verification unlocks account, wallet and virtual card, all provisioned instantly. This read-only UI audit has not established that either instant-provisioning promise applies unconditionally across KYC, card eligibility and provider states. The earlier mobile scope approved a supported assisted flow with missing integrations recorded. **Close when:** Before final marketing copy sign-off, align this purchase story and qualification wording with the supported assisted flow, card eligibility/approval steps and actual security behavior. Keep provider acceptance, signing and deployment deferred; do not add an automatic checkout or live transaction solely to reproduce the illustration.
+
+### S03 responsive, link and evidence checks
+
+- Checked **320×568, 390×844, 768×1024, 1024×768 and 1440×1100**: no horizontal document overflow. All four current items were visible at capture; current single-column mobile reflow works but differs from the three-card reference. No real-device, large-text or provider sign-off is claimed.
+- Direct local `/#how-it-works` resolves to the existing section. Current section contains **zero links/buttons/form controls**, consistent with an informational sequence. No missing per-card click or checkout handoff was inferred from static Figma artwork. The absent header navigation remains WEB-016.
+- Read-only isolated `landing` preview; its source files remain byte-identical to the branch. No environment secrets copied, valid forms submitted, accounts opened, cards created or purchases attempted. Backend proxy remains an unused local port. Preview stopped after checks; viewport reset.
+- Desktop reference is a crop at `(0,1022)–(1440,1832)` of the retained original S02 landing export, corroborated by the 1440×810 section inspector. Mobile reference is a **canvas screenshot crop**, not an original PNG export: this section has no export preset, so none was added to the shared Figma file. Inspector screenshot and dimensions are retained.
+- Current captures are complete section crops from full-page browser images using recorded DOM bounds. Vertical scrollbar can make content375px wide within a390px viewport. Comparison boards preserve the different section heights. A Next.js development indicator appears in some current crops; it is preview chrome, not a product gap.
+- An enlarged mobile screenshot was clipped by the browser capture surface despite a1600px DOM viewport. A replacement at1440×1200 captures the complete section; use `mobile-section-fit-inspector.jpg` and `steps-mobile-figma-canvas.jpg` as the full reference. The earlier enlarged image is retained only as inspector evidence, not a complete frame.
+
+**Next segment:** “More Than a Wallet” — review its feature headings/copy, card and phone artwork, surfaces, desktop/mobile arrangement and supported-product claims against the existing feature grid. Continue audit only.
 
 ## Checks and limits (S01 evidence)
 

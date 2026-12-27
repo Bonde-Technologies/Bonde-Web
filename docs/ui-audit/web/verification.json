@@ -66,8 +66,8 @@
     "AGENTS.md": "e826354eabba00942da892982069f936dbb118e9c8dc094c2e6894d03ca35814"
   },
   "evidence_sha256": {
-    "docs/ui-audit/web/audit.json": "10fc5bf73e3f710046904f9e19681dabecb49d399c9b961e9911cc837eff2f9b",
-    "docs/ui-audit/web/checklist.md": "f3aa7f486827883d4b99ad3810e5288a4e9589b841410dbf566ff9265d410270",
+    "docs/ui-audit/web/audit.json": "a392b86c8aa584960290953b5ce1bdf09822d43c947b592b7626b8ed07edeace",
+    "docs/ui-audit/web/checklist.md": "432d7fd07c0a719d7d034dcfc0c3bb35a6dbb92e5a1143156b27829c925f878c",
     "docs/ui-audit/web/segments/01-wishlist/desktop-metrics.json": "a65b0122618c9bd0299a1d0e4e0ab17f565be8948bb01043d147a7584d8b9ca5",
     "docs/ui-audit/web/segments/01-wishlist/live-observation.json": "57986ac240a736bc8dc2c3e5864cfc9ced863c984859f1f8e336d1e96390fa82",
     "docs/ui-audit/web/segments/01-wishlist/figma-measurements.json": "f697c2d446024d5ad50510da579c0d7b0a6d35420027e3923650ea07515c1bb1",
@@ -85,7 +85,7 @@
     "docs/ui-audit/web/segments/01-wishlist/current/wishlist-320x568.jpg": "fb9e035a946b555e62fd753774164bbcc2384ae20258f1b5f2fefc5011521456",
     "docs/ui-audit/web/segments/01-wishlist/current/live-desktop-1440x1038.jpg": "8019dc9aaaa168a306a32ba3623328f54f4e9495e88a2ddd1b704541375b3178",
     "docs/ui-audit/web/segments/01-wishlist/current/wishlist-1024x768.jpg": "ec18b35ae8c65ee01ee6430d4e4932eec7a470eb212d6baf157288383efdef8e",
-    "docs/ui-audit/web/verify_audit.py": "00cab18a311f85156ca4c5eec6c6a9986c9d213a8904808ba71b470870dd2873",
+    "docs/ui-audit/web/verify_audit.py": "26bd0e073e933255d3116733962a6d019dbc23fa67c383c6ded4096318efff8c",
     "docs/ui-audit/web/approvals/2026-12-27-wishlist-form.json": "8e40f02f18adf0cebb3ece96d368b271a2cb26c5a6c11a6f1b47b9b584acdd65",
     "docs/ui-audit/web/segments/02-header-navigation-hero/menu-observation.json": "8768e2d68c8ef6464dbdb71dc6f69abe66dcb99b33428623c14640b90b40a3e5",
     "docs/ui-audit/web/segments/02-header-navigation-hero/index.html": "669d2b9217536ca67768cafe6eb17a24a594fa15e480808ffc50ec1c7caa255d",
@@ -108,7 +108,27 @@
     "docs/ui-audit/web/segments/02-header-navigation-hero/current/header-hero-1440x1100.jpg": "71992d5eecf54ce453d84ab2f9c4537025f8a611a158c742996eed3034040523",
     "docs/ui-audit/web/segments/02-header-navigation-hero/current/header-hero-320x568.jpg": "b158bb14d9524dd3fde18a6648d60e8f954e1dd79267e533e78fcff8bb02604e",
     "docs/ui-audit/web/segments/02-header-navigation-hero/current/header-hero-390x844.jpg": "7f340fe9d10fa55397c377c8a4f6e2912bbda2da5f52ea087cfe8e4e95a4c0b9",
-    "docs/ui-audit/web/segments/02-header-navigation-hero/current/mobile-menu-open.jpg": "5b170a8ee63b9e858845f3b5183762f10ad157fbbe4f3b174216a381d7cfa69f"
+    "docs/ui-audit/web/segments/02-header-navigation-hero/current/mobile-menu-open.jpg": "5b170a8ee63b9e858845f3b5183762f10ad157fbbe4f3b174216a381d7cfa69f",
+    "docs/ui-audit/web/segments/03-request-to-done/index.html": "021fdf353bdd82ac2587b9d1313b3e0a5cc4136874c71619d276135e0da456f8",
+    "docs/ui-audit/web/segments/03-request-to-done/mobile-figma-vs-current.jpg": "8bdb4d070a0c31959c442e10ca0c0869089d57071bb9dbd1f826625595af5494",
+    "docs/ui-audit/web/segments/03-request-to-done/desktop-figma-vs-current.jpg": "43640216435541442559731afece61525e93a41cbfbdbc50fcd4bbc7afda1459",
+    "docs/ui-audit/web/segments/03-request-to-done/responsive-metrics.json": "3f8a0d04e0800e2bd536f19537297471b1ca0e8aeeb6ee8b5f545464c68124c7",
+    "docs/ui-audit/web/segments/03-request-to-done/figma-and-preview.json": "c3e08346eea3f69523f015ac5431aada14a04940762d78f75217524ed0ac2225",
+    "docs/ui-audit/web/segments/03-request-to-done/reference/mobile-section-fit-inspector.jpg": "6a38a23876d6239787c2265e89fffaca24e02fe7b4b5261fa28f6b614232fa4a",
+    "docs/ui-audit/web/segments/03-request-to-done/reference/mobile-section-inspector.txt": "311a8fd26f66770786fb129831386b0ecdfb56a7f4d93df12ae2ad2c9c7f7dfd",
+    "docs/ui-audit/web/segments/03-request-to-done/reference/mobile-heading-inspector.txt": "001e571a9752b76b2a47b298529c47d1a4a027ea1422227cfa9a02471993d2df",
+    "docs/ui-audit/web/segments/03-request-to-done/reference/desktop-heading-inspector.txt": "2f25267ace8d32b7f9f995cf961b8369eb5c944912109a47c8c3b088163a99d3",
+    "docs/ui-audit/web/segments/03-request-to-done/reference/mobile-section-inspector.jpg": "7c7de1428cc18f612f76d90ba48c1dfb300f86748fd4911462b89ecb26b840ba",
+    "docs/ui-audit/web/segments/03-request-to-done/reference/desktop-section-inspector.txt": "6a255d49996fc323fadff9188700bce82e8e1a54416288a88dea130bcc2984ab",
+    "docs/ui-audit/web/segments/03-request-to-done/reference/steps-desktop-figma-crop.png": "315fb73e385f1e95a5be9a75bf0e4e3fa714188dbaba175b16e494888934e772",
+    "docs/ui-audit/web/segments/03-request-to-done/reference/mobile-section-large-inspector.jpg": "aaf1224ef372de2d4571cc5e06573b4e1dfd78594caf26ad5555c51158f79275",
+    "docs/ui-audit/web/segments/03-request-to-done/reference/steps-mobile-figma-canvas.jpg": "bf70a9b79da41fb02b8553399e271cb60f851292dcc07b19e7d2fa2c28245b23",
+    "docs/ui-audit/web/segments/03-request-to-done/current/steps-1024x768.jpg": "2118445e219207977cb1b5eeb37599fb926b44519ab8f9897f64fa63c0519e25",
+    "docs/ui-audit/web/segments/03-request-to-done/current/steps-1440x1100.jpg": "fcf119d94cfca8093afc1b82cf01368546f41330c217015a0056522e911436db",
+    "docs/ui-audit/web/segments/03-request-to-done/current/steps-dom.txt": "fb99c860b8d67a53afcf547843f4ebe29dfa39f7bf385604e5de056dbdfb7b5a",
+    "docs/ui-audit/web/segments/03-request-to-done/current/steps-320x568.jpg": "3cffc246cda36299030fc18928ce513ee3cdc059ddc25fa90f63a6a620ebd2ae",
+    "docs/ui-audit/web/segments/03-request-to-done/current/steps-390x844.jpg": "8292aea86eababd056d9ad53fe3255b19a67b3f61963c0fa67cef288c5f95728",
+    "docs/ui-audit/web/segments/03-request-to-done/current/steps-768x1024.jpg": "de0f735e768667ade4aa46c401434c48f769180fcb2b552745b94e93bd9456a6"
   },
   "context_source_sha256": {
     "../Bonde-Backend/src/modules/marketing/marketing.dto.ts": "4542a5272ba01886b45f7421cad54147a78b1146d82d7fc5737f04d214fbdce4",
@@ -117,7 +137,8 @@
   },
   "segments_reviewed": [
     "S01 wishlist and separation",
-    "S02 main header/navigation/hero"
+    "S02 main header/navigation/hero",
+    "S03 From Request to Done"
   ],
   "wishlist_form_approved": "2026-12-27"
 }
