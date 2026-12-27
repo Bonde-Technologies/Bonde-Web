@@ -14,7 +14,8 @@
     "env:validate": "node scripts/env-vercel.mjs validate",
     "env:export": "node scripts/env-vercel.mjs export",
     "test:env": "node --test scripts/env-vercel.test.mjs",
-    "env:github": "node scripts/env-vercel.mjs github"
+    "env:github": "node scripts/env-vercel.mjs github",
+    "test:app-links": "node --test scripts/test-app-links.mjs"
   },
   "dependencies": {
     "class-variance-authority": "^0.7.1",
