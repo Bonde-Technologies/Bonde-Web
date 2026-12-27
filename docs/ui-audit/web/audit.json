@@ -3,7 +3,7 @@
   "website_baseline": "f7070018e699bfa796f69aed9c9a38b78e4a1cbc",
   "branch": "feat/mobile-figma-ui-remediation",
   "mode": "audit_only_no_implementation",
-  "scope": "S01 wishlist/separation, S02 header/navigation/hero, S03 From Request to Done and S04 More Than a Wallet reviewed; remaining web segments pending.",
+  "scope": "S01–S05 reviewed through Cards With Purpose; mobile interaction intent and full off-screen variant identity remain open in WEB-043/044. Remaining web segments pending.",
   "authority": "checklist.md is the single live checklist; this JSON is a dated evidence snapshot.",
   "live_url": "https://www.usebonde.com/",
   "constraints": [
@@ -14,9 +14,9 @@
     "Finish the segment audits and consolidate the checklist before implementation."
   ],
   "counts": {
-    "open_confirmed_ui_gaps": 22,
-    "open_confirmed_flow_gaps": 7,
-    "open_design_decisions_or_approvals": 6,
+    "open_confirmed_ui_gaps": 23,
+    "open_confirmed_flow_gaps": 8,
+    "open_design_decisions_or_approvals": 8,
     "open_responsive_reviews": 1,
     "approved_exceptions": 4
   },
@@ -604,6 +604,66 @@
         "src/components/marketing/feature-grid.tsx",
         "segments/04-more-than-a-wallet/reference/features-desktop-figma-crop.png",
         "segments/04-more-than-a-wallet/reference/features-mobile-figma-canvas.jpg"
+      ]
+    },
+    {
+      "id": "WEB-041",
+      "segment": "S05 — One Wallet. Cards With Purpose",
+      "kind": "confirmed_ui_gap",
+      "status": "open",
+      "title": "Entire card-purpose section and variant presentation are missing",
+      "observation": "Figma includes DESIGNED TO DO MORE / One Wallet. Cards With Purpose after More Than a Wallet. Desktop shows individually separated card offerings with artwork, variant badges, titles and explanatory copy: Standard, Self-Destruct, Merchant-Locked and a partially visible Time-Locked card. Mobile layer inventory contains six Card offering children. Current landing has no matching section, collection, variant artwork or copy; its single Virtual cards feature is not this segment.",
+      "acceptance": "Implement this as one complete section after the feature panels: owning two-line heading, eyebrow dot, separated offering surfaces, artwork, variant labels/descriptions, spacing and responsive composition. Desktop inspector1440×753, padding104px top/bottom and100px sides, gap48px; heading Geist Medium48px/108%. Mobile heading34px/108%, section390×504, side padding16px, top64px, gap32px, bottom spacing-7xl. Treat those as reference measurements, not permission to clip growing text or blindly copy suspect -200%/-100% tracking. Complete the off-screen variant inventory before implementation; see WEB-044. Shared font remains WEB-004.",
+      "evidence": [
+        "src/components/marketing/landing-page.tsx",
+        "src/components/marketing/feature-grid.tsx",
+        "segments/05-cards-with-purpose/reference/cards-desktop-figma-crop.png",
+        "segments/05-cards-with-purpose/reference/mobile-variant-inventory.txt",
+        "segments/05-cards-with-purpose/responsive-metrics.json"
+      ]
+    },
+    {
+      "id": "WEB-042",
+      "segment": "S05 — One Wallet. Cards With Purpose",
+      "kind": "confirmed_flow_gap",
+      "status": "open",
+      "title": "Card collection browsing controls and access to off-screen variants are absent",
+      "observation": "Desktop Figma has distinct circular previous/next arrows beside the heading, with additional offerings clipped at the right edge. Mobile shows a first full offering and a partial next offering in a horizontal collection. Current landing has no carousel controls or variant collection at all, so no visitor can browse this story. This is missing UI behavior, not a failed attempt to navigate an existing carousel.",
+      "acceptance": "Once WEB-043 interaction intent is settled, provide accessible controls and a predictable way to reach every offering on mouse, keyboard and touch. Verify focus/labels, beginning/end states, card separation and clipping within the collection without document overflow. Do not make printed card numbers/CVV into real copy/reveal controls or add a financial transaction handoff that Figma has not specified.",
+      "evidence": [
+        "segments/05-cards-with-purpose/reference/cards-desktop-figma-crop.png",
+        "segments/05-cards-with-purpose/reference/cards-mobile-figma-canvas.jpg",
+        "segments/05-cards-with-purpose/responsive-metrics.json",
+        "segments/05-cards-with-purpose/current/landing-dom.txt"
+      ]
+    },
+    {
+      "id": "WEB-043",
+      "segment": "S05 — One Wallet. Cards With Purpose",
+      "kind": "design_approval",
+      "status": "open",
+      "title": "Mobile carousel prototype settings conflict with the visible horizontal composition",
+      "observation": "The mobile Card collection inspector has horizontal flow, width1922px, height278.59px and gap32.74px. Both collection and parent Cards report vertical scroll overflow; collection also has After delay800ms / Scroll to / Instant. Its actual target and intended loop/gesture behavior were not established. Static frame shows a horizontal next-card peek, no desktop-style arrows and a504px fixed-height parent.",
+      "acceptance": "Reconcile intended mobile horizontal browsing, swipe/controls, end behavior and any automatic movement before implementation. Do not silently implement800ms auto-advance or vertical nested scrolling from these conflicting settings. Any eventual motion must retain user control and reduced-motion support; avoid clipping descriptions at large text. This decision does not authorize editing the Figma file during audit.",
+      "evidence": [
+        "segments/05-cards-with-purpose/reference/mobile-section-inspector.txt",
+        "segments/05-cards-with-purpose/reference/mobile-collection-inspector.txt",
+        "segments/05-cards-with-purpose/reference/cards-mobile-figma-canvas.jpg"
+      ]
+    },
+    {
+      "id": "WEB-044",
+      "segment": "S05 — One Wallet. Cards With Purpose",
+      "kind": "design_approval",
+      "status": "open",
+      "title": "Variant capability claims and off-screen offering copy need final reconciliation",
+      "observation": "Visible Figma copy describes everyday Standard payments, Self-Destruct after a set number of uses, a Merchant-Locked card restricted to a merchant, and Time-Locked activation/expiry. A fifth offering exposes Category-Locked Card in inspector; the sixth exposes spending-limit copy, but its exact title/artwork was not established because off-screen children remain clipped by the parent. Six mobile offering frames were counted; only the first four variants are visually established in the owning section screenshot. No provider capability acceptance was performed.",
+      "acceptance": "Before implementation sign-off, inspect/confirm complete title, purpose, artwork and copy for all six offerings and align the claims to supported card rules, eligibility and provider behavior. Do not invent the sixth title or promise unsupported restrictions/automatic deletion. Retain sample numbers as decorative marketing content. Keep live provider validation, signing and deployment deferred.",
+      "evidence": [
+        "segments/05-cards-with-purpose/reference/mobile-variant-inventory.txt",
+        "segments/05-cards-with-purpose/reference/category-locked-inspector.txt",
+        "segments/05-cards-with-purpose/reference/final-variant-inspector.txt",
+        "segments/05-cards-with-purpose/reference/cards-desktop-figma-crop.png"
       ]
     }
   ],

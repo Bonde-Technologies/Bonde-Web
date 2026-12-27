@@ -14,12 +14,12 @@ assert not subprocess.check_output(['git', 'diff', proof['baseline'], '--', 'src
 assert subprocess.check_output(['git', '-C', '../Bonde-Mobile', 'rev-parse', '--short=8', 'HEAD'], cwd=ROOT, text=True).strip() == proof['mobile_commit']
 assert not subprocess.check_output(['git', '-C', '../Bonde-Mobile', 'status', '--porcelain'], cwd=ROOT)
 audit = json.loads((HERE / 'audit.json').read_text())
-assert len(audit['findings']) == 40
-assert [x['id'] for x in audit['findings']] == [f'WEB-{i:03}' for i in range(1, 41)]
-assert sum(x['status'] == 'open' and x['kind'].startswith('confirmed_') for x in audit['findings']) == 29
+assert len(audit['findings']) == 44
+assert [x['id'] for x in audit['findings']] == [f'WEB-{i:03}' for i in range(1, 45)]
+assert sum(x['status'] == 'open' and x['kind'].startswith('confirmed_') for x in audit['findings']) == 31
 assert {x['id'] for x in audit['findings'] if x['status'] == 'approved_exception'} == {'WEB-007', 'WEB-008', 'WEB-009', 'WEB-013'}
 checklist = (HERE / 'checklist.md').read_text()
-assert len(re.findall(r'^- \[ \] \*\*WEB-', checklist, re.M)) == 36
+assert len(re.findall(r'^- \[ \] \*\*WEB-', checklist, re.M)) == 40
 assert len(re.findall(r'^- \[x\] \*\*WEB-', checklist, re.M)) == 4
 for f in audit['findings']:
     checked = 'x' if f['status'] == 'approved_exception' else ' '
@@ -41,6 +41,10 @@ assert [(r['width'],r['height']) for r in s04sizes] == [(1440,1100),(1024,768),(
 assert all(r['documentWidth'] <= r['width'] and len(r['cards']) == 6 for r in s04sizes)
 assert all(r['headingCount'] == 0 and r['interactiveElements'] == 0 and r['images'] == 0 for r in s04sizes)
 assert all(all(c['titleTag'] == 'DIV' and c['opacity'] == '1' for c in r['cards']) for r in s04sizes)
+s05sizes = json.loads((HERE / 'segments/05-cards-with-purpose/responsive-metrics.json').read_text())
+assert [(r['width'],r['height']) for r in s05sizes] == [(1440,1100),(1024,768),(768,1024),(390,844),(320,568)]
+assert all(r['documentWidth'] <= r['width'] and not r['cardPurposeTitlePresent'] and not r['carouselControls'] for r in s05sizes)
+assert all(len(r['sectionHeadings']) == 5 for r in s05sizes)
 sizes = json.loads((HERE / 'segments/01-wishlist/responsive-metrics.json').read_text())
 assert [r['width'] for r in sizes] == [320, 390, 768, 1024]
 assert all(r['documentWidth'] <= r['width'] for r in sizes)
@@ -51,4 +55,4 @@ for doc in [HERE / 'checklist.md', *HERE.glob('segments/*/index.html')]:
         if link.startswith(('https:', 'http:', '#')):
             continue
         assert (doc.parent / link.split('#')[0]).is_file(), (doc, link)
-print('Verified: S01–S04 audited; 29 open confirmed gaps, 6 decisions, 1 responsive review, 4 approved form exceptions. App source unchanged; signing/deployment deferred.')
+print('Verified: S01–S05 audited; 31 open confirmed gaps, 8 decisions, 1 responsive review, 4 approved form exceptions. App source unchanged; signing/deployment deferred.')

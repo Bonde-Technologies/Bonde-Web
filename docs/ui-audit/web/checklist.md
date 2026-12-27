@@ -19,7 +19,8 @@ Updated 2026-12-27. **Audit only; no UI or flow implementation yet.** “Wishlis
 | S02 — Main website header/navigation and hero | **Reviewed:** 9 confirmed gaps and 3 pre-release/design decisions; no implementation. |
 | S03 — From Request to Done | **Reviewed:** 6 confirmed gaps and 1 product-copy decision; no implementation. |
 | S04 — More Than a Wallet | **Reviewed:** 6 confirmed gaps and 1 copy/product decision; no implementation. |
-| Remaining landing-page sections | **Next: One Wallet / Cards With Purpose**, then Personalized Payment, FAQ, closing CTA and footer. Inventory from desktop export; each still needs its own review. |
+| S05 — One Wallet / Cards With Purpose | Reviewed:2 confirmed gaps and2 reconciliation items; full off-screen variant identity/mobile behavior remain open in WEB-043/044. |
+| Remaining landing-page sections | **Next: AI / Beyond Manual Payment**, then FAQ, closing CTA and footer. Current desktop also has a layer named Prcing; its visible content/scope must be inventoried during the remaining pass, not assumed absent. |
 | Connected pages: Features, How it works, About and Contact | Routes inventoried; page-by-page Figma review pending. /features was opened only to verify the separation boundary. |
 | Shared footer, legal, fallbacks/404 and cross-page/responsive flows | Full review pending. Privacy entry/return checked only within S01. |
 
@@ -191,7 +192,41 @@ The current main-site captures come from an isolated local `landing` preview wit
 - Current images are complete section crops from browser full-page captures and recorded DOM bounds. Scrollbar reduces390px viewport content to375px. Comparison boards retain different section heights; they are visual review evidence, not pixel-diff scores. Next.js development indicator visible in some crops is preview chrome and not an app gap.
 - User approval of the current wishlist form remains unchanged. This main-site segment does not reopen approved form controls or authorize publishing marketing routes on the live wishlist.
 
-**Next segment:** “One Wallet. Cards With Purpose” — inspect card variants/purposes, carousel layout and controls, copy, artwork and desktop/mobile reflow against the current site. Continue audit only.
+**S04 handoff:** Cards With Purpose reviewed below as S05; remaining reference/behavior details are explicitly tracked there. No implementation changes.
+
+## S05 — One Wallet. Cards With Purpose
+
+**2 confirmed gaps (1 missing UI segment,1 browsing-flow gap)** plus **2 design/product reconciliation items**; WEB-041–044. Missing section styling/content is grouped under WEB-041 rather than counted as many separate defects. **This pass does not certify every off-screen variant or the conflicting mobile prototype behavior.** Those remaining reference details stay in WEB-043/044. No app changes.
+
+[Desktop comparison](segments/05-cards-with-purpose/desktop-figma-vs-current.jpg) · [Mobile comparison](segments/05-cards-with-purpose/mobile-figma-vs-current.jpg) · [Evidence gallery](segments/05-cards-with-purpose/index.html) · [Figma desktop Cards](https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1514-16442) · [Figma mobile Cards](https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1654-56496)
+
+| Aspect | Figma | Current local main site |
+| --- | --- | --- |
+| Section | Separate card-purpose showcase after Features | Entire section absent; generic Virtual cards feature only |
+| Visible variants | Standard, Self-Destruct, Merchant-Locked, Time-Locked | No variant collection |
+| Mobile inventory | Six offering frames; fifth Category-Locked label exposed; sixth spending-limit description exposed | No offerings to browse |
+| Desktop controls | Circular previous/next arrows; right-side peek | No controls |
+| Mobile reference | Horizontal row/peek; vertical overflow and delayed-scroll settings need reconciliation | No carousel implementation to test |
+| Typography | Geist Medium48px desktop/34px mobile,108% leading | No matching heading; shared font issue WEB-004 |
+
+- [ ] **WEB-041 — Entire card-purpose section and variant presentation are missing** (confirmed ui gap). Figma includes DESIGNED TO DO MORE / One Wallet. Cards With Purpose after More Than a Wallet. Desktop shows individually separated card offerings with artwork, variant badges, titles and explanatory copy: Standard, Self-Destruct, Merchant-Locked and a partially visible Time-Locked card. Mobile layer inventory contains six Card offering children. Current landing has no matching section, collection, variant artwork or copy; its single Virtual cards feature is not this segment. **Close when:** Implement this as one complete section after the feature panels: owning two-line heading, eyebrow dot, separated offering surfaces, artwork, variant labels/descriptions, spacing and responsive composition. Desktop inspector1440×753, padding104px top/bottom and100px sides, gap48px; heading Geist Medium48px/108%. Mobile heading34px/108%, section390×504, side padding16px, top64px, gap32px, bottom spacing-7xl. Treat those as reference measurements, not permission to clip growing text or blindly copy suspect -200%/-100% tracking. Complete the off-screen variant inventory before implementation; see WEB-044. Shared font remains WEB-004.
+
+- [ ] **WEB-042 — Card collection browsing controls and access to off-screen variants are absent** (confirmed flow gap). Desktop Figma has distinct circular previous/next arrows beside the heading, with additional offerings clipped at the right edge. Mobile shows a first full offering and a partial next offering in a horizontal collection. Current landing has no carousel controls or variant collection at all, so no visitor can browse this story. This is missing UI behavior, not a failed attempt to navigate an existing carousel. **Close when:** Once WEB-043 interaction intent is settled, provide accessible controls and a predictable way to reach every offering on mouse, keyboard and touch. Verify focus/labels, beginning/end states, card separation and clipping within the collection without document overflow. Do not make printed card numbers/CVV into real copy/reveal controls or add a financial transaction handoff that Figma has not specified.
+
+- [ ] **WEB-043 — Mobile carousel prototype settings conflict with the visible horizontal composition** (design approval). The mobile Card collection inspector has horizontal flow, width1922px, height278.59px and gap32.74px. Both collection and parent Cards report vertical scroll overflow; collection also has After delay800ms / Scroll to / Instant. Its actual target and intended loop/gesture behavior were not established. Static frame shows a horizontal next-card peek, no desktop-style arrows and a504px fixed-height parent. **Close when:** Reconcile intended mobile horizontal browsing, swipe/controls, end behavior and any automatic movement before implementation. Do not silently implement800ms auto-advance or vertical nested scrolling from these conflicting settings. Any eventual motion must retain user control and reduced-motion support; avoid clipping descriptions at large text. This decision does not authorize editing the Figma file during audit.
+
+- [ ] **WEB-044 — Variant capability claims and off-screen offering copy need final reconciliation** (design approval). Visible Figma copy describes everyday Standard payments, Self-Destruct after a set number of uses, a Merchant-Locked card restricted to a merchant, and Time-Locked activation/expiry. A fifth offering exposes Category-Locked Card in inspector; the sixth exposes spending-limit copy, but its exact title/artwork was not established because off-screen children remain clipped by the parent. Six mobile offering frames were counted; only the first four variants are visually established in the owning section screenshot. No provider capability acceptance was performed. **Close when:** Before implementation sign-off, inspect/confirm complete title, purpose, artwork and copy for all six offerings and align the claims to supported card rules, eligibility and provider behavior. Do not invent the sixth title or promise unsupported restrictions/automatic deletion. Retain sample numbers as decorative marketing content. Keep live provider validation, signing and deployment deferred.
+
+### S05 responsive, flow and evidence checks
+
+- Fresh isolated preview checked at **320×568,390×844,768×1024,1024×768,1440×1100**. Matching section absent at all sizes; no main-content buttons/carousel controls found. Existing page has no horizontal document overflow. **This is not responsive or keyboard sign-off for an absent carousel.**
+- Current landing section inventory is Hero → Features → How it works → Stats → closing CTA. No extra card showcase was found in the landing source. Section-order issue WEB-027 and generic-feature discrepancy WEB-034 remain cross-references.
+- Desktop reference is crop `(0,3022)–(1440,3775)` from the retained original landing export, corroborated by1440×753 Cards inspector. Mobile is a canvas screenshot crop at107% zoom. No Figma design/export settings changed. Off-screen offerings were inspected through visible layer/inspector UI, not reconstructed from assumptions; sixth title remains explicitly unconfirmed.
+- Comparison right side is the **closest existing generic card feature**, not a claimed equivalent section or an invented blank placeholder. Current screenshots are fresh local captures; Figma is left. Development indicator is preview chrome, not a product gap.
+- Source in isolated preview was byte-identical to branch. No environment secrets copied; API proxy pointed to unused local port. No valid form, provider/card operation, live transaction or release action performed. Preview stopped and viewport reset.
+- Wishlist stays live/separate with its current form approved as-is. Mobile signing and deployment remain deferred.
+
+**Next segment:** AI / “Beyond Manual Payment” (the current visible Figma heading; earlier inventory called it Personalized Payment). Review copy, phone artwork, feature list, supported assisted-payment handoffs and desktop/mobile composition. Audit only; S05 decisions remain on this same checklist.
 
 ## Checks and limits (S01 evidence)
 
