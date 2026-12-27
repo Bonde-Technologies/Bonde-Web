@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-27",
+  "desktop": {
+    "node": "1537:16373",
+    "width": 1440,
+    "height": 1081,
+    "padding": 100,
+    "heading": {
+      "font": "Geist",
+      "weight": 500,
+      "size": 48,
+      "line_height": "108%",
+      "width": 650,
+      "height": 104,
+      "tracking_inspector": "-200%; suspect"
+    }
+  },
+  "mobile": {
+    "node": "1654:56557",
+    "width": 390,
+    "height": 1387.73,
+    "padding": {
+      "top": "spacing-7xl",
+      "bottom": "spacing-7xl",
+      "left": 16,
+      "right": 16
+    },
+    "gap": 36,
+    "heading": {
+      "font": "Geist",
+      "weight": 500,
+      "size": 34,
+      "line_height": "108%",
+      "width": 342,
+      "height": 74,
+      "tracking_inspector": "-100%; suspect"
+    }
+  },
+  "figma_copy": {
+    "eyebrow": "YOUR AI WALLET",
+    "heading": "Beyond Manual Payment",
+    "rows": [
+      {
+        "title": "Your subscription, taken care of",
+        "description": "Let BONDE manage recurring subscription payments so you spend less time keeping track of what’s due"
+      },
+      {
+        "title": "Never miss a renewal",
+        "description": "Get notified before subscriptions renew, giving you time to review upcoming charges and decide what happens next"
+      },
+      {
+        "title": "Tell Bonde what to buy",
+        "description": "Describe what you need, review the details, and approve the purchase. BONDE’s AI handles the checkout for you"
+      }
+    ]
+  },
+  "phone_artwork_labels": [
+    "Schedule a Payment",
+    "Track my spending",
+    "Book a flight",
+    "Ask Bonde anything..."
+  ],
+  "reference_provenance": {
+    "desktop": "Original S02 landing export crop y3775..4856",
+    "mobile": "Canvas clip x600,y40,width296,height1060 at76% zoom; no export preset added"
+  },
+  "preview": {
+    "directory": "/tmp/bonde-main-header-audit",
+    "mode": "landing",
+    "source_byte_identical": true,
+    "backend": "http://127.0.0.1:1",
+    "env_files_copied": false,
+    "app_changes": false,
+    "deployment": false
+  },
+  "limits": [
+    "Dedicated section absent; cannot receive responsive sign-off.",
+    "No live checkout, recurring payment, renewal delivery or flight capability acceptance.",
+    "Phone controls treated as illustrative, not website handoffs."
+  ]
+}

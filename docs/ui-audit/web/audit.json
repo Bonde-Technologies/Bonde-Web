@@ -3,7 +3,7 @@
   "website_baseline": "f7070018e699bfa796f69aed9c9a38b78e4a1cbc",
   "branch": "feat/mobile-figma-ui-remediation",
   "mode": "audit_only_no_implementation",
-  "scope": "S01–S05 reviewed through Cards With Purpose; mobile interaction intent and full off-screen variant identity remain open in WEB-043/044. Remaining web segments pending.",
+  "scope": "S01–S06 reviewed through AI / Beyond Manual Payment; S05 reference/behavior items remain open; remaining web segments pending.",
   "authority": "checklist.md is the single live checklist; this JSON is a dated evidence snapshot.",
   "live_url": "https://www.usebonde.com/",
   "constraints": [
@@ -14,9 +14,9 @@
     "Finish the segment audits and consolidate the checklist before implementation."
   ],
   "counts": {
-    "open_confirmed_ui_gaps": 23,
+    "open_confirmed_ui_gaps": 24,
     "open_confirmed_flow_gaps": 8,
-    "open_design_decisions_or_approvals": 8,
+    "open_design_decisions_or_approvals": 9,
     "open_responsive_reviews": 1,
     "approved_exceptions": 4
   },
@@ -664,6 +664,39 @@
         "segments/05-cards-with-purpose/reference/category-locked-inspector.txt",
         "segments/05-cards-with-purpose/reference/final-variant-inspector.txt",
         "segments/05-cards-with-purpose/reference/cards-desktop-figma-crop.png"
+      ]
+    },
+    {
+      "id": "WEB-045",
+      "segment": "S06 — AI / Beyond Manual Payment",
+      "kind": "confirmed_ui_gap",
+      "status": "open",
+      "title": "Dedicated Beyond Manual Payment section is missing",
+      "observation": "Figma places YOUR AI WALLET / Beyond Manual Payment after Cards With Purpose. Desktop pairs a left introduction and three icon/text rows with a large phone mockup on the right. Mobile stacks the introduction, rows and phone. The rows are Your subscription, taken care of; Never miss a renewal; Tell Bonde what to buy, separated by horizontal dividers. Current landing has no corresponding section or phone artwork; its small AI money insights feature and decorative hero balance preview are different content. The connected /features route has separate AI material but does not fill this missing landing-page segment.",
+      "acceptance": "Implement this as one complete marketing section in the owning page order, including measured type, eyebrow dot, row icons, copy, dividers, spacing, dark surfaces/glow, phone composition and mobile stack. Desktop inspector1440×1081 with100px padding; mobile390×1387.73 with16px sides,36px gap and named spacing-7xl top/bottom. Heading Geist Medium48px desktop and34px mobile,108% leading. Do not blindly copy suspect -200%/-100% tracking or force fixed height on growing text. Restore readable semantics and responsive artwork without turning illustrated phone controls into a live website chat. Shared font and overall page-order defects remain WEB-004/027.",
+      "evidence": [
+        "src/components/marketing/landing-page.tsx",
+        "src/components/marketing/feature-grid.tsx",
+        "segments/06-beyond-manual-payment/reference/ai-desktop-figma-crop.png",
+        "segments/06-beyond-manual-payment/reference/ai-mobile-figma-canvas.jpg",
+        "segments/06-beyond-manual-payment/reference/desktop-section-inspector.txt",
+        "segments/06-beyond-manual-payment/reference/mobile-section-inspector.txt",
+        "segments/06-beyond-manual-payment/responsive-metrics.json"
+      ]
+    },
+    {
+      "id": "WEB-046",
+      "segment": "S06 — AI / Beyond Manual Payment",
+      "kind": "design_approval",
+      "status": "open",
+      "title": "AI checkout, subscriptions and mockup capability claims need reconciliation",
+      "observation": "Figma promises recurring subscription-payment management, notifications before renewals and purchase assistance that reviews details and requires approval, then says BONDE’s AI handles the checkout for you. Phone artwork includes Schedule a Payment with automated-transfer wording, Track my spending, Book a flight with itinerary/price-watch wording, and an Ask Bonde anything composer. Earlier approved mobile scope supports assisted merchant checkout/provider-backed bill payments and records missing automatic retail checkout integrations. This audit has not validated automatic checkout, recurring collection, reminder delivery, flight booking or price watch.",
+      "acceptance": "Before marketing sign-off, align the three descriptions and phone imagery with supported assisted flows, user approval and actual reminder/subscription capabilities. Confirm or qualify automatic-checkout/scheduled-transfer/flight claims rather than implementing new integrations solely to match marketing artwork. Keep provider validation and release work deferred. Preserve visual fidelity using approved truthful copy/artwork; no website chat, financial action, mic access or mobile deep-link CTA should be invented from the illustrated phone controls. Existing Get started/Contact decision remains WEB-024.",
+      "evidence": [
+        "segments/06-beyond-manual-payment/reference/ai-desktop-figma-crop.png",
+        "segments/06-beyond-manual-payment/reference/ai-mobile-figma-canvas.jpg",
+        "src/components/marketing/feature-grid.tsx",
+        "segments/06-beyond-manual-payment/current/landing-dom.txt"
       ]
     }
   ],

@@ -20,7 +20,8 @@ Updated 2026-12-27. **Audit only; no UI or flow implementation yet.** “Wishlis
 | S03 — From Request to Done | **Reviewed:** 6 confirmed gaps and 1 product-copy decision; no implementation. |
 | S04 — More Than a Wallet | **Reviewed:** 6 confirmed gaps and 1 copy/product decision; no implementation. |
 | S05 — One Wallet / Cards With Purpose | Reviewed:2 confirmed gaps and2 reconciliation items; full off-screen variant identity/mobile behavior remain open in WEB-043/044. |
-| Remaining landing-page sections | **Next: AI / Beyond Manual Payment**, then FAQ, closing CTA and footer. Current desktop also has a layer named Prcing; its visible content/scope must be inventoried during the remaining pass, not assumed absent. |
+| S06 — AI / Beyond Manual Payment | Reviewed:1 missing-section UI gap and1 copy/product decision; no implementation. |
+| Remaining landing-page sections | **Next: FAQ / A few things worth knowing**, then closing CTA and footer. Desktop Prcing layer still needs visible-content/scope inventory; no pricing requirement inferred from name alone. |
 | Connected pages: Features, How it works, About and Contact | Routes inventoried; page-by-page Figma review pending. /features was opened only to verify the separation boundary. |
 | Shared footer, legal, fallbacks/404 and cross-page/responsive flows | Full review pending. Privacy entry/return checked only within S01. |
 
@@ -226,7 +227,39 @@ The current main-site captures come from an isolated local `landing` preview wit
 - Source in isolated preview was byte-identical to branch. No environment secrets copied; API proxy pointed to unused local port. No valid form, provider/card operation, live transaction or release action performed. Preview stopped and viewport reset.
 - Wishlist stays live/separate with its current form approved as-is. Mobile signing and deployment remain deferred.
 
-**Next segment:** AI / “Beyond Manual Payment” (the current visible Figma heading; earlier inventory called it Personalized Payment). Review copy, phone artwork, feature list, supported assisted-payment handoffs and desktop/mobile composition. Audit only; S05 decisions remain on this same checklist.
+**S05 handoff:** AI / Beyond Manual Payment reviewed below as S06. S05 off-screen variant and mobile-behavior items remain open on this checklist.
+
+## S06 — AI / Beyond Manual Payment
+
+**1 confirmed missing-section UI gap** and **1 copy/product decision**, WEB-045–046. Layout, typography, rows and artwork are grouped as one complete segment rather than separate missing-component counts. Shared font WEB-004, page order WEB-027 and general acquisition CTA WEB-024 remain cross-references. No application changes.
+
+[Desktop comparison](segments/06-beyond-manual-payment/desktop-figma-vs-current.jpg) · [Mobile comparison](segments/06-beyond-manual-payment/mobile-figma-vs-current.jpg) · [Evidence gallery](segments/06-beyond-manual-payment/index.html) · [Figma desktop AI](https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1537-16373) · [Figma mobile AI wallet](https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1654-56557)
+
+| Aspect | Figma | Current local main landing page |
+| --- | --- | --- |
+| Section | YOUR AI WALLET / Beyond Manual Payment, after Cards | No corresponding section |
+| Story | Subscription management, renewal reminders, approved purchases | Small AI money insights feature about spending answers |
+| Desktop composition | Left heading/three rows; large right phone/glow | Generic icon card in feature grid |
+| Mobile composition | Heading, three rows, phone stacked | Generic compact card only |
+| Artwork | AI phone with example actions/composer | Dedicated section artwork absent |
+| Heading | Geist Medium48px desktop,34px mobile,108% leading | Matching title absent; shared font already WEB-004 |
+| Handoffs | Controls visible inside phone artwork | No live chat/checkout required by this static reference |
+
+- [ ] **WEB-045 — Dedicated Beyond Manual Payment section is missing** (confirmed ui gap). Figma places YOUR AI WALLET / Beyond Manual Payment after Cards With Purpose. Desktop pairs a left introduction and three icon/text rows with a large phone mockup on the right. Mobile stacks the introduction, rows and phone. The rows are Your subscription, taken care of; Never miss a renewal; Tell Bonde what to buy, separated by horizontal dividers. Current landing has no corresponding section or phone artwork; its small AI money insights feature and decorative hero balance preview are different content. The connected /features route has separate AI material but does not fill this missing landing-page segment. **Close when:** Implement this as one complete marketing section in the owning page order, including measured type, eyebrow dot, row icons, copy, dividers, spacing, dark surfaces/glow, phone composition and mobile stack. Desktop inspector1440×1081 with100px padding; mobile390×1387.73 with16px sides,36px gap and named spacing-7xl top/bottom. Heading Geist Medium48px desktop and34px mobile,108% leading. Do not blindly copy suspect -200%/-100% tracking or force fixed height on growing text. Restore readable semantics and responsive artwork without turning illustrated phone controls into a live website chat. Shared font and overall page-order defects remain WEB-004/027.
+
+- [ ] **WEB-046 — AI checkout, subscriptions and mockup capability claims need reconciliation** (design approval). Figma promises recurring subscription-payment management, notifications before renewals and purchase assistance that reviews details and requires approval, then says BONDE’s AI handles the checkout for you. Phone artwork includes Schedule a Payment with automated-transfer wording, Track my spending, Book a flight with itinerary/price-watch wording, and an Ask Bonde anything composer. Earlier approved mobile scope supports assisted merchant checkout/provider-backed bill payments and records missing automatic retail checkout integrations. This audit has not validated automatic checkout, recurring collection, reminder delivery, flight booking or price watch. **Close when:** Before marketing sign-off, align the three descriptions and phone imagery with supported assisted flows, user approval and actual reminder/subscription capabilities. Confirm or qualify automatic-checkout/scheduled-transfer/flight claims rather than implementing new integrations solely to match marketing artwork. Keep provider validation and release work deferred. Preserve visual fidelity using approved truthful copy/artwork; no website chat, financial action, mic access or mobile deep-link CTA should be invented from the illustrated phone controls. Existing Get started/Contact decision remains WEB-024.
+
+### S06 responsive, flow and evidence checks
+
+- Fresh local preview checked at **320×568,390×844,768×1024,1024×768,1440×1100**. Dedicated section absent at every size. Existing landing page has no horizontal overflow; **this is not responsive sign-off for the missing section**. Artwork cropping, large-text layout and real-device rendering remain implementation checks.
+- Read-only source and DOM agree: landing consists of Hero, Features, How it works, Stats and closing CTA. Generic AI feature has no links/buttons/inputs; main content has no chat/composer or payment controls. The /features page contains other AI content, inventoried only; its full page audit is still pending.
+- Phone screenshot labels such as Schedule a Payment, Book a flight and Ask Bonde anything are **illustrated app UI**. No absent website chat/payment/microphone flow was inferred. No separate external CTA destination was established in this Figma section, so no invented handoff defect was added.
+- Desktop reference is crop `(0,3775)–(1440,4856)` of the retained original landing export, corroborated by1440×1081 AI inspector. Mobile is a complete canvas screenshot crop at76% zoom, not an original PNG export; no Figma export settings changed. Heading inspector reports suspect -200%/-100% tracking; reconcile visually instead of copying literally.
+- Comparisons show Figma left and the closest existing generic AI feature right, explicitly labeled as a different, incomplete presentation. No mock after-image was created. Development indicator is preview chrome, not a product defect.
+- Isolated preview source was byte-identical to the branch; no secrets copied and backend proxy pointed to an unused local port. Only informational text was clicked. No form submission, AI request, account linking, subscription action, notification delivery or financial transaction tested. Preview stopped and viewport reset.
+- Wishlist remains live/separate with approved current form unchanged. Mobile signing, provider acceptance and deployment remain deferred.
+
+**Next segment:** FAQ / “A few things worth knowing.” Review question/answer content, accordion behavior, Let’s talk destination, typography, layout and responsive/keyboard states. The desktop layer named Prcing still needs inventory during the remaining pass; no pricing content or required page is inferred from its name alone.
 
 ## Checks and limits (S01 evidence)
 
