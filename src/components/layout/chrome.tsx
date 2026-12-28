@@ -21,10 +21,15 @@ export function Chrome({ children }: { children: ReactNode }) {
   if (bare) return <>{children}</>;
 
   return (
-    <>
+    <div className="figma-site">
+      <a className="skip-link" href="#main-content">
+        Skip to content
+      </a>
       <SiteHeader />
-      <main className="flex-1">{children}</main>
+      <main id="main-content" className="flex-1">
+        {children}
+      </main>
       <SiteFooter />
-    </>
+    </div>
   );
 }

@@ -2,8 +2,8 @@
   "date": "2026-12-28",
   "website_baseline": "f7070018e699bfa796f69aed9c9a38b78e4a1cbc",
   "branch": "feat/mobile-figma-ui-remediation",
-  "mode": "audit_only_no_implementation",
-  "scope": "S01–S11 reviewed through Legal & Policies desktop/mobile against Privacy and Terms. Connected pages, fallback/404 and final cross-page flows plus tracked design/content decisions remain open.",
+  "mode": "implementation_local_review_no_deployment",
+  "scope": "S01–S12 reference/route review performed. S13 first main website and wishlist implementation ready for review; exact artwork/content/adapted-state approvals remain open.",
   "authority": "checklist.md is the single live checklist; this JSON is a dated evidence snapshot.",
   "live_url": "https://www.usebonde.com/",
   "constraints": [
@@ -11,21 +11,22 @@
     "Main site remains a review/development target; no switch or deployment.",
     "Keep website legal and prepared read-only /app fallback paths available.",
     "Mobile signing and deployment stay deferred.",
-    "Finish the segment audits and consolidate the checklist before implementation."
+    "Implementation authorized on 2026-12-28; review local before/after evidence before sign-off. No live switch, signing or deployment."
   ],
   "counts": {
-    "open_confirmed_ui_gaps": 30,
-    "open_confirmed_flow_gaps": 12,
+    "open_confirmed_ui_gaps": 29,
+    "open_confirmed_flow_gaps": 8,
     "open_design_decisions_or_approvals": 15,
     "open_responsive_reviews": 1,
-    "approved_exceptions": 4
+    "approved_exceptions": 4,
+    "resolved_locally": 5
   },
   "findings": [
     {
       "id": "WEB-001",
       "segment": "S01 — Live wishlist and signup entry",
       "kind": "confirmed_flow_gap",
-      "status": "open",
+      "status": "resolved_locally",
       "title": "Wishlist/main-site separation is not implemented independently",
       "observation": "One Next.js application uses a build-time mode flag to choose only the / homepage. /features renders the main marketing content even in the wishlist build. This is a remaining separation requirement, not authorization to change the live site now.",
       "acceptance": "Define and implement an independent main-site boundary while www.usebonde.com remains the live wishlist. Preserve required legal pages and the prepared read-only /app fallback routes. Do not switch the live root to the main landing page.",
@@ -34,26 +35,36 @@
         "src/app/page.tsx:12",
         "src/app/features/page.tsx",
         "local /features observed in wishlist mode"
-      ]
+      ],
+      "remediation": {
+        "status": "verified_locally",
+        "evidence": "segments/13-website-build/implementation.json",
+        "note": "Separate build targets now guard marketing routes; wishlist runtime redirects Features/How/About to its own form. Legal/support/read-only app paths remain available. Hosting/deployment still deferred."
+      }
     },
     {
       "id": "WEB-002",
       "segment": "S01 — Live wishlist and signup entry",
       "kind": "confirmed_flow_gap",
-      "status": "open",
+      "status": "resolved_locally",
       "title": "Wishlist SEO still advertises main-site routes",
       "observation": "The same sitemap includes /features, /how-it-works and /about in both modes, and robots allows all paths. This advertises main-site URLs from the wishlist build; no claim is made about what search engines have indexed.",
       "acceptance": "Make the published sitemap/canonical/robots scope follow the agreed separation. Keep the wishlist and permitted public legal/fallback routes available.",
       "evidence": [
         "src/app/sitemap.ts:5",
         "src/app/robots.ts:8"
-      ]
+      ],
+      "remediation": {
+        "status": "verified_locally",
+        "evidence": "segments/13-website-build/implementation.json",
+        "note": "Mode-aware sitemap/robots excludes main marketing routes from wishlist; aliases not listed as standalone sitemap pages; root canonical added. No indexing/deployment claim."
+      }
     },
     {
       "id": "WEB-003",
       "segment": "S01 — Live wishlist and signup entry",
       "kind": "confirmed_flow_gap",
-      "status": "open",
+      "status": "resolved_locally",
       "title": "Join-wishlist CTA fragment has no destination",
       "observation": "The closing marketing CTA links to /#waitlist. Opening that URL reaches the homepage, but document.getElementById(\"waitlist\") is null, so the intended signup scroll target does not exist.",
       "acceptance": "Give every join-wishlist CTA a valid destination in the separated wishlist, with the form reachable and focus/scroll behavior verified.",
@@ -61,13 +72,18 @@
         "src/components/marketing/cta.tsx:12",
         "src/components/waitlist/waitlist-page.tsx",
         "browser: /#waitlist; form exists; target absent"
-      ]
+      ],
+      "remediation": {
+        "status": "verified_locally",
+        "evidence": "segments/13-website-build/implementation.json",
+        "note": "#waitlist now identifies the preserved form wrapper; main acquisition points to the live wishlist fragment. Updated wishlist artifact is not deployed yet."
+      }
     },
     {
       "id": "WEB-004",
       "segment": "S01 — Live wishlist and signup entry",
       "kind": "confirmed_ui_gap",
-      "status": "open",
+      "status": "resolved_locally",
       "title": "Geist loads but the page renders the system font",
       "observation": "Live www.usebonde.com and the local preview both expose --font-geist-sans, but computed h1/body controls use the system font stack. globals.css does not bind the Tailwind sans token to the loaded Geist variable. Figma specifies Geist.",
       "acceptance": "Wire the intended font token and verify computed type and wrapping across the site, preserving required glyph fallback. Preserve the explicitly approved wishlist form appearance; scope shared font work so it does not silently restyle approved controls.",
@@ -76,7 +92,12 @@
         "src/app/globals.css:55",
         "segments/01-wishlist/live-observation.json",
         "segments/01-wishlist/desktop-metrics.json"
-      ]
+      ],
+      "remediation": {
+        "status": "verified_locally",
+        "evidence": "segments/13-website-build/implementation.json",
+        "note": "Local Geist is mapped to sans; approved form explicitly preserves its old system font, verified against baseline."
+      }
     },
     {
       "id": "WEB-005",
@@ -90,7 +111,12 @@
         "segments/01-wishlist/figma-measurements.json",
         "segments/01-wishlist/desktop-metrics.json",
         "segments/01-wishlist/wishlist-figma-vs-live.jpg"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-006",
@@ -105,7 +131,12 @@
         "src/app/globals.css:93",
         "segments/01-wishlist/desktop-metrics.json",
         "segments/01-wishlist/figma-measurements.json"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-007",
@@ -164,7 +195,12 @@
       "evidence": [
         "src/app/globals.css:91",
         "segments/01-wishlist/figma-measurements.json"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-011",
@@ -178,7 +214,12 @@
         "segments/01-wishlist/wishlist-figma-vs-live.jpg",
         "segments/01-wishlist/desktop-metrics.json",
         "src/components/waitlist/waitlist-page.tsx"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-012",
@@ -192,7 +233,12 @@
         "src/components/waitlist/waitlist-page.tsx:111",
         "src/components/waitlist/waitlist-form.tsx:254",
         "segments/01-wishlist/current/privacy-handoff.jpg"
-      ]
+      ],
+      "remediation": {
+        "status": "decision_open",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-013",
@@ -223,7 +269,12 @@
         "segments/01-wishlist/current/wishlist-320x568.jpg",
         "segments/01-wishlist/current/wishlist-390x844.jpg",
         "segments/01-wishlist/current/wishlist-768x1024.jpg"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-015",
@@ -237,7 +288,12 @@
         "src/components/layout/site-header.tsx",
         "segments/02-header-navigation-hero/reference/header-hero-desktop-figma.png",
         "segments/02-header-navigation-hero/reference/header-hero-mobile-figma-2x.png"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-016",
@@ -252,7 +308,12 @@
         "src/components/marketing/landing-page.tsx",
         "segments/02-header-navigation-hero/responsive-metrics.json",
         "segments/02-header-navigation-hero/menu-observation.json"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-017",
@@ -267,7 +328,12 @@
         "src/config/site.ts",
         "segments/02-header-navigation-hero/reference/header-hero-desktop-figma.png",
         "segments/02-header-navigation-hero/reference/header-hero-mobile-figma-2x.png"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-018",
@@ -281,7 +347,12 @@
         "segments/02-header-navigation-hero/responsive-metrics.json",
         "segments/02-header-navigation-hero/reference/heading-inspector.txt",
         "segments/02-header-navigation-hero/reference/mobile-heading-inspector.txt"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-019",
@@ -295,7 +366,12 @@
         "src/components/marketing/hero.tsx",
         "segments/02-header-navigation-hero/desktop-figma-vs-current.jpg",
         "segments/02-header-navigation-hero/mobile-figma-vs-current.jpg"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-020",
@@ -309,7 +385,12 @@
         "src/components/marketing/product-preview.tsx",
         "segments/02-header-navigation-hero/reference/header-hero-desktop-figma.png",
         "segments/02-header-navigation-hero/reference/header-hero-mobile-figma-2x.png"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-021",
@@ -323,7 +404,12 @@
         "src/components/marketing/hero.tsx",
         "src/app/globals.css",
         "segments/02-header-navigation-hero/desktop-figma-vs-current.jpg"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-022",
@@ -338,20 +424,30 @@
         "src/components/ui/button.tsx",
         "src/components/marketing/hero.tsx",
         "segments/02-header-navigation-hero/reference/header-hero-desktop-figma.png"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-023",
       "segment": "S02 — Main website header/navigation and hero",
       "kind": "confirmed_flow_gap",
-      "status": "open",
+      "status": "resolved_locally",
       "title": "Mobile disclosure does not dismiss with Escape",
       "observation": "At 390px the menu opens and exposes its Get started link; Escape leaves Close menu and aria-expanded=true. Source has only click toggling and CTA-click dismissal; no Escape handler. This is an interaction improvement, not a claim of a Figma-specified animation or modal requirement.",
       "acceptance": "When implementing navigation, support Escape to dismiss and restore focus to the menu button; verify button toggle, keyboard traversal, CTA handoff and state after responsive breakpoint changes.",
       "evidence": [
         "segments/02-header-navigation-hero/menu-observation.json",
         "src/components/layout/site-header.tsx"
-      ]
+      ],
+      "remediation": {
+        "status": "verified_locally",
+        "evidence": "segments/13-website-build/implementation.json",
+        "note": "Escape closes the disclosure and restores focus; mobile section selection closes the menu."
+      }
     },
     {
       "id": "WEB-024",
@@ -366,7 +462,12 @@
         "segments/02-header-navigation-hero/current/get-started-contact.jpg",
         "src/components/layout/site-header.tsx",
         "segments/08-closing-cta/contact-handoff.json"
-      ]
+      ],
+      "remediation": {
+        "status": "decision_open",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-025",
@@ -380,7 +481,12 @@
         "src/components/theme/theme-toggle.tsx",
         "src/components/layout/site-header.tsx",
         "segments/02-header-navigation-hero/reference/header-hero-desktop-figma.png"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-026",
@@ -397,7 +503,12 @@
         "segments/02-header-navigation-hero/reference/header-hero-mobile-figma-2x.png",
         "src/components/marketing/cta.tsx",
         "segments/08-closing-cta/responsive-metrics.json"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-027",
@@ -411,7 +522,12 @@
         "src/components/marketing/landing-page.tsx",
         "segments/03-request-to-done/responsive-metrics.json",
         "segments/03-request-to-done/../02-header-navigation-hero/reference/landing-desktop-figma.png"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-028",
@@ -426,7 +542,12 @@
         "src/components/marketing/landing-page.tsx",
         "segments/03-request-to-done/reference/steps-desktop-figma-crop.png",
         "segments/03-request-to-done/reference/steps-mobile-figma-canvas.jpg"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-029",
@@ -441,7 +562,12 @@
         "segments/03-request-to-done/reference/desktop-heading-inspector.txt",
         "segments/03-request-to-done/reference/mobile-heading-inspector.txt",
         "segments/03-request-to-done/responsive-metrics.json"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-030",
@@ -456,7 +582,12 @@
         "segments/03-request-to-done/responsive-metrics.json",
         "segments/03-request-to-done/desktop-figma-vs-current.jpg",
         "segments/03-request-to-done/mobile-figma-vs-current.jpg"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-031",
@@ -470,7 +601,12 @@
         "src/components/marketing/steps.tsx",
         "segments/03-request-to-done/reference/steps-desktop-figma-crop.png",
         "segments/03-request-to-done/reference/steps-mobile-figma-canvas.jpg"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-032",
@@ -486,7 +622,12 @@
         "segments/03-request-to-done/reference/desktop-section-inspector.txt",
         "segments/03-request-to-done/reference/mobile-section-inspector.txt",
         "segments/03-request-to-done/responsive-metrics.json"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-033",
@@ -500,7 +641,12 @@
         "segments/03-request-to-done/reference/steps-desktop-figma-crop.png",
         "segments/03-request-to-done/reference/steps-mobile-figma-canvas.jpg",
         "src/components/marketing/steps.tsx"
-      ]
+      ],
+      "remediation": {
+        "status": "decision_open",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-034",
@@ -515,7 +661,12 @@
         "src/components/marketing/landing-page.tsx",
         "segments/04-more-than-a-wallet/reference/features-desktop-figma-crop.png",
         "segments/04-more-than-a-wallet/reference/features-mobile-figma-canvas.jpg"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-035",
@@ -530,7 +681,12 @@
         "segments/04-more-than-a-wallet/responsive-metrics.json",
         "segments/04-more-than-a-wallet/desktop-figma-vs-current.jpg",
         "segments/04-more-than-a-wallet/mobile-figma-vs-current.jpg"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-036",
@@ -545,7 +701,12 @@
         "segments/04-more-than-a-wallet/reference/features-desktop-figma-crop.png",
         "segments/04-more-than-a-wallet/reference/features-mobile-figma-canvas.jpg",
         "segments/04-more-than-a-wallet/responsive-metrics.json"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-037",
@@ -561,7 +722,12 @@
         "segments/04-more-than-a-wallet/reference/desktop-heading-inspector.txt",
         "segments/04-more-than-a-wallet/reference/mobile-heading-inspector.txt",
         "segments/04-more-than-a-wallet/responsive-metrics.json"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-038",
@@ -578,7 +744,12 @@
         "segments/04-more-than-a-wallet/reference/desktop-section-inspector.txt",
         "segments/04-more-than-a-wallet/reference/mobile-section-inspector.txt",
         "segments/04-more-than-a-wallet/responsive-metrics.json"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-039",
@@ -593,7 +764,12 @@
         "src/components/marketing/feature-grid.tsx",
         "segments/04-more-than-a-wallet/current/features-dom.txt",
         "segments/04-more-than-a-wallet/responsive-metrics.json"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-040",
@@ -607,7 +783,12 @@
         "src/components/marketing/feature-grid.tsx",
         "segments/04-more-than-a-wallet/reference/features-desktop-figma-crop.png",
         "segments/04-more-than-a-wallet/reference/features-mobile-figma-canvas.jpg"
-      ]
+      ],
+      "remediation": {
+        "status": "decision_open",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-041",
@@ -623,7 +804,12 @@
         "segments/05-cards-with-purpose/reference/cards-desktop-figma-crop.png",
         "segments/05-cards-with-purpose/reference/mobile-variant-inventory.txt",
         "segments/05-cards-with-purpose/responsive-metrics.json"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-042",
@@ -638,7 +824,12 @@
         "segments/05-cards-with-purpose/reference/cards-mobile-figma-canvas.jpg",
         "segments/05-cards-with-purpose/responsive-metrics.json",
         "segments/05-cards-with-purpose/current/landing-dom.txt"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-043",
@@ -652,7 +843,12 @@
         "segments/05-cards-with-purpose/reference/mobile-section-inspector.txt",
         "segments/05-cards-with-purpose/reference/mobile-collection-inspector.txt",
         "segments/05-cards-with-purpose/reference/cards-mobile-figma-canvas.jpg"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-044",
@@ -669,7 +865,12 @@
         "segments/05-cards-with-purpose/reference/cards-desktop-figma-crop.png",
         "segments/10-frame-inventory/reference/sixth-card-title.txt",
         "segments/10-frame-inventory/reference/sixth-card-title-inspector.jpg"
-      ]
+      ],
+      "remediation": {
+        "status": "decision_open",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First three cards use retained Figma artwork. Last three use the supplied app pattern as proposed illustrations; exact off-screen artwork/category copy still need Figma confirmation. Verbatim Budget-Lockrd spelling retained pending copy approval."
+      }
     },
     {
       "id": "WEB-045",
@@ -687,7 +888,12 @@
         "segments/06-beyond-manual-payment/reference/desktop-section-inspector.txt",
         "segments/06-beyond-manual-payment/reference/mobile-section-inspector.txt",
         "segments/06-beyond-manual-payment/responsive-metrics.json"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-046",
@@ -702,7 +908,12 @@
         "segments/06-beyond-manual-payment/reference/ai-mobile-figma-canvas.jpg",
         "src/components/marketing/feature-grid.tsx",
         "segments/06-beyond-manual-payment/current/landing-dom.txt"
-      ]
+      ],
+      "remediation": {
+        "status": "decision_open",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-047",
@@ -722,7 +933,12 @@
         "segments/11-legal-policies/reference/desktop-faq-inspector.txt",
         "segments/11-legal-policies/reference/mobile-faq-inspector.txt",
         "segments/11-legal-policies/responsive-metrics.json"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-048",
@@ -739,7 +955,12 @@
         "segments/07-faq/contact-handoff.json",
         "src/app/contact/page.tsx",
         "segments/11-legal-policies/link-checks.json"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-049",
@@ -755,7 +976,12 @@
         "segments/07-faq/reference/collapsed-question-inspector.txt",
         "segments/07-faq/reference/support-action-inspector.txt",
         "segments/07-faq/contact-handoff.json"
-      ]
+      ],
+      "remediation": {
+        "status": "decision_open",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "Six reference questions/first answer retained. Five missing answers use a Contact-team handoff, not invented product/trial/team claims. Copy/scope approval remains required."
+      }
     },
     {
       "id": "WEB-050",
@@ -771,7 +997,12 @@
         "segments/08-closing-cta/reference/mobile-heading-inspector.txt",
         "segments/08-closing-cta/responsive-metrics.json",
         "segments/08-closing-cta/desktop-figma-vs-current.jpg"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-051",
@@ -789,7 +1020,12 @@
         "segments/08-closing-cta/reference/cta-desktop-figma-crop.png",
         "segments/08-closing-cta/reference/cta-mobile-figma-canvas.jpg",
         "segments/08-closing-cta/responsive-metrics.json"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-052",
@@ -807,7 +1043,12 @@
         "segments/09-shared-footer/reference/desktop-footer-inspector.txt",
         "segments/09-shared-footer/reference/mobile-footer-inspector.txt",
         "segments/09-shared-footer/responsive-metrics.json"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-053",
@@ -824,7 +1065,12 @@
         "segments/09-shared-footer/reference/footer-desktop-figma-crop.png",
         "segments/09-shared-footer/reference/footer-mobile-figma-canvas.jpg",
         "segments/09-shared-footer/responsive-metrics.json"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-054",
@@ -840,7 +1086,12 @@
         "segments/09-shared-footer/reference/footer-desktop-figma-crop.png",
         "segments/09-shared-footer/reference/footer-mobile-figma-canvas.jpg",
         "segments/09-shared-footer/responsive-metrics.json"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-055",
@@ -856,7 +1107,12 @@
         "segments/09-shared-footer/reference/footer-desktop-figma-crop.png",
         "segments/09-shared-footer/reference/footer-mobile-figma-canvas.jpg",
         "segments/09-shared-footer/figma-and-preview.json"
-      ]
+      ],
+      "remediation": {
+        "status": "decision_open",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "Working Explore/About/Contact/legal/social destinations provided. Guides/What’s new/Careers/Security and Facebook lack destinations and remain non-link labels, pending approval; no guessed URLs."
+      }
     },
     {
       "id": "WEB-056",
@@ -872,7 +1128,12 @@
         "segments/09-shared-footer/reference/footer-desktop-figma-crop.png",
         "segments/09-shared-footer/reference/footer-mobile-figma-canvas.jpg",
         "segments/09-shared-footer/responsive-metrics.json"
-      ]
+      ],
+      "remediation": {
+        "status": "decision_open",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-057",
@@ -889,7 +1150,12 @@
         "segments/10-frame-inventory/reference/prcing-late-visible-plan-layers.txt",
         "segments/10-frame-inventory/reference/problem-heading-inspector.txt",
         "segments/10-frame-inventory/sandbox-observations.json"
-      ]
+      ],
+      "remediation": {
+        "status": "decision_open",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-058",
@@ -905,7 +1171,12 @@
         "segments/10-frame-inventory/reference/root-layer-inventory.txt",
         "segments/10-frame-inventory/reference/sandbox-page-inventory.txt",
         "segments/09-shared-footer/figma-and-preview.json"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-059",
@@ -923,7 +1194,12 @@
         "segments/11-legal-policies/reference/legal-heading-match-0.txt",
         "segments/11-legal-policies/reference/legal-heading-match-1.txt",
         "segments/11-legal-policies/responsive-metrics.json"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-060",
@@ -943,7 +1219,12 @@
         "segments/11-legal-policies/reference/mobile-body-type.txt",
         "segments/11-legal-policies/reference/mobile-privacy-title-type.txt",
         "segments/11-legal-policies/responsive-metrics.json"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-061",
@@ -962,7 +1243,12 @@
         "segments/11-legal-policies/reference/mobile-content-overview.jpg",
         "segments/11-legal-policies/link-checks.json",
         "segments/11-legal-policies/responsive-metrics.json"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+      }
     },
     {
       "id": "WEB-062",
@@ -981,7 +1267,12 @@
         "segments/11-legal-policies/reference/mobile-content-overview.jpg",
         "segments/11-legal-policies/reference/mobile-faq.jpg",
         "segments/11-legal-policies/reference/desktop-policy-selector.jpg"
-      ]
+      ],
+      "remediation": {
+        "status": "implemented_pending_review",
+        "evidence": "segments/13-website-build/index.html",
+        "note": "Shared hero/article/contextual legal navigation implemented; original substantive legal text/dates retained. Mobile policy navigation is an adaptation. AI policy content and legal-page FAQ remain deferred for content/scope approval."
+      }
     }
   ],
   "checks": [
@@ -1009,5 +1300,6 @@
         "Mobile signing and deployment deferred."
       ]
     }
-  ]
+  ],
+  "baseline_notice": "Finding observations describe the audit baseline f7070018; remediation fields and S13 captures describe the current implementation."
 }

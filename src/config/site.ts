@@ -8,7 +8,7 @@ export const siteConfig = {
   fullName: "Bonde",
   /** Registered entity name used in copyright lines. */
   legalName: "BONDE TECHNOLOGIES AND INNOVATIONS LIMITED",
-  tagline: "Your money, with an AI that actually gets you.",
+  tagline: "The AI Wallet Protects Your Money",
   description:
     "Bonde is an AI-powered fintech app that helps you spend, save and move money with confidence — smart insights, virtual cards and instant transfers in one place.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3002",

@@ -1,0 +1,49 @@
+{
+  "menu": {
+    "expanded": "false",
+    "focus": "Open menu"
+  },
+  "faq": [
+    {
+      "open": true,
+      "question": "What is Bonde?"
+    },
+    {
+      "open": false,
+      "question": "How does Bonde’s AI spending assistant work?"
+    },
+    {
+      "open": false,
+      "question": "Can I connect my existing bank accounts?"
+    },
+    {
+      "open": false,
+      "question": "How does Bonde keep my money secure?"
+    },
+    {
+      "open": false,
+      "question": "What happens after my free trial?"
+    },
+    {
+      "open": true,
+      "question": "Can I invite my team?"
+    }
+  ],
+  "carousel": {
+    "previousDisabled": false,
+    "scrollLeft": 256
+  },
+  "carouselEnd": {
+    "endDisabled": true,
+    "lastRight": 358.5,
+    "lastTitle": "Budget-Lockrd Card",
+    "scrollLeft": 1425,
+    "trackRight": 375
+  },
+  "faqKeyboard": true,
+  "sectionNavigation": {
+    "hash": "#features",
+    "menuOpen": false,
+    "target": true
+  }
+}

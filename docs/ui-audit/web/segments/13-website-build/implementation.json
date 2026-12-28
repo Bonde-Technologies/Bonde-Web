@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-28",
+  "branch": "feat/mobile-figma-ui-remediation",
+  "status": "implemented_pending_visual_and_content_signoff",
+  "baseline_source": "f7070018e699bfa796f69aed9c9a38b78e4a1cbc",
+  "audit_baseline_commit": "a1d3830",
+  "live_site_changed": false,
+  "deployment": "not_performed",
+  "signing": "deferred",
+  "mobile_repository_changed": false,
+  "wishlist_form_source_changed": false,
+  "form_style_preservation": "All captured field/button properties equal at1440px and390px; protected source hashes retained.",
+  "checks": {
+    "lint": "passed",
+    "typescript": "passed",
+    "website_production_build": "passed, exit0",
+    "wishlist_production_build": "passed, exit0",
+    "app_link_tests": {
+      "passed": 21,
+      "failed": 0,
+      "base": "isolated wishlist localhost3405"
+    },
+    "site_boundary_tests": {
+      "passed": 5,
+      "failed": 0,
+      "bases": [
+        "isolated website localhost3404",
+        "isolated wishlist localhost3405"
+      ]
+    },
+    "homepage_responsiveness": {
+      "widths": [
+        320,
+        390,
+        768,
+        1024,
+        1440
+      ],
+      "document_overflow": false,
+      "offscreen_headings": false,
+      "main_images_loaded": true
+    },
+    "connected_pages": "1440px/390px no document overflow; Features/How alias their owner sections",
+    "interactions": [
+      "Menu Escape closes and returns focus",
+      "Mobile Features navigation closes menu and reaches #features",
+      "Card carousel reaches final Budget-Lockrd offering and disables Next",
+      "FAQ keyboard activation and collapse",
+      "Empty wishlist submit focuses first invalid field without API signup"
+    ],
+    "preview_servers": "stopped",
+    "viewport_override": "reset"
+  },
+  "remaining": [
+    "Exact artwork for last three offerings and Category-Locked copy",
+    "Five FAQ answers and business/trial/team/product claims",
+    "Pre-release store badges/wishlist acquisition treatment approval",
+    "Unknown footer destinations and Facebook profile",
+    "Footer copyright/company copy review",
+    "Muted pricing/positioning exclusion scope",
+    "About/Contact/404 shared-system adaptation approval",
+    "Mobile legal selector, AI-policy content and legal FAQ scope",
+    "Final full-gallery Figma visual sign-off"
+  ],
+  "notes": [
+    "One initial app-link invocation lacked the nondefault preview base; explicit-base rerun passed all21.",
+    "Restricted subprocess build could not parse TypeScript configuration; isolated approved builds compiled and generated all pages.",
+    "Figma placeholder legal text and dates were not copied.",
+    "Main page text/control structure is HTML, with decorative artwork cropped from retained original Figma exports. Last three card visuals use the supplied app pattern as review proposals.",
+    "Source audit observations are preserved as historical baseline; remediation fields describe the current implementation.",
+    "No valid form submission, email, financial/provider action, signing, push or deployment."
+  ]
+}

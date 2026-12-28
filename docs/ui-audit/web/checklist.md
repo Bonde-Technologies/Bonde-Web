@@ -1,6 +1,6 @@
 # Web app audit — one checklist
 
-Updated 2026-12-28. **Audit only; no UI or flow implementation yet.** “Wishlist” is the pre-launch waitlist page in the code.
+Updated 2026-12-28. **Implementation now authorized; local review build available. No deployment.** Historical observations below describe the pre-change audit; S13/remediation notes supersede “no implementation” statements. “Wishlist” is the pre-launch waitlist page in the code.
 
 ## Settled scope
 
@@ -9,7 +9,7 @@ Updated 2026-12-28. **Audit only; no UI or flow implementation yet.** “Wishlis
 - The main website is reviewed independently; do not switch the live homepage or deploy changes.
 - Preserve required legal pages and the prepared read-only `/app/...` fallback paths through separation.
 - Mobile signing and deployment remain deferred.
-- Collect the remaining segment findings here before making implementation changes.
+- User authorized the main website build and wishlist surroundings update on 2026-12-28. Keep the approved wishlist form unchanged; retain unresolved references/content in this checklist.
 
 ## Coverage and next segment
 
@@ -25,11 +25,50 @@ Updated 2026-12-28. **Audit only; no UI or flow implementation yet.** “Wishlis
 | S08 — Closing CTA | Reviewed:2 confirmed UI gaps; existing WEB-003/024/026 cover acquisition/store decisions. |
 | S09 — Shared footer | Reviewed:3 confirmed gaps and2 destination/content decisions;legal navigation/return checked. |
 | S10 — Remaining Figma frame inventory | Reviewed: four primary landing/legal owners, two wishlist variants, two non-rendering sections, root assets and Sandbox references classified; WEB-057/058 added as scope decisions. |
-| Connected pages: Features, How it works, About and Contact | Routes inventoried; page-by-page Figma review pending. /features was opened only to verify the separation boundary. |
+| S12 — Connected routes and fallback | Reviewed before/after at desktop/mobile. Features/How now alias designed owner sections; About/Contact/404 adaptations remain WEB-058. |
 | S11 — Legal & Policies desktop/mobile against Privacy and Terms | Reviewed:2 UI gaps,1 contextual-navigation gap,1 reference/content decision; working routes/contact/home handoffs and five responsive sizes checked. |
 | Fallbacks/404 and final cross-page/responsive flows | Full review pending; do not treat partial route checks as overall sign-off. |
 
-**This is not the completed web audit.** Do not treat unreviewed segments as matching Figma. The main visible landing inventory is mapped; connected-page and final shared-flow reviews remain before completion.
+**First build is ready for review, not strict visual sign-off.** Remaining exact-asset, content and adapted-state decisions are listed in S13. Historical audit totals below are dated snapshots.
+
+## Current implementation — S12 / S13
+
+**2026-12-28:** main website and wishlist surroundings implemented on the existing branch. [Full review gallery and before/after images](segments/13-website-build/index.html) · [Build record](segments/13-website-build/implementation.json).
+
+### S12 — Remaining connected routes and fallback review
+
+Features, How it works, About, Contact and a deliberate missing-page route were inspected at1440px/390px without overflow before changes. [Evidence](segments/12-connected-routes/route-checks.json). No dedicated authoritative owner frames exist in the inspected Figma website groups for these extra pages. Features/How now alias the actual landing owner sections; About/Contact/404 remain shared-system adaptations under WEB-058. Read-only app-link fallbacks remain covered by the existing routing contract and21 HTTP tests.
+
+### S13 — Main website build
+
+- Eight visible landing sections now follow the established Figma composition: hero, three-step flow, four feature panels, separated card carousel, AI, FAQ, closing CTA and grouped footer. Text/structure/navigation are HTML; supplied artwork is decorative image content.
+- Geist loaded locally and bound to sans. Main dark shell, menu, section anchors, card next/previous, keyboard FAQ and skip link implemented. Escape/focus return and carousel last-card access verified. No automatic/delayed carousel motion.
+- Features/How resolve to their owning landing sections. Wishlist mode guards Features/How/About and its sitemap/robots; legal/support/read-only app fallback paths stay available. Independent build commands added; no new domain or deployment chosen.
+- Privacy/Terms share the designed legal hero, contextual navigation and article shell while preserving their original substantive wording/dates. Mobile document navigation is an adaptation awaiting approval. No placeholder legal prose was copied.
+
+### S13 — Wishlist and approved form
+
+- Surrounding typography, hero width, copy color, wordmark, spacing and social accents updated. Responsive vertical reflow retained; form wrapper provides the previously missing `#waitlist` target.
+- **Form source and shared input source remain byte-identical.** Desktop/mobile computed style comparisons match every captured field/button property: system-font stack,54px fields,14px corners,52px button,#FF5722 submit color, four fields and420px desktop/343px phone form widths. [Baseline comparison](segments/13-website-build/form-preservation.json).
+- Empty local submission still focuses/flags first name. No valid signup, message, provider action or email sent. Actual live wishlist remains untouched until a separately authorized deployment.
+
+### Remaining strict-match/content checklist
+
+These remain in the existing IDs, not new duplicate findings:
+
+- **WEB-044:** verify exact last-three card artwork and Category-Locked description. Current last three illustrations are proposals using the supplied app pattern. Figma’s Budget-Lockrd typo is retained until copy approval.
+- **WEB-049:** approve product/business/trial/team FAQ claims and supply five missing answers. Current missing answers lead to Contact; the first answer is the reference copy.
+- **WEB-024/026:** pre-release acquisition uses the live wishlist; store artwork is visibly Coming soon until real release links exist. Signing/release/deployment remain deferred.
+- **WEB-055/056:** confirm missing footer destinations/Facebook and final copyright/company wording. No fake links; current year and registered name retained.
+- **WEB-057:** muted pricing/positioning/template experiments excluded from the rendered main design; no billing or template features introduced.
+- **WEB-058/062:** approve About/Contact/404 and mobile legal-navigation adaptations, AI-policy content and legal FAQ scope. These cannot be certified as exact dedicated frames.
+- **Visual sign-off:** review all full-page desktop/mobile captures against the original Figma. First build includes revised artwork crops and responsive layout; it is not certified pixel-identical. UI findings without final sign-off remain unchecked.
+
+### Verification and boundaries
+
+Lint, TypeScript, separate main/wishlist production builds,21 app-link tests and5 site-boundary tests recorded in the build record. Five viewport captures per homepage (320,390,768,1024,1440px) have no document overflow or off-screen headings. Connected/legal pages checked at1440px and390px; legal links remain reachable. Mobile repository untouched. Nothing signed, pushed, published or deployed.
+
+**Locally resolved:** WEB-001/002/003/004/023. Other confirmed UI/flow IDs have first implementations available for review and remain open conservatively; design decisions are not silently marked approved. Current machine-readable counts are in audit.json.
 
 ## S01 — Wishlist and signup entry
 
@@ -47,13 +86,13 @@ Updated 2026-12-28. **Audit only; no UI or flow implementation yet.** “Wishlis
 | Signup fields | Email only | First name, last name, email, phone; all required by API |
 | Page/frame height at 1440×1038 viewport | 1038px | 1221px full document |
 
-- [ ] **WEB-001 — Wishlist/main-site separation is not implemented independently** (confirmed flow gap). One Next.js application uses a build-time mode flag to choose only the / homepage. /features renders the main marketing content even in the wishlist build. This is a remaining separation requirement, not authorization to change the live site now. **Close when:** Define and implement an independent main-site boundary while www.usebonde.com remains the live wishlist. Preserve required legal pages and the prepared read-only /app fallback routes. Do not switch the live root to the main landing page.
+- [x] **WEB-001 — Wishlist/main-site separation is not implemented independently** (confirmed flow gap). One Next.js application uses a build-time mode flag to choose only the / homepage. /features renders the main marketing content even in the wishlist build. This is a remaining separation requirement, not authorization to change the live site now. **Close when:** Define and implement an independent main-site boundary while www.usebonde.com remains the live wishlist. Preserve required legal pages and the prepared read-only /app fallback routes. Do not switch the live root to the main landing page. **Build update:** Separate build targets now guard marketing routes; wishlist runtime redirects Features/How/About to its own form. Legal/support/read-only app paths remain available. Hosting/deployment still deferred.
 
-- [ ] **WEB-002 — Wishlist SEO still advertises main-site routes** (confirmed flow gap). The same sitemap includes /features, /how-it-works and /about in both modes, and robots allows all paths. This advertises main-site URLs from the wishlist build; no claim is made about what search engines have indexed. **Close when:** Make the published sitemap/canonical/robots scope follow the agreed separation. Keep the wishlist and permitted public legal/fallback routes available.
+- [x] **WEB-002 — Wishlist SEO still advertises main-site routes** (confirmed flow gap). The same sitemap includes /features, /how-it-works and /about in both modes, and robots allows all paths. This advertises main-site URLs from the wishlist build; no claim is made about what search engines have indexed. **Close when:** Make the published sitemap/canonical/robots scope follow the agreed separation. Keep the wishlist and permitted public legal/fallback routes available. **Build update:** Mode-aware sitemap/robots excludes main marketing routes from wishlist; aliases not listed as standalone sitemap pages; root canonical added. No indexing/deployment claim.
 
-- [ ] **WEB-003 — Join-wishlist CTA fragment has no destination** (confirmed flow gap). The closing marketing CTA links to /#waitlist. Opening that URL reaches the homepage, but document.getElementById("waitlist") is null, so the intended signup scroll target does not exist. **Close when:** Give every join-wishlist CTA a valid destination in the separated wishlist, with the form reachable and focus/scroll behavior verified.
+- [x] **WEB-003 — Join-wishlist CTA fragment has no destination** (confirmed flow gap). The closing marketing CTA links to /#waitlist. Opening that URL reaches the homepage, but document.getElementById("waitlist") is null, so the intended signup scroll target does not exist. **Close when:** Give every join-wishlist CTA a valid destination in the separated wishlist, with the form reachable and focus/scroll behavior verified. **Build update:** #waitlist now identifies the preserved form wrapper; main acquisition points to the live wishlist fragment. Updated wishlist artifact is not deployed yet.
 
-- [ ] **WEB-004 — Geist loads but the page renders the system font** (confirmed ui gap). Live www.usebonde.com and the local preview both expose --font-geist-sans, but computed h1/body controls use the system font stack. globals.css does not bind the Tailwind sans token to the loaded Geist variable. Figma specifies Geist. **Close when:** Wire the intended font token and verify computed type and wrapping across the site, preserving required glyph fallback. Preserve the explicitly approved wishlist form appearance; scope shared font work so it does not silently restyle approved controls.
+- [x] **WEB-004 — Geist loads but the page renders the system font** (confirmed ui gap). Live www.usebonde.com and the local preview both expose --font-geist-sans, but computed h1/body controls use the system font stack. globals.css does not bind the Tailwind sans token to the loaded Geist variable. Figma specifies Geist. **Close when:** Wire the intended font token and verify computed type and wrapping across the site, preserving required glyph fallback. Preserve the explicitly approved wishlist form appearance; scope shared font work so it does not silently restyle approved controls. **Build update:** Local Geist is mapped to sans; approved form explicitly preserves its old system font, verified against baseline.
 
 - [ ] **WEB-005 — Hero title size, weight and width differ** (confirmed ui gap). At 1440×1038, live/local h1 is 72px/800 with 79.2px line-height in an 896px-wide box, wrapping to three lines. Figma is Geist 64px/700, 80px line-height, 1024px wide and two lines. **Close when:** Match the measured owning desktop title and recheck responsive wrapping after font correction.
 
@@ -99,7 +138,7 @@ The current main-site captures come from an isolated local `landing` preview wit
 
 - [ ] **WEB-022 — Main-site action palette and geometry differ** (confirmed ui gap). Current header/hero actions use the shared muted primary token (dark oklch(0.68 0.14 36.57)) and compact rounded rectangles. Figma uses a vivid orange pill header action; hero store actions use store-specific black badges. Current fallback actions add Get started/See features below the copy. Store availability/destination is tracked separately from appearance in WEB-024/026. **Close when:** Match main-site control tokens, dimensions, labels and placement for the agreed pre-release CTA treatment. Keep approved wishlist controls unchanged.
 
-- [ ] **WEB-023 — Mobile disclosure does not dismiss with Escape** (confirmed flow gap). At 390px the menu opens and exposes its Get started link; Escape leaves Close menu and aria-expanded=true. Source has only click toggling and CTA-click dismissal; no Escape handler. This is an interaction improvement, not a claim of a Figma-specified animation or modal requirement. **Close when:** When implementing navigation, support Escape to dismiss and restore focus to the menu button; verify button toggle, keyboard traversal, CTA handoff and state after responsive breakpoint changes.
+- [x] **WEB-023 — Mobile disclosure does not dismiss with Escape** (confirmed flow gap). At 390px the menu opens and exposes its Get started link; Escape leaves Close menu and aria-expanded=true. Source has only click toggling and CTA-click dismissal; no Escape handler. This is an interaction improvement, not a claim of a Figma-specified animation or modal requirement. **Close when:** When implementing navigation, support Escape to dismiss and restore focus to the menu button; verify button toggle, keyboard traversal, CTA handoff and state after responsive breakpoint changes. **Build update:** Escape closes the disclosure and restores focus; mobile section selection closes the menu.
 
 - [ ] **WEB-024 — Get started destination needs pre-release intent** (design approval). Current header and hero Get started both reach /contact, which renders the general Let’s talk name/email/message form. Figma shows a Get started header action and store-led hero, but a working prototype destination was not established in this audit. Contact may be a deliberate temporary handoff; it is not account creation. S08 also verified closing Get started → /contact → home without submission; intended acquisition destination remains undecided. **Close when:** Choose an explicit honest pre-release destination/label after the audit, normally the separate live wishlist if that is the intended acquisition flow. Do not silently promise account creation or publish the main site.
 

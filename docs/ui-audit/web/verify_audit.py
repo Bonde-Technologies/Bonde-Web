@@ -10,19 +10,20 @@ proof = json.loads((HERE / 'verification.json').read_text())
 for bucket in ['source_sha256', 'context_source_sha256', 'evidence_sha256']:
     for name, digest in proof[bucket].items():
         assert hashlib.sha256((ROOT / name).read_bytes()).hexdigest() == digest, name
-assert not subprocess.check_output(['git', 'diff', proof['baseline'], '--', 'src', 'public', 'next.config.ts', 'package.json', 'package-lock.json', 'AGENTS.md'], cwd=ROOT)
+assert proof['mode'] == 'implementation_local_review_no_deployment'
+assert proof['deployment'] == 'not_performed' and proof['mobile_signing'] == 'deferred'
 assert subprocess.check_output(['git', '-C', '../Bonde-Mobile', 'rev-parse', '--short=8', 'HEAD'], cwd=ROOT, text=True).strip() == proof['mobile_commit']
 assert not subprocess.check_output(['git', '-C', '../Bonde-Mobile', 'status', '--porcelain'], cwd=ROOT)
 audit = json.loads((HERE / 'audit.json').read_text())
 assert len(audit['findings']) == 62
 assert [x['id'] for x in audit['findings']] == [f'WEB-{i:03}' for i in range(1, 63)]
-assert sum(x['status'] == 'open' and x['kind'].startswith('confirmed_') for x in audit['findings']) == 42
+assert sum(x['status'] == 'open' and x['kind'].startswith('confirmed_') for x in audit['findings']) == 37
 assert {x['id'] for x in audit['findings'] if x['status'] == 'approved_exception'} == {'WEB-007', 'WEB-008', 'WEB-009', 'WEB-013'}
 checklist = (HERE / 'checklist.md').read_text()
-assert len(re.findall(r'^- \[ \] \*\*WEB-', checklist, re.M)) == 58
-assert len(re.findall(r'^- \[x\] \*\*WEB-', checklist, re.M)) == 4
+assert len(re.findall(r'^- \[ \] \*\*WEB-', checklist, re.M)) == 53
+assert len(re.findall(r'^- \[x\] \*\*WEB-', checklist, re.M)) == 9
 for f in audit['findings']:
-    checked = 'x' if f['status'] == 'approved_exception' else ' '
+    checked = 'x' if f['status'] in ['approved_exception','resolved_locally'] else ' '
     assert f"- [{checked}] **{f['id']} — {f['title']}**" in checklist
 approval = json.loads((HERE / 'approvals/2026-12-27-wishlist-form.json').read_text())
 assert len(approval['closed_ids']) == 4
@@ -94,6 +95,24 @@ s11flows = json.loads((HERE / 'segments/11-legal-policies/link-checks.json').rea
 assert s11flows['termsToPrivacy']['url'].endswith('/privacy') and s11flows['privacyToTerms']['url'].endswith('/terms')
 assert s11flows['contactBack']['url'].endswith('/privacy') and s11flows['home']['url'].endswith(':3403/')
 assert all(s11flows[key]['url'].endswith('/contact') and not s11flows[key]['submitted'] for key in ['privacyContact','termsContact'])
+build_dir = HERE / 'segments/13-website-build'
+for file in ['main-metrics.json','wishlist-metrics.json']:
+    observations = json.loads((build_dir / file).read_text())
+    assert [x['width'] for x in observations] == [1440,1024,768,390,320]
+    assert all(x['documentWidth'] <= x['width'] for x in observations)
+    if file == 'main-metrics.json':
+        assert all(not x['images'] and not x['headingsOutside'] for x in observations)
+form_baseline = json.loads((HERE / 'approved-form-baseline.json').read_text())
+assert hashlib.sha256((ROOT / 'src/components/waitlist/waitlist-form.tsx').read_bytes()).hexdigest() == form_baseline['source_sha256']
+assert hashlib.sha256((ROOT / 'src/components/ui/input.tsx').read_bytes()).hexdigest() == form_baseline['shared_input_sha256']
+form_proof = json.loads((build_dir / 'form-preservation.json').read_text())
+assert [x['width'] for x in form_proof['matches']] == [1440,390]
+assert all(x['all_captured_field_and_button_properties_equal'] for x in form_proof['matches'])
+ui = json.loads((build_dir / 'ui-checks.json').read_text())
+assert ui['menu'] == {'expanded':'false','focus':'Open menu'}
+assert ui['carouselEnd']['endDisabled'] and ui['carouselEnd']['lastRight'] <= ui['carouselEnd']['trackRight']
+assert ui['faqKeyboard'] and ui['sectionNavigation'] == {'hash':'#features','menuOpen':False,'target':True}
+assert {x['id'] for x in audit['findings'] if x['status'] == 'resolved_locally'} == {'WEB-001','WEB-002','WEB-003','WEB-004','WEB-023'}
 for doc in [HERE / 'checklist.md', *HERE.glob('segments/*/index.html')]:
     text = doc.read_text()
     links = re.findall(r'\]\(([^)]+)\)', text) if doc.suffix == '.md' else re.findall(r'(?:src|href)="([^"]+)"', text)
@@ -101,4 +120,4 @@ for doc in [HERE / 'checklist.md', *HERE.glob('segments/*/index.html')]:
         if link.startswith(('https:', 'http:', '#')):
             continue
         assert (doc.parent / link.split('#')[0]).is_file(), (doc, link)
-print('Verified: S01–S11 audited; 42 open confirmed gaps, 15 decisions, 1 responsive review, 4 approved form exceptions. App source unchanged; signing/deployment deferred.')
+print('Verified S01–S13: current source/evidence hashes; 5 locally resolved items; protected wishlist form/styles; 320–1440px captures; mobile unchanged; no deployment/signing.')

@@ -1,3 +1,5 @@
+import { redirect } from "next/navigation";
+import { isWaitlistMode } from "@/config/site-mode";
 import type { Metadata } from "next";
 import { HeartHandshake, Lightbulb, Lock } from "lucide-react";
 
@@ -32,6 +34,7 @@ const VALUES = [
 ];
 
 export default function AboutPage() {
+  if (isWaitlistMode()) redirect("/#waitlist");
   return (
     <>
       <PageHero
@@ -43,27 +46,37 @@ export default function AboutPage() {
       <Section>
         <div className="mx-auto max-w-3xl space-y-6 text-center">
           <p className="text-lg text-muted-foreground text-pretty">
-            Bonde started with a simple frustration: managing money means juggling apps,
-            spreadsheets and statements that never quite add up. We believed there had to be a
-            calmer way — one place that understands your money and helps you act on it.
+            Bonde started with a simple frustration: managing money means
+            juggling apps, spreadsheets and statements that never quite add up.
+            We believed there had to be a calmer way — one place that
+            understands your money and helps you act on it.
           </p>
           <p className="text-lg text-muted-foreground text-pretty">
-            So we built an AI-powered fintech app that does the thinking with you. Bonde puts your
-            spending, saving and sending in one place, then explains it in language that actually
-            helps you make better decisions.
+            So we built an AI-powered fintech app that does the thinking with
+            you. Bonde puts your spending, saving and sending in one place, then
+            explains it in language that actually helps you make better
+            decisions.
           </p>
         </div>
       </Section>
 
-      <Section className="border-y border-border/60 bg-muted/20" eyebrow="Our values">
+      <Section
+        className="border-y border-border/60 bg-muted/20"
+        eyebrow="Our values"
+      >
         <div className="grid gap-6 md:grid-cols-3">
           {VALUES.map((value) => (
-            <div key={value.title} className="rounded-2xl border border-border/60 bg-card p-6">
+            <div
+              key={value.title}
+              className="rounded-2xl border border-border/60 bg-card p-6"
+            >
               <span className="flex size-11 items-center justify-center rounded-lg bg-primary/10 text-primary">
                 <value.icon className="size-5" />
               </span>
               <h3 className="mt-4 font-semibold">{value.title}</h3>
-              <p className="mt-2 text-sm text-muted-foreground text-pretty">{value.body}</p>
+              <p className="mt-2 text-sm text-muted-foreground text-pretty">
+                {value.body}
+              </p>
             </div>
           ))}
         </div>

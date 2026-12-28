@@ -1,13 +1,16 @@
 import type { MetadataRoute } from "next";
 
+import { isWaitlistMode } from "@/config/site-mode";
 import { siteConfig } from "@/config/site";
 
-const ROUTES = ["", "/features", "/how-it-works", "/about", "/contact", "/privacy", "/terms"];
+const ROUTES = ["", "/about", "/contact", "/privacy", "/terms"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
 
-  return ROUTES.map((route) => ({
+  return (
+    isWaitlistMode() ? ["", "/contact", "/privacy", "/terms"] : ROUTES
+  ).map((route) => ({
     url: `${siteConfig.url}${route}`,
     lastModified,
     changeFrequency: "weekly",

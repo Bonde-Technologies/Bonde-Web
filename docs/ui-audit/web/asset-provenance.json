@@ -1,0 +1,175 @@
+{
+  "source": "Retained user Figma exports from S02\u2013S08; supplied local mobile font/pattern",
+  "crops": [
+    {
+      "asset": "hero-art.webp",
+      "source_size": [
+        1440,
+        6605
+      ],
+      "crop": [
+        10,
+        574,
+        1430,
+        1022
+      ],
+      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
+    },
+    {
+      "asset": "rules-card.webp",
+      "source_size": [
+        1440,
+        1190
+      ],
+      "crop": [
+        130,
+        420,
+        505,
+        649
+      ],
+      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
+    },
+    {
+      "asset": "assistant-feature.webp",
+      "source_size": [
+        1440,
+        1190
+      ],
+      "crop": [
+        975,
+        271,
+        1315,
+        754
+      ],
+      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
+    },
+    {
+      "asset": "budget.webp",
+      "source_size": [
+        1440,
+        1190
+      ],
+      "crop": [
+        132,
+        950,
+        678,
+        1041
+      ],
+      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
+    },
+    {
+      "asset": "approval.webp",
+      "source_size": [
+        1440,
+        1190
+      ],
+      "crop": [
+        760,
+        950,
+        1310,
+        1065
+      ],
+      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
+    },
+    {
+      "asset": "ai-phone.webp",
+      "source_size": [
+        1440,
+        1081
+      ],
+      "crop": [
+        775,
+        65,
+        1300,
+        1030
+      ],
+      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
+    },
+    {
+      "asset": "standard.webp",
+      "source_size": [
+        1440,
+        753
+      ],
+      "crop": [
+        122,
+        288,
+        438,
+        504
+      ],
+      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
+    },
+    {
+      "asset": "self-destruct.webp",
+      "source_size": [
+        1440,
+        753
+      ],
+      "crop": [
+        506,
+        288,
+        822,
+        504
+      ],
+      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
+    },
+    {
+      "asset": "merchant-locked.webp",
+      "source_size": [
+        1440,
+        753
+      ],
+      "crop": [
+        890,
+        288,
+        1206,
+        504
+      ],
+      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
+    },
+    {
+      "asset": "cta-phone.webp",
+      "source_size": [
+        1440,
+        650
+      ],
+      "crop": [
+        800,
+        85,
+        1370,
+        550
+      ],
+      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
+    },
+    {
+      "asset": "hero-art-mobile.webp",
+      "source": "S02 dedicated mobile hero export",
+      "crop": [
+        0,
+        950,
+        760,
+        1478
+      ]
+    },
+    {
+      "asset": "google-play.webp",
+      "source": "S02 desktop landing export",
+      "crop": [
+        523,
+        519,
+        710,
+        573
+      ]
+    },
+    {
+      "asset": "app-store.webp",
+      "source": "S02 desktop landing export",
+      "crop": [
+        730,
+        519,
+        918,
+        573
+      ]
+    }
+  ]
+}
