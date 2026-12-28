@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   ArrowLeft,
   ArrowRight,
@@ -11,6 +11,7 @@ import {
   ShoppingCart,
 } from "lucide-react";
 import { siteConfig } from "@/config/site";
+import { faqItems } from "@/config/pre-release-content";
 
 export const WISHLIST_URL = "https://www.usebonde.com/#waitlist";
 export function Eyebrow({ children }: { children: React.ReactNode }) {
@@ -256,25 +257,38 @@ const offerings = [
   {
     title: "Time-Locked Card",
     text: "Set when your card becomes active and when it expires, so payments stay within your chosen timeframe",
-    art: null,
+    art: "time-locked",
     label: "Time-Locked",
   },
   {
     title: "Category-Locked Card",
-    text: "Control where your card can be used by choosing allowed spending categories",
-    art: null,
+    text: "Limit a card to selected spending categories, helping you keep purchases focused on what matters",
+    art: "category-locked",
     label: "Category-Locked",
   },
   {
     title: "Budget-Lockrd Card",
     text: "Set a spending limit for each card and keep purchases within budget, with a clear view of what remains",
-    art: null,
+    art: "budget-locked",
     label: "Budget-Locked",
   },
 ];
 export function PurposeCards() {
   const track = useRef<HTMLUListElement>(null);
   const [edges, setEdges] = useState({ start: true, end: false });
+  useEffect(() => {
+    const el = track.current;
+    if (!el) return;
+    const update = () =>
+      setEdges({
+        start: el.scrollLeft < 2,
+        end: el.scrollLeft + el.clientWidth >= el.scrollWidth - 2,
+      });
+    const observer = new ResizeObserver(update);
+    observer.observe(el);
+    update();
+    return () => observer.disconnect();
+  }, []);
   const move = (direction: number) => {
     const el = track.current;
     if (el)
@@ -282,7 +296,7 @@ export function PurposeCards() {
         left:
           direction *
             (el.firstElementChild?.getBoundingClientRect().width ?? 360) +
-          direction * 24,
+          direction * (Number.parseFloat(getComputedStyle(el).columnGap) || 0),
         behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
           ? "instant"
           : "smooth",
@@ -329,6 +343,19 @@ export function PurposeCards() {
         className="purpose-track"
         aria-label="Card types"
         tabIndex={0}
+        onKeyDown={(event) => {
+          if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
+            event.preventDefault();
+            move(event.key === "ArrowRight" ? 1 : -1);
+          } else if (event.key === "Home" || event.key === "End") {
+            event.preventDefault();
+            const el = track.current;
+            el?.scrollTo({
+              left: event.key === "Home" ? 0 : el.scrollWidth,
+              behavior: "instant",
+            });
+          }
+        }}
         onScroll={() => {
           const el = track.current;
           if (el)
@@ -338,30 +365,14 @@ export function PurposeCards() {
             });
         }}
       >
-        {offerings.map((card, i) => (
+        {offerings.map((card) => (
           <li key={card.title} className="purpose-card">
-            {card.art ? (
-              <Image
-                src={`/design/${card.art}.webp`}
-                width={316}
-                height={216}
-                alt={`${card.label} card illustration`}
-              />
-            ) : (
-              <div
-                className={`illustrative-card card-color-${i}`}
-                aria-label={`${card.label} card illustration`}
-                role="img"
-              >
-                <div>
-                  <b>VISA</b>
-                  <span>{card.label}</span>
-                </div>
-                <strong>•••• •••• 3090</strong>
-                <small>Netflix on-time</small>
-                <small>Exp 09/24</small>
-              </div>
-            )}
+            <Image
+              src={`/design/${card.art}.webp`}
+              width={629}
+              height={360}
+              alt={`${card.label} card illustration`}
+            />
             <h3>{card.title}</h3>
             <p>{card.text}</p>
           </li>
@@ -424,14 +435,6 @@ export function AiSection() {
     </section>
   );
 }
-const questions = [
-  "What is Bonde?",
-  "How does Bonde’s AI spending assistant work?",
-  "Can I connect my existing bank accounts?",
-  "How does Bonde keep my money secure?",
-  "What happens after my free trial?",
-  "Can I invite my team?",
-];
 export function FaqSection() {
   return (
     <section
@@ -454,26 +457,22 @@ export function FaqSection() {
         </Link>
       </div>
       <div className="faq-questions">
-        {questions.map((q, i) => (
-          <details key={q} open={i === 0}>
+        {faqItems.map((item, i) => (
+          <details key={item.question} open={i === 0}>
             <summary>
-              {q}
+              {item.question}
               <span aria-hidden="true" className="faq-indicator" />
             </summary>
             <div>
-              {i === 0 ? (
-                <p>
-                  Bonde is an intelligent finance workspace for your business.
-                  Connect your accounts, manage cards and spending, and turn
-                  real-time cash flow insights into better decisions — all in
-                  one place.
-                </p>
-              ) : (
-                <p>
-                  <Link href="/contact">Contact our team</Link> for more
-                  information.
-                </p>
-              )}
+              <p>
+                {item.answer}
+                {i === 3 && (
+                  <>
+                    {" "}
+                    <Link href="/security">Security and control</Link>.
+                  </>
+                )}
+              </p>
             </div>
           </details>
         ))}

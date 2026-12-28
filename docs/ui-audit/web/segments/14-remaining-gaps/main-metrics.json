@@ -1,0 +1,646 @@
+[
+  {
+    "cards": [
+      {
+        "image": "/_next/image?url=%2Fdesign%2Fstandard.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Standard Card"
+      },
+      {
+        "image": "/_next/image?url=%2Fdesign%2Fself-destruct.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Self-Destruct Card"
+      },
+      {
+        "image": "/_next/image?url=%2Fdesign%2Fmerchant-locked.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Merchant-Locked Card"
+      },
+      {
+        "image": "/_next/image?url=%2Fdesign%2Ftime-locked.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Time-Locked Card"
+      },
+      {
+        "image": "/_next/image?url=%2Fdesign%2Fcategory-locked.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Category-Locked Card"
+      },
+      {
+        "image": "/_next/image?url=%2Fdesign%2Fbudget-locked.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Budget-Lockrd Card"
+      }
+    ],
+    "documentHeight": 6925,
+    "documentWidth": 1425,
+    "faq": [
+      {
+        "answer": "Bonde is an AI-powered wallet being built to help you manage spending, use purpose-built virtual cards and review payment assistance in one place. Bonde is currently pre-release; join the waitlist for launch updates.",
+        "open": true,
+        "question": "What is Bonde?"
+      },
+      {
+        "answer": "Describe what you need, review the proposed details and choose whether to approve the next step. AI assistance does not replace your decisions. Available services and any payment details will be shown in the app before you continue.",
+        "open": false,
+        "question": "How does Bonde’s AI spending assistant work?"
+      },
+      {
+        "answer": "Bank-account linking is not available on this website. Funding and banking options will be explained in the app when available. Joining the waitlist does not connect a bank account or require your bank login.",
+        "open": false,
+        "question": "Can I connect my existing bank accounts?"
+      },
+      {
+        "answer": "The app includes passcode, device biometric and approval flows to help you control access and review activity. Keep your device protected, review payment details carefully and never share your passcode or verification codes. Our Security page explains these controls. Security and control.",
+        "open": false,
+        "question": "How does Bonde keep my money secure?"
+      },
+      {
+        "answer": "Bonde is currently pre-release. A free trial and post-trial pricing have not been announced. Joining the waitlist does not start a paid plan or authorise a charge. Any future plan terms will be shown before you choose to subscribe.",
+        "open": false,
+        "question": "What happens after my free trial?"
+      },
+      {
+        "answer": "The public waitlist currently accepts individual registrations. Team workspaces and invitations have not been announced. You can contact the team with a business enquiry or join the waitlist for updates.",
+        "open": false,
+        "question": "Can I invite my team?"
+      }
+    ],
+    "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+    "footerLinks": [
+      {
+        "href": "/",
+        "text": "Bonde home"
+      },
+      {
+        "href": "https://x.com/usebonde?s=11",
+        "text": "X (Twitter)"
+      },
+      {
+        "href": "https://www.instagram.com/use_bonde?vrfl=dWs3cnZyOTM2M3hz&utm_source=qr",
+        "text": "Instagram"
+      },
+      {
+        "href": "/#how-it-works",
+        "text": "How it works"
+      },
+      {
+        "href": "/#features",
+        "text": "Features"
+      },
+      {
+        "href": "/#faq",
+        "text": "FAQs"
+      },
+      {
+        "href": "/about",
+        "text": "About BONDE"
+      },
+      {
+        "href": "/contact",
+        "text": "Contact / support"
+      },
+      {
+        "href": "/guides",
+        "text": "Guides"
+      },
+      {
+        "href": "/updates",
+        "text": "What’s new"
+      },
+      {
+        "href": "/privacy",
+        "text": "Privacy Policy"
+      },
+      {
+        "href": "/terms",
+        "text": "Terms of service"
+      },
+      {
+        "href": "/careers",
+        "text": "Careers"
+      },
+      {
+        "href": "/security",
+        "text": "Security"
+      }
+    ],
+    "h1": "The AI WalletProtects Your Money",
+    "height": 1100,
+    "outsideHeadings": [],
+    "url": "http://127.0.0.1:3404/",
+    "width": 1440
+  },
+  {
+    "cards": [
+      {
+        "image": "/_next/image?url=%2Fdesign%2Fstandard.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Standard Card"
+      },
+      {
+        "image": "/_next/image?url=%2Fdesign%2Fself-destruct.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Self-Destruct Card"
+      },
+      {
+        "image": "/_next/image?url=%2Fdesign%2Fmerchant-locked.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Merchant-Locked Card"
+      },
+      {
+        "image": "/_next/image?url=%2Fdesign%2Ftime-locked.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Time-Locked Card"
+      },
+      {
+        "image": "/_next/image?url=%2Fdesign%2Fcategory-locked.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Category-Locked Card"
+      },
+      {
+        "image": "/_next/image?url=%2Fdesign%2Fbudget-locked.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Budget-Lockrd Card"
+      }
+    ],
+    "documentHeight": 6274,
+    "documentWidth": 1009,
+    "faq": [
+      {
+        "answer": "Bonde is an AI-powered wallet being built to help you manage spending, use purpose-built virtual cards and review payment assistance in one place. Bonde is currently pre-release; join the waitlist for launch updates.",
+        "open": true,
+        "question": "What is Bonde?"
+      },
+      {
+        "answer": "Describe what you need, review the proposed details and choose whether to approve the next step. AI assistance does not replace your decisions. Available services and any payment details will be shown in the app before you continue.",
+        "open": false,
+        "question": "How does Bonde’s AI spending assistant work?"
+      },
+      {
+        "answer": "Bank-account linking is not available on this website. Funding and banking options will be explained in the app when available. Joining the waitlist does not connect a bank account or require your bank login.",
+        "open": false,
+        "question": "Can I connect my existing bank accounts?"
+      },
+      {
+        "answer": "The app includes passcode, device biometric and approval flows to help you control access and review activity. Keep your device protected, review payment details carefully and never share your passcode or verification codes. Our Security page explains these controls. Security and control.",
+        "open": false,
+        "question": "How does Bonde keep my money secure?"
+      },
+      {
+        "answer": "Bonde is currently pre-release. A free trial and post-trial pricing have not been announced. Joining the waitlist does not start a paid plan or authorise a charge. Any future plan terms will be shown before you choose to subscribe.",
+        "open": false,
+        "question": "What happens after my free trial?"
+      },
+      {
+        "answer": "The public waitlist currently accepts individual registrations. Team workspaces and invitations have not been announced. You can contact the team with a business enquiry or join the waitlist for updates.",
+        "open": false,
+        "question": "Can I invite my team?"
+      }
+    ],
+    "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+    "footerLinks": [
+      {
+        "href": "/",
+        "text": "Bonde home"
+      },
+      {
+        "href": "https://x.com/usebonde?s=11",
+        "text": "X (Twitter)"
+      },
+      {
+        "href": "https://www.instagram.com/use_bonde?vrfl=dWs3cnZyOTM2M3hz&utm_source=qr",
+        "text": "Instagram"
+      },
+      {
+        "href": "/#how-it-works",
+        "text": "How it works"
+      },
+      {
+        "href": "/#features",
+        "text": "Features"
+      },
+      {
+        "href": "/#faq",
+        "text": "FAQs"
+      },
+      {
+        "href": "/about",
+        "text": "About BONDE"
+      },
+      {
+        "href": "/contact",
+        "text": "Contact / support"
+      },
+      {
+        "href": "/guides",
+        "text": "Guides"
+      },
+      {
+        "href": "/updates",
+        "text": "What’s new"
+      },
+      {
+        "href": "/privacy",
+        "text": "Privacy Policy"
+      },
+      {
+        "href": "/terms",
+        "text": "Terms of service"
+      },
+      {
+        "href": "/careers",
+        "text": "Careers"
+      },
+      {
+        "href": "/security",
+        "text": "Security"
+      }
+    ],
+    "h1": "The AI WalletProtects Your Money",
+    "height": 768,
+    "outsideHeadings": [],
+    "url": "http://127.0.0.1:3404/",
+    "width": 1024
+  },
+  {
+    "cards": [
+      {
+        "image": "/_next/image?url=%2Fdesign%2Fstandard.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Standard Card"
+      },
+      {
+        "image": "/_next/image?url=%2Fdesign%2Fself-destruct.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Self-Destruct Card"
+      },
+      {
+        "image": "/_next/image?url=%2Fdesign%2Fmerchant-locked.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Merchant-Locked Card"
+      },
+      {
+        "image": "/_next/image?url=%2Fdesign%2Ftime-locked.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Time-Locked Card"
+      },
+      {
+        "image": "/_next/image?url=%2Fdesign%2Fcategory-locked.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Category-Locked Card"
+      },
+      {
+        "image": "/_next/image?url=%2Fdesign%2Fbudget-locked.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Budget-Lockrd Card"
+      }
+    ],
+    "documentHeight": 6624,
+    "documentWidth": 753,
+    "faq": [
+      {
+        "answer": "Bonde is an AI-powered wallet being built to help you manage spending, use purpose-built virtual cards and review payment assistance in one place. Bonde is currently pre-release; join the waitlist for launch updates.",
+        "open": true,
+        "question": "What is Bonde?"
+      },
+      {
+        "answer": "Describe what you need, review the proposed details and choose whether to approve the next step. AI assistance does not replace your decisions. Available services and any payment details will be shown in the app before you continue.",
+        "open": false,
+        "question": "How does Bonde’s AI spending assistant work?"
+      },
+      {
+        "answer": "Bank-account linking is not available on this website. Funding and banking options will be explained in the app when available. Joining the waitlist does not connect a bank account or require your bank login.",
+        "open": false,
+        "question": "Can I connect my existing bank accounts?"
+      },
+      {
+        "answer": "The app includes passcode, device biometric and approval flows to help you control access and review activity. Keep your device protected, review payment details carefully and never share your passcode or verification codes. Our Security page explains these controls. Security and control.",
+        "open": false,
+        "question": "How does Bonde keep my money secure?"
+      },
+      {
+        "answer": "Bonde is currently pre-release. A free trial and post-trial pricing have not been announced. Joining the waitlist does not start a paid plan or authorise a charge. Any future plan terms will be shown before you choose to subscribe.",
+        "open": false,
+        "question": "What happens after my free trial?"
+      },
+      {
+        "answer": "The public waitlist currently accepts individual registrations. Team workspaces and invitations have not been announced. You can contact the team with a business enquiry or join the waitlist for updates.",
+        "open": false,
+        "question": "Can I invite my team?"
+      }
+    ],
+    "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+    "footerLinks": [
+      {
+        "href": "/",
+        "text": "Bonde home"
+      },
+      {
+        "href": "https://x.com/usebonde?s=11",
+        "text": "X (Twitter)"
+      },
+      {
+        "href": "https://www.instagram.com/use_bonde?vrfl=dWs3cnZyOTM2M3hz&utm_source=qr",
+        "text": "Instagram"
+      },
+      {
+        "href": "/#how-it-works",
+        "text": "How it works"
+      },
+      {
+        "href": "/#features",
+        "text": "Features"
+      },
+      {
+        "href": "/#faq",
+        "text": "FAQs"
+      },
+      {
+        "href": "/about",
+        "text": "About BONDE"
+      },
+      {
+        "href": "/contact",
+        "text": "Contact / support"
+      },
+      {
+        "href": "/guides",
+        "text": "Guides"
+      },
+      {
+        "href": "/updates",
+        "text": "What’s new"
+      },
+      {
+        "href": "/privacy",
+        "text": "Privacy Policy"
+      },
+      {
+        "href": "/terms",
+        "text": "Terms of service"
+      },
+      {
+        "href": "/careers",
+        "text": "Careers"
+      },
+      {
+        "href": "/security",
+        "text": "Security"
+      }
+    ],
+    "h1": "The AI WalletProtects Your Money",
+    "height": 1024,
+    "outsideHeadings": [],
+    "url": "http://127.0.0.1:3404/",
+    "width": 768
+  },
+  {
+    "cards": [
+      {
+        "image": "/_next/image?url=%2Fdesign%2Fstandard.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Standard Card"
+      },
+      {
+        "image": "/_next/image?url=%2Fdesign%2Fself-destruct.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Self-Destruct Card"
+      },
+      {
+        "image": "/_next/image?url=%2Fdesign%2Fmerchant-locked.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Merchant-Locked Card"
+      },
+      {
+        "image": "/_next/image?url=%2Fdesign%2Ftime-locked.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Time-Locked Card"
+      },
+      {
+        "image": "/_next/image?url=%2Fdesign%2Fcategory-locked.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Category-Locked Card"
+      },
+      {
+        "image": "/_next/image?url=%2Fdesign%2Fbudget-locked.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Budget-Lockrd Card"
+      }
+    ],
+    "documentHeight": 8279,
+    "documentWidth": 375,
+    "faq": [
+      {
+        "answer": "Bonde is an AI-powered wallet being built to help you manage spending, use purpose-built virtual cards and review payment assistance in one place. Bonde is currently pre-release; join the waitlist for launch updates.",
+        "open": true,
+        "question": "What is Bonde?"
+      },
+      {
+        "answer": "Describe what you need, review the proposed details and choose whether to approve the next step. AI assistance does not replace your decisions. Available services and any payment details will be shown in the app before you continue.",
+        "open": false,
+        "question": "How does Bonde’s AI spending assistant work?"
+      },
+      {
+        "answer": "Bank-account linking is not available on this website. Funding and banking options will be explained in the app when available. Joining the waitlist does not connect a bank account or require your bank login.",
+        "open": false,
+        "question": "Can I connect my existing bank accounts?"
+      },
+      {
+        "answer": "The app includes passcode, device biometric and approval flows to help you control access and review activity. Keep your device protected, review payment details carefully and never share your passcode or verification codes. Our Security page explains these controls. Security and control.",
+        "open": false,
+        "question": "How does Bonde keep my money secure?"
+      },
+      {
+        "answer": "Bonde is currently pre-release. A free trial and post-trial pricing have not been announced. Joining the waitlist does not start a paid plan or authorise a charge. Any future plan terms will be shown before you choose to subscribe.",
+        "open": false,
+        "question": "What happens after my free trial?"
+      },
+      {
+        "answer": "The public waitlist currently accepts individual registrations. Team workspaces and invitations have not been announced. You can contact the team with a business enquiry or join the waitlist for updates.",
+        "open": false,
+        "question": "Can I invite my team?"
+      }
+    ],
+    "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+    "footerLinks": [
+      {
+        "href": "/",
+        "text": "Bonde home"
+      },
+      {
+        "href": "https://x.com/usebonde?s=11",
+        "text": "X (Twitter)"
+      },
+      {
+        "href": "https://www.instagram.com/use_bonde?vrfl=dWs3cnZyOTM2M3hz&utm_source=qr",
+        "text": "Instagram"
+      },
+      {
+        "href": "/#how-it-works",
+        "text": "How it works"
+      },
+      {
+        "href": "/#features",
+        "text": "Features"
+      },
+      {
+        "href": "/#faq",
+        "text": "FAQs"
+      },
+      {
+        "href": "/about",
+        "text": "About BONDE"
+      },
+      {
+        "href": "/contact",
+        "text": "Contact / support"
+      },
+      {
+        "href": "/privacy",
+        "text": "Privacy Policy"
+      },
+      {
+        "href": "/terms",
+        "text": "Terms of service"
+      },
+      {
+        "href": "/careers",
+        "text": "Careers"
+      },
+      {
+        "href": "/security",
+        "text": "Security"
+      }
+    ],
+    "h1": "The AI WalletProtects Your Money",
+    "height": 844,
+    "outsideHeadings": [],
+    "url": "http://127.0.0.1:3404/",
+    "width": 390
+  },
+  {
+    "cards": [
+      {
+        "image": "/_next/image?url=%2Fdesign%2Fstandard.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Standard Card"
+      },
+      {
+        "image": "/_next/image?url=%2Fdesign%2Fself-destruct.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Self-Destruct Card"
+      },
+      {
+        "image": "/_next/image?url=%2Fdesign%2Fmerchant-locked.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Merchant-Locked Card"
+      },
+      {
+        "image": "/_next/image?url=%2Fdesign%2Ftime-locked.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Time-Locked Card"
+      },
+      {
+        "image": "/_next/image?url=%2Fdesign%2Fcategory-locked.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Category-Locked Card"
+      },
+      {
+        "image": "/_next/image?url=%2Fdesign%2Fbudget-locked.webp&w=1920&q=75",
+        "loaded": true,
+        "title": "Budget-Lockrd Card"
+      }
+    ],
+    "documentHeight": 8530,
+    "documentWidth": 305,
+    "faq": [
+      {
+        "answer": "Bonde is an AI-powered wallet being built to help you manage spending, use purpose-built virtual cards and review payment assistance in one place. Bonde is currently pre-release; join the waitlist for launch updates.",
+        "open": true,
+        "question": "What is Bonde?"
+      },
+      {
+        "answer": "Describe what you need, review the proposed details and choose whether to approve the next step. AI assistance does not replace your decisions. Available services and any payment details will be shown in the app before you continue.",
+        "open": false,
+        "question": "How does Bonde’s AI spending assistant work?"
+      },
+      {
+        "answer": "Bank-account linking is not available on this website. Funding and banking options will be explained in the app when available. Joining the waitlist does not connect a bank account or require your bank login.",
+        "open": false,
+        "question": "Can I connect my existing bank accounts?"
+      },
+      {
+        "answer": "The app includes passcode, device biometric and approval flows to help you control access and review activity. Keep your device protected, review payment details carefully and never share your passcode or verification codes. Our Security page explains these controls. Security and control.",
+        "open": false,
+        "question": "How does Bonde keep my money secure?"
+      },
+      {
+        "answer": "Bonde is currently pre-release. A free trial and post-trial pricing have not been announced. Joining the waitlist does not start a paid plan or authorise a charge. Any future plan terms will be shown before you choose to subscribe.",
+        "open": false,
+        "question": "What happens after my free trial?"
+      },
+      {
+        "answer": "The public waitlist currently accepts individual registrations. Team workspaces and invitations have not been announced. You can contact the team with a business enquiry or join the waitlist for updates.",
+        "open": false,
+        "question": "Can I invite my team?"
+      }
+    ],
+    "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+    "footerLinks": [
+      {
+        "href": "/",
+        "text": "Bonde home"
+      },
+      {
+        "href": "https://x.com/usebonde?s=11",
+        "text": "X (Twitter)"
+      },
+      {
+        "href": "https://www.instagram.com/use_bonde?vrfl=dWs3cnZyOTM2M3hz&utm_source=qr",
+        "text": "Instagram"
+      },
+      {
+        "href": "/#how-it-works",
+        "text": "How it works"
+      },
+      {
+        "href": "/#features",
+        "text": "Features"
+      },
+      {
+        "href": "/#faq",
+        "text": "FAQs"
+      },
+      {
+        "href": "/about",
+        "text": "About BONDE"
+      },
+      {
+        "href": "/contact",
+        "text": "Contact / support"
+      },
+      {
+        "href": "/privacy",
+        "text": "Privacy Policy"
+      },
+      {
+        "href": "/terms",
+        "text": "Terms of service"
+      },
+      {
+        "href": "/careers",
+        "text": "Careers"
+      },
+      {
+        "href": "/security",
+        "text": "Security"
+      }
+    ],
+    "h1": "The AI WalletProtects Your Money",
+    "height": 568,
+    "outsideHeadings": [],
+    "url": "http://127.0.0.1:3404/",
+    "width": 320
+  }
+]

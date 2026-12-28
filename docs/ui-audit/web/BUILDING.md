@@ -2,7 +2,7 @@
 
 Keep the default `NEXT_PUBLIC_SITE_MODE=waitlist` for the live wishlist. The main website is a separate build target, not a replacement homepage deployed by this change.
 
-- `npm run build:wishlist` builds the wishlist plus legal, Contact and read-only app-link fallbacks. Features, How it works and About redirect to the wishlist form; the sitemap excludes marketing pages.
+- `npm run build:wishlist` builds the wishlist plus Privacy, Terms, AI Usage Policy, Security, Contact and read-only app-link fallbacks. Features, How it works, About, Guides, Updates and Careers redirect to the wishlist form; the sitemap excludes marketing pages.
 - `npm run build:website` builds the main Figma website. Features and How it works resolve to the actual landing sections. Acquisition links point to `https://www.usebonde.com/#waitlist`.
 - Set `NEXT_PUBLIC_SITE_URL` to the target's own origin when deployment is separately authorized. No new main-site origin, hosting switch or deployment was configured here.
 - Both commands use `.next`; use separate checkouts or isolated copies when building both targets concurrently. For constrained local watchers use `WATCHPACK_POLLING=true npm run dev -- --webpack`.
@@ -11,4 +11,4 @@ Keep the default `NEXT_PUBLIC_SITE_MODE=waitlist` for the live wishlist. The mai
 
 The source `waitlist-form.tsx` and shared input remain unchanged. Its system font is explicitly isolated from the new Geist mapping. Do not remove that isolation or recolor its controls as part of shared marketing styling.
 
-See the single checklist and S13 gallery for exact-artwork, copy and adaptation approvals still outstanding. No strict pixel-match sign-off or legal/provider acceptance is implied by a successful build.
+S14 adds original Figma card assets, complete approved pre-release FAQ copy and real footer destinations. Set NEXT_PUBLIC_FACEBOOK_URL only after an actual account URL is supplied; it is hidden by default. Careers/Security Contact subjects are allowlisted; Contact waits for client handlers before enabling submit. Main legal pages include the designed FAQ; wishlist legal pages omit marketing FAQ. See the single checklist and S14 gallery for local verification and remaining visual review. No strict pixel-match sign-off or legal/provider acceptance is implied by a successful build.

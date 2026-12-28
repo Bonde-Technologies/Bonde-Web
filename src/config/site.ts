@@ -26,6 +26,7 @@ export const siteConfig = {
     twitter:
       process.env.NEXT_PUBLIC_TWITTER_URL?.trim() ||
       "https://x.com/usebonde?s=11",
+    facebook: process.env.NEXT_PUBLIC_FACEBOOK_URL?.trim() || "",
     instagram:
       process.env.NEXT_PUBLIC_INSTAGRAM_URL?.trim() ||
       "https://www.instagram.com/use_bonde?vrfl=dWs3cnZyOTM2M3hz&utm_source=qr",

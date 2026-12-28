@@ -1,5 +1,5 @@
 {
-  "source": "Retained user Figma exports from S02\u2013S08; supplied local mobile font/pattern",
+  "source": "Retained user Figma exports from S02–S08; supplied local mobile font/pattern",
   "crops": [
     {
       "asset": "hero-art.webp",
@@ -86,48 +86,6 @@
       "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
     },
     {
-      "asset": "standard.webp",
-      "source_size": [
-        1440,
-        753
-      ],
-      "crop": [
-        122,
-        288,
-        438,
-        504
-      ],
-      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
-    },
-    {
-      "asset": "self-destruct.webp",
-      "source_size": [
-        1440,
-        753
-      ],
-      "crop": [
-        506,
-        288,
-        822,
-        504
-      ],
-      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
-    },
-    {
-      "asset": "merchant-locked.webp",
-      "source_size": [
-        1440,
-        753
-      ],
-      "crop": [
-        890,
-        288,
-        1206,
-        504
-      ],
-      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
-    },
-    {
       "asset": "cta-phone.webp",
       "source_size": [
         1440,
@@ -170,6 +128,172 @@
         918,
         573
       ]
+    },
+    {
+      "asset": "standard.webp",
+      "source": "segments/14-remaining-gaps/reference/standard-offering.png",
+      "source_size": [
+        724,
+        714
+      ],
+      "crop": [
+        44,
+        49,
+        673,
+        409
+      ],
+      "output_size": [
+        629,
+        360
+      ],
+      "encoding": "lossless WebP",
+      "purpose": "Original complete Figma card artwork; title and body remain HTML"
+    },
+    {
+      "asset": "self-destruct.webp",
+      "source": "segments/14-remaining-gaps/reference/self-destruct-offering.png",
+      "source_size": [
+        724,
+        714
+      ],
+      "crop": [
+        44,
+        49,
+        673,
+        409
+      ],
+      "output_size": [
+        629,
+        360
+      ],
+      "encoding": "lossless WebP",
+      "purpose": "Original complete Figma card artwork; title and body remain HTML"
+    },
+    {
+      "asset": "merchant-locked.webp",
+      "source": "segments/14-remaining-gaps/reference/merchant-locked-offering.png",
+      "source_size": [
+        724,
+        714
+      ],
+      "crop": [
+        44,
+        49,
+        673,
+        409
+      ],
+      "output_size": [
+        629,
+        360
+      ],
+      "encoding": "lossless WebP",
+      "purpose": "Original complete Figma card artwork; title and body remain HTML"
+    },
+    {
+      "asset": "time-locked.webp",
+      "source": "segments/14-remaining-gaps/reference/time-locked-offering.png",
+      "source_size": [
+        724,
+        714
+      ],
+      "crop": [
+        44,
+        49,
+        673,
+        409
+      ],
+      "output_size": [
+        629,
+        360
+      ],
+      "encoding": "lossless WebP",
+      "purpose": "Original complete Figma card artwork; title and body remain HTML"
+    },
+    {
+      "asset": "category-locked.webp",
+      "source": "segments/14-remaining-gaps/reference/category-locked-offering.png",
+      "source_size": [
+        724,
+        714
+      ],
+      "crop": [
+        44,
+        49,
+        673,
+        409
+      ],
+      "output_size": [
+        629,
+        360
+      ],
+      "encoding": "lossless WebP",
+      "purpose": "Original complete Figma card artwork; title and body remain HTML"
+    },
+    {
+      "asset": "budget-locked.webp",
+      "source": "segments/14-remaining-gaps/reference/budget-locked-offering.png",
+      "source_size": [
+        724,
+        714
+      ],
+      "crop": [
+        44,
+        49,
+        673,
+        409
+      ],
+      "output_size": [
+        629,
+        360
+      ],
+      "encoding": "lossless WebP",
+      "purpose": "Original complete Figma card artwork; title and body remain HTML"
     }
-  ]
+  ],
+  "historical_asset_crops": [
+    {
+      "asset": "standard.webp",
+      "source_size": [
+        1440,
+        753
+      ],
+      "crop": [
+        122,
+        288,
+        438,
+        504
+      ],
+      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
+    },
+    {
+      "asset": "self-destruct.webp",
+      "source_size": [
+        1440,
+        753
+      ],
+      "crop": [
+        506,
+        288,
+        822,
+        504
+      ],
+      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
+    },
+    {
+      "asset": "merchant-locked.webp",
+      "source_size": [
+        1440,
+        753
+      ],
+      "crop": [
+        890,
+        288,
+        1206,
+        504
+      ],
+      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
+    }
+  ],
+  "card_export_record": "segments/14-remaining-gaps/reference/card-exports.json",
+  "card_export_note": "2x PNG exports with Include bounding box enabled recover carousel-clipped artwork; temporary export settings removed after each export. No Figma geometry/text changed. Historical crops describe the S13 baseline commit 277adaa."
 }

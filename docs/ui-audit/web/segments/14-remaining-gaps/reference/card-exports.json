@@ -1,0 +1,44 @@
+[
+  {
+    "label": "Card 4",
+    "slug": "time-locked",
+    "url": "https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1630-27006&t=Z1PvubELooDzSuWm-0",
+    "scale": 2,
+    "includeBoundingBox": true
+  },
+  {
+    "label": "Card 6",
+    "slug": "budget-locked",
+    "url": "https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1630-27066&t=Z1PvubELooDzSuWm-0",
+    "scale": 2,
+    "includeBoundingBox": true
+  },
+  {
+    "label": "Card 5",
+    "slug": "category-locked",
+    "url": "https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1630-27035&t=Z1PvubELooDzSuWm-0",
+    "scale": 2,
+    "includeBoundingBox": true
+  },
+  {
+    "label": "Card 1",
+    "slug": "standard",
+    "url": "https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1630-26932&t=Z1PvubELooDzSuWm-0",
+    "scale": 2,
+    "includeBoundingBox": true
+  },
+  {
+    "label": "Card 2",
+    "slug": "self-destruct",
+    "url": "https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1630-26948&t=Z1PvubELooDzSuWm-0",
+    "scale": 2,
+    "includeBoundingBox": true
+  },
+  {
+    "label": "Card 3",
+    "slug": "merchant-locked",
+    "url": "https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1630-26977&t=Z1PvubELooDzSuWm-0",
+    "scale": 2,
+    "includeBoundingBox": true
+  }
+]

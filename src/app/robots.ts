@@ -9,7 +9,15 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
       disallow: isWaitlistMode()
-        ? ["/features", "/how-it-works", "/about", "/app/"]
+        ? [
+            "/features",
+            "/how-it-works",
+            "/about",
+            "/guides",
+            "/updates",
+            "/careers",
+            "/app/",
+          ]
         : ["/app/"],
     },
     sitemap: `${siteConfig.url}/sitemap.xml`,

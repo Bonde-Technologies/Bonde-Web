@@ -1,5 +1,7 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
+import { FaqSection } from "./figma-sections";
+import { isWaitlistMode } from "@/config/site-mode";
 
 export function LegalPage({
   title,
@@ -30,7 +32,12 @@ export function LegalPage({
           >
             Terms of Service
           </Link>
-          <span title="Policy content not yet available">AI Usage Policy</span>
+          <Link
+            href="/ai-policy"
+            aria-current={title === "AI Usage Policy" ? "page" : undefined}
+          >
+            AI Usage Policy
+          </Link>
         </nav>
         <article className="legal-article" aria-labelledby="policy-title">
           <h2 id="policy-title">{title}</h2>
@@ -38,6 +45,7 @@ export function LegalPage({
           <div className="legal-prose">{children}</div>
         </article>
       </div>
+      {!isWaitlistMode() && <FaqSection />}
     </>
   );
 }

@@ -1,6 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import { InstagramIcon, XIcon } from "@/components/marketing/social-icons";
+import {
+  InstagramIcon,
+  XIcon,
+  FacebookIcon,
+} from "@/components/marketing/social-icons";
 import { siteConfig } from "@/config/site";
 import { isWaitlistMode } from "@/config/site-mode";
 
@@ -27,13 +31,16 @@ export function SiteFooter() {
             >
               <XIcon />
             </a>
-            <span
-              aria-label="Facebook, coming soon"
-              role="img"
-              title="Facebook — coming soon"
-            >
-              <b aria-hidden="true">f</b>
-            </span>
+            {siteConfig.links.facebook && (
+              <a
+                href={siteConfig.links.facebook}
+                aria-label="Facebook"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <FacebookIcon />
+              </a>
+            )}
             <a
               href={siteConfig.links.instagram}
               aria-label="Instagram"
@@ -58,8 +65,12 @@ export function SiteFooter() {
           <Link href="/contact">Contact / support</Link>
           {!waitlist && (
             <>
-              <span title="Coming soon">Guides</span>
-              <span title="Coming soon">What’s new</span>
+              <Link className="desktop-footer-extra" href="/guides">
+                Guides
+              </Link>
+              <Link className="desktop-footer-extra" href="/updates">
+                What’s new
+              </Link>
             </>
           )}
         </nav>
@@ -69,8 +80,8 @@ export function SiteFooter() {
           <Link href="/terms">Terms of service</Link>
           {!waitlist && (
             <>
-              <span title="Coming soon">Careers</span>
-              <span title="Coming soon">Security</span>
+              <Link href="/careers">Careers</Link>
+              <Link href="/security">Security</Link>
             </>
           )}
         </nav>

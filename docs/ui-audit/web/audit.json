@@ -3,7 +3,7 @@
   "website_baseline": "f7070018e699bfa796f69aed9c9a38b78e4a1cbc",
   "branch": "feat/mobile-figma-ui-remediation",
   "mode": "implementation_local_review_no_deployment",
-  "scope": "S01–S12 reference/route review performed. S13 first main website and wishlist implementation ready for review; exact artwork/content/adapted-state approvals remain open.",
+  "scope": "S01–S12 reference inventory; S13 initial website build; S14 exact card assets, approved FAQ/footer/content and adapted-page completion verified locally. Remaining unchecked IDs and final visual sign-off stay explicit.",
   "authority": "checklist.md is the single live checklist; this JSON is a dated evidence snapshot.",
   "live_url": "https://www.usebonde.com/",
   "constraints": [
@@ -14,12 +14,12 @@
     "Implementation authorized on 2026-12-28; review local before/after evidence before sign-off. No live switch, signing or deployment."
   ],
   "counts": {
-    "open_confirmed_ui_gaps": 29,
-    "open_confirmed_flow_gaps": 8,
-    "open_design_decisions_or_approvals": 15,
+    "open_confirmed_ui_gaps": 24,
+    "open_confirmed_flow_gaps": 3,
+    "open_design_decisions_or_approvals": 9,
     "open_responsive_reviews": 1,
     "approved_exceptions": 4,
-    "resolved_locally": 5
+    "resolved_locally": 22
   },
   "findings": [
     {
@@ -794,7 +794,7 @@
       "id": "WEB-041",
       "segment": "S05 — One Wallet. Cards With Purpose",
       "kind": "confirmed_ui_gap",
-      "status": "open",
+      "status": "resolved_locally",
       "title": "Entire card-purpose section and variant presentation are missing",
       "observation": "Figma includes DESIGNED TO DO MORE / One Wallet. Cards With Purpose after More Than a Wallet. Desktop shows individually separated card offerings with artwork, variant badges, titles and explanatory copy: Standard, Self-Destruct, Merchant-Locked and a partially visible Time-Locked card. Mobile layer inventory contains six Card offering children. Current landing has no matching section, collection, variant artwork or copy; its single Virtual cards feature is not this segment.",
       "acceptance": "Implement this as one complete section after the feature panels: owning two-line heading, eyebrow dot, separated offering surfaces, artwork, variant labels/descriptions, spacing and responsive composition. Desktop inspector1440×753, padding104px top/bottom and100px sides, gap48px; heading Geist Medium48px/108%. Mobile heading34px/108%, section390×504, side padding16px, top64px, gap32px, bottom spacing-7xl. Treat those as reference measurements, not permission to clip growing text or blindly copy suspect -200%/-100% tracking. S10 resolved all six title identities, including Budget-Lockrd Card; finish artwork/copy/capability reconciliation and spelling approval under WEB-044 before implementation. Shared font remains WEB-004.",
@@ -806,16 +806,16 @@
         "segments/05-cards-with-purpose/responsive-metrics.json"
       ],
       "remediation": {
-        "status": "implemented_pending_review",
-        "evidence": "segments/13-website-build/index.html",
-        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+        "status": "verified_locally_pending_visual_signoff",
+        "evidence": "segments/14-remaining-gaps/implementation.json",
+        "note": "All six separate purpose cards now use original Figma artwork and reference geometry; before/after first and last positions retained."
       }
     },
     {
       "id": "WEB-042",
       "segment": "S05 — One Wallet. Cards With Purpose",
       "kind": "confirmed_flow_gap",
-      "status": "open",
+      "status": "resolved_locally",
       "title": "Card collection browsing controls and access to off-screen variants are absent",
       "observation": "Desktop Figma has distinct circular previous/next arrows beside the heading, with additional offerings clipped at the right edge. Mobile shows a first full offering and a partial next offering in a horizontal collection. Current landing has no carousel controls or variant collection at all, so no visitor can browse this story. This is missing UI behavior, not a failed attempt to navigate an existing carousel.",
       "acceptance": "Once WEB-043 interaction intent is settled, provide accessible controls and a predictable way to reach every offering on mouse, keyboard and touch. Verify focus/labels, beginning/end states, card separation and clipping within the collection without document overflow. Do not make printed card numbers/CVV into real copy/reveal controls or add a financial transaction handoff that Figma has not specified.",
@@ -826,9 +826,9 @@
         "segments/05-cards-with-purpose/current/landing-dom.txt"
       ],
       "remediation": {
-        "status": "implemented_pending_review",
-        "evidence": "segments/13-website-build/index.html",
-        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+        "status": "verified_locally_pending_visual_signoff",
+        "evidence": "segments/14-remaining-gaps/implementation.json",
+        "note": "Previous/next, swipe/scroll and Arrow/Home/End keyboard browsing reach the last card; end controls disable correctly and resize state is observed."
       }
     },
     {
@@ -854,7 +854,7 @@
       "id": "WEB-044",
       "segment": "S05 — One Wallet. Cards With Purpose",
       "kind": "design_approval",
-      "status": "open",
+      "status": "resolved_locally",
       "title": "Variant capability claims and off-screen offering copy need final reconciliation",
       "observation": "Figma identifies Standard, Self-Destruct, Merchant-Locked, Time-Locked, Category-Locked and, resolved in S10 via the Text Content inspector, Budget-Lockrd Card (verbatim typo). The sixth description sets a spending limit and shows what remains. Only the first four variants are visually established in the owning section screenshot; complete off-screen artwork and supported capability claims still need reconciliation. No provider acceptance was performed.",
       "acceptance": "Confirm final copy/spelling (including Budget-Lockrd Card), complete artwork and purpose for all six offerings, and align claims to supported card rules and eligibility. Exact sixth-title uncertainty is resolved; do not count it as missing evidence. Keep sample numbers decorative and provider validation, signing and deployment deferred.",
@@ -867,9 +867,9 @@
         "segments/10-frame-inventory/reference/sixth-card-title-inspector.jpg"
       ],
       "remediation": {
-        "status": "decision_open",
-        "evidence": "segments/13-website-build/index.html",
-        "note": "First three cards use retained Figma artwork. Last three use the supplied app pattern as proposed illustrations; exact off-screen artwork/category copy still need Figma confirmation. Verbatim Budget-Lockrd spelling retained pending copy approval."
+        "status": "verified_locally_pending_visual_signoff",
+        "evidence": "segments/14-remaining-gaps/implementation.json",
+        "note": "Recovered all six complete 2x bounding-box Figma exports, cropped the measured artwork region losslessly, and transcribed the exact Category-Locked description. Figma title Budget-Lockrd Card remains verbatim. Card illustrations describe intended concepts, not validated provider availability."
       }
     },
     {
@@ -919,7 +919,7 @@
       "id": "WEB-047",
       "segment": "S07 — FAQ / A few things worth knowing",
       "kind": "confirmed_ui_gap",
-      "status": "open",
+      "status": "resolved_locally",
       "title": "FAQ section, six-question content and support invitation are missing",
       "observation": "Figma has GOOD QUESTIONS. CLEAR ANSWERS. / A few things worth knowing., a support invitation and orange Let’s talk pill, plus six questions. Desktop places introduction/support left and questions right; mobile stacks them. What is Bonde? is initially expanded in a dark panel with an orange minus; five other rows show gray plus icons and dividers. Current landing has no FAQ heading, list, answer panel or matching support invitation. S11 confirms a FAQ section on the Legal desktop/mobile owners too; both current Privacy/Terms pages lack it. Its inclusion on legal pages during the live-wishlist phase needs WEB-062 scope approval.",
       "acceptance": "Implement the complete owning FAQ segment after AI and before the closing CTA, with approved question/answer copy, measured heading, surfaces, plus/minus treatment, divider rules, support copy and CTA. Desktop inspector1440×745, padding104px top/bottom and100px sides, gap104px; heading Geist Medium56px/108%, width447px. Mobile390×1064,16px sides,32px gap and named spacing-7xl vertical padding; heading34px/108%. Preserve natural reflow as answers grow; visually reconcile suspect tracking rather than hard-code -200%/-100%. Shared font remains WEB-004. S11 legal reuse: desktop legal clone is1440×748 and mobile390×1064; reuse the approved FAQ system after the legal article/before footer if WEB-062 approves that scope. Do not count this as a second missing FAQ implementation.",
@@ -935,16 +935,16 @@
         "segments/11-legal-policies/responsive-metrics.json"
       ],
       "remediation": {
-        "status": "implemented_pending_review",
-        "evidence": "segments/13-website-build/index.html",
-        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+        "status": "verified_locally_pending_visual_signoff",
+        "evidence": "segments/14-remaining-gaps/implementation.json",
+        "note": "Six native keyboard-accessible FAQ rows retain the reference questions and layout, with approved complete pre-release answers."
       }
     },
     {
       "id": "WEB-048",
       "segment": "S07 — FAQ / A few things worth knowing",
       "kind": "confirmed_flow_gap",
-      "status": "open",
+      "status": "resolved_locally",
       "title": "FAQ disclosure behavior and contextual help entry are absent",
       "observation": "Current landing has no FAQ target, disclosure controls or Let’s talk link. Visitors cannot expand the reference questions or enter help from that section. Existing Get started links do reach /contact, and Contact → Bonde home return works, so this is a missing contextual entry/accordion rather than a broken Contact route. Header FAQ link/target absence is already WEB-016. S11: the legal references reuse the FAQ/support area, while current legal pages have no such controls. Existing article contact links work from both pages; scope remains WEB-062, not a broken contact-route finding.",
       "acceptance": "Provide accessible question buttons with expanded state and answer relationships, correct reading/focus order, keyboard activation and predictable collapse/expand behavior. Match initial first-question-open styling, then explicitly settle single-open versus multiple-open behavior because the static reference does not establish it. Add the approved contextual support destination and verify navigation/return without conflating it with account signup. Coordinate the FAQ anchor with WEB-016; do not count it twice.",
@@ -957,16 +957,16 @@
         "segments/11-legal-policies/link-checks.json"
       ],
       "remediation": {
-        "status": "implemented_pending_review",
-        "evidence": "segments/13-website-build/index.html",
-        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+        "status": "verified_locally_pending_visual_signoff",
+        "evidence": "segments/14-remaining-gaps/implementation.json",
+        "note": "Every FAQ expands to a substantive answer; Let’s talk opens Contact, and the security answer links to the real Security page. No contact message sent."
       }
     },
     {
       "id": "WEB-049",
       "segment": "S07 — FAQ / A few things worth knowing",
       "kind": "design_approval",
-      "status": "open",
+      "status": "resolved_locally",
       "title": "Business/free-trial/team copy, five answers and support destination need confirmation",
       "observation": "Reference answer describes an intelligent finance workspace for your business and account linking. Questions additionally assume a free trial and team invitations. These do not by themselves establish supported scope for the consumer/assisted app being prepared. The inspected mobile layer inventory contains one Answer under Expanded question; each of the other five Question frames contains only Question text and Expand, with no supplied answer layer. A Figma Let’s talk destination was not established; /contact is an existing working local option, not a verified Figma target. S11 legal frames repeat this marketing FAQ; approve its legal-page suitability under WEB-062 before reuse.",
       "acceptance": "Approve truthful FAQ wording for the intended product, including whether business workspaces, bank linking, trials and teams belong here; provide/approve the five missing answers and final support destination. Confirm desired disclosure behavior and keep answers consistent with supported AI/security/provider behavior. Do not invent trial terms, team capabilities or unsupported integrations to fill the reference. Keep provider acceptance and release deferred.",
@@ -978,9 +978,9 @@
         "segments/07-faq/contact-handoff.json"
       ],
       "remediation": {
-        "status": "decision_open",
-        "evidence": "segments/13-website-build/index.html",
-        "note": "Six reference questions/first answer retained. Five missing answers use a Contact-team handoff, not invented product/trial/team claims. Copy/scope approval remains required."
+        "status": "verified_locally_pending_visual_signoff",
+        "evidence": "segments/14-remaining-gaps/implementation.json",
+        "note": "User approved accurate pre-release copy. Removed business-workspace, bank-linking, free-trial and team availability implications from answers; no pricing or availability invented."
       }
     },
     {
@@ -1031,7 +1031,7 @@
       "id": "WEB-052",
       "segment": "S09 — Shared footer",
       "kind": "confirmed_ui_gap",
-      "status": "open",
+      "status": "resolved_locally",
       "title": "Footer brand block, typography, surfaces and responsive layout differ",
       "observation": "Figma has a larger orange wordmark, short AI-powered money management, on your own terms description, social row and three navigation groups. Desktop footer is1440×353,64px top/100px side/32px bottom padding. Mobile is390×731,24px sides,40px gap, named spacing-7xl top and32px bottom; brand/socials sit above a two-column Explore/Company area with Legal below. Current footer uses a28px-high logo, long product description, brand plus one Legal block at desktop and a single stacked column on phones, different dark surface/divider treatment and a separate copyright bar. Current heights286px desktop and490px at390px reflect missing content, not independent height defects. Privacy/Terms labels and support-email placement also differ.",
       "acceptance": "Restore the owning brand/copy scale, navigation hierarchy, spacing, surfaces, dividers and desktop/mobile arrangement using natural reflow. Resolve content extensions under WEB-056 and future destinations under WEB-055. Match measured token/visual references without forcing fixed footer heights or clipping long company names. Shared font remains WEB-004; keep the approved wishlist form and standalone wishlist footer unchanged.",
@@ -1045,16 +1045,16 @@
         "segments/09-shared-footer/responsive-metrics.json"
       ],
       "remediation": {
-        "status": "implemented_pending_review",
-        "evidence": "segments/13-website-build/index.html",
-        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+        "status": "verified_locally_pending_visual_signoff",
+        "evidence": "segments/14-remaining-gaps/implementation.json",
+        "note": "Grouped shared footer retains the designed hierarchy; mobile omits Guides and What’s new as in the reference. Desktop/mobile comparison evidence retained."
       }
     },
     {
       "id": "WEB-053",
       "segment": "S09 — Shared footer",
       "kind": "confirmed_flow_gap",
-      "status": "open",
+      "status": "resolved_locally",
       "title": "Explore and Company/Support navigation entries are missing",
       "observation": "Figma desktop Explore lists How it works,Features,FAQs; Company & Support lists About BONDE,Contact / support,Guides,What’s new; Legal lists Privacy Policy,Terms of service,Careers,Security. Mobile shows the same Explore/Legal entries but only About BONDE and Contact / support in Company & Support. Current shared footer has only Privacy,Terms and mailto support; no Explore,About or contextual Contact entry and none of the additional Figma items. Existing internal routes include /features,/how-it-works,/about,/contact; FAQs is not implemented.",
       "acceptance": "Restore the agreed main-site navigation groups and contextual support entry with real destinations, deciding section anchors versus separate pages and unimplemented content in WEB-055. Do not add dead placeholder URLs. Preserve legal reachability and make the shared shell respect the live wishlist/main-site boundary before exposing main-site navigation on live legal/fallback pages; coordinate WEB-001. Missing FAQ target remains WEB-016/047, not another duplicate target defect.",
@@ -1067,16 +1067,16 @@
         "segments/09-shared-footer/responsive-metrics.json"
       ],
       "remediation": {
-        "status": "implemented_pending_review",
-        "evidence": "segments/13-website-build/index.html",
-        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+        "status": "verified_locally_pending_visual_signoff",
+        "evidence": "segments/14-remaining-gaps/implementation.json",
+        "note": "Explore links target owning sections; About, Contact, Guides, Updates, Privacy, Terms, Careers and Security have real route destinations, with marketing routes guarded in wishlist mode."
       }
     },
     {
       "id": "WEB-054",
       "segment": "S09 — Shared footer",
       "kind": "confirmed_flow_gap",
-      "status": "open",
+      "status": "resolved_locally",
       "title": "Footer social links are absent",
       "observation": "Figma desktop/mobile brand block includes Twitter,Facebook and Instagram icons. Current SiteFooter has no social row or social anchors at any tested width. Source config already supplies X,Instagram and LinkedIn destinations used elsewhere, but no Facebook destination. This is absence of footer links, not proof that configured profile URLs are broken.",
       "acceptance": "Add the agreed footer social controls with clear accessible names, appropriate focus/tap targets and verified profile destinations. Resolve legacy Twitter versus X treatment, Facebook availability and any intentional LinkedIn substitution under WEB-055; never silently link to a generic platform homepage. External profile ownership/availability remains unverified in this audit.",
@@ -1088,16 +1088,16 @@
         "segments/09-shared-footer/responsive-metrics.json"
       ],
       "remediation": {
-        "status": "implemented_pending_review",
-        "evidence": "segments/13-website-build/index.html",
-        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+        "status": "verified_locally_pending_visual_signoff",
+        "evidence": "segments/14-remaining-gaps/implementation.json",
+        "note": "Existing X/Instagram destinations retained. Unavailable Facebook is hidden with user approval; optional configured URL support contains no fabricated destination. External account ownership not validated."
       }
     },
     {
       "id": "WEB-055",
       "segment": "S09 — Shared footer",
       "kind": "design_approval",
-      "status": "open",
+      "status": "resolved_locally",
       "title": "Additional destinations, mobile omissions and social-account choices need confirmation",
       "observation": "Figma labels Guides,What’s new,Careers,Security, but the repository has no corresponding dedicated routes; prototype URLs for these labels were not established. Desktop includes Guides/What’s new while mobile omits them. Figma uses Facebook; source config has X,Instagram,LinkedIn and no Facebook URL. Existing Features/How it works routes and in-page anchors are different possible targets, so labels alone do not establish the intended route.",
       "acceptance": "Confirm real destinations or approved pre-release omissions for Guides,What’s new,Careers,Security; choose page versus section targets for Explore; reconcile mobile omissions; approve social channels and provide/verify any missing Facebook profile. Record unsupported destinations honestly instead of building new pages/integrations or inventing account URLs during a visual audit. Keep wishlist separation, signing and deployment deferred.",
@@ -1109,16 +1109,16 @@
         "segments/09-shared-footer/figma-and-preview.json"
       ],
       "remediation": {
-        "status": "decision_open",
-        "evidence": "segments/13-website-build/index.html",
-        "note": "Working Explore/About/Contact/legal/social destinations provided. Guides/What’s new/Careers/Security and Facebook lack destinations and remain non-link labels, pending approval; no guessed URLs."
+        "status": "verified_locally_pending_visual_signoff",
+        "evidence": "segments/14-remaining-gaps/implementation.json",
+        "note": "User approved real pre-release information pages and hiding Facebook until its URL is supplied. Desktop footer destinations resolve; mobile follows reference omissions; Guides remains reachable through Contact."
       }
     },
     {
       "id": "WEB-056",
       "segment": "S09 — Shared footer",
       "kind": "design_approval",
-      "status": "open",
+      "status": "resolved_locally",
       "title": "Copyright/company identity and extra footer copy need deliberate approval",
       "observation": "Figma shows © Copyright2022,All Rights Reserved. Current source renders the current year2026,registered name BONDE TECHNOLOGIES AND INNOVATIONS LIMITED,All rights reserved,and Built in Lagos,for everyone. The current long description also differs from Figma’s short tagline. These are content extensions; the current-year/registered-name difference is not automatically a defect that should be reverted to an old reference year.",
       "acceptance": "Approve the final company/copyright/year/tagline wording and its placement/wrapping. Retain accurate current information unless explicitly revised; do not blindly restore2022 for visual fidelity. No legal-content correctness or company-registration validation is claimed. The existing wishlist footer-extension review WEB-012 is a separate scope; the form approval remains unchanged.",
@@ -1130,9 +1130,9 @@
         "segments/09-shared-footer/responsive-metrics.json"
       ],
       "remediation": {
-        "status": "decision_open",
-        "evidence": "segments/13-website-build/index.html",
-        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+        "status": "verified_locally_pending_visual_signoff",
+        "evidence": "segments/14-remaining-gaps/implementation.json",
+        "note": "Current year and existing registered company name retained; no older reference date or unverified corporate assertion introduced. Accurate pre-release content direction approved."
       }
     },
     {
@@ -1161,7 +1161,7 @@
       "id": "WEB-058",
       "segment": "S10 — Remaining Figma frame inventory",
       "kind": "design_approval",
-      "status": "open",
+      "status": "resolved_locally",
       "title": "Connected-page ownership needs confirmation",
       "observation": "Source /features, /how-it-works, /about and /contact exist without a dedicated authoritative website owner located in the inspected website groups/root outlines. S11 now compares the combined Legal & Policies references to Privacy/Terms; legal mapping, content and mobile-state approvals are specifically tracked in WEB-062 rather than duplicated here.",
       "acceptance": "Agree how Features/How/About/Contact reuse landing sections, adapt the shared design system or are deliberately omitted from main navigation. Complete their actual route UI/flow reviews before declaring implementation gaps. Coordinate WEB-055 destinations and WEB-001 wishlist separation; no guessed pages or live switch. Legal mapping approval remains WEB-062.",
@@ -1173,16 +1173,16 @@
         "segments/09-shared-footer/figma-and-preview.json"
       ],
       "remediation": {
-        "status": "implemented_pending_review",
-        "evidence": "segments/13-website-build/index.html",
-        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+        "status": "verified_locally_pending_visual_signoff",
+        "evidence": "segments/14-remaining-gaps/implementation.json",
+        "note": "About, Contact and 404 now use the shared Figma typography, surfaces and actions. Guides, Updates, Careers and Security provide real bounded pre-release information. These are approved-direction adaptations, not dedicated pixel-identical Figma owner frames."
       }
     },
     {
       "id": "WEB-059",
       "segment": "S11 — Legal & Policies / Privacy and Terms",
       "kind": "confirmed_ui_gap",
-      "status": "open",
+      "status": "resolved_locally",
       "title": "Legal hero identity, composition and typography differ",
       "observation": "Figma desktop/mobile show a shared Legal & Policies hero and Information about your rights, privacy, and use of BONDE supporting copy, inside an inset textured dark panel with vertical lines. Current Privacy and Terms each use the generic PageHero: LEGAL eyebrow, document name as the main title and update date as description, full-width glow/divider and no owning panel treatment. Desktop Figma hero1420×594,radius33; mobile380×371,radius8.83. Figma title is Geist60px/500 with100px line-height desktop,42px/400 in a328×77px box mobile. Current desktop title48px/600/48px; mobile36px/600/40px. Shared font mapping remains WEB-004; header styling/navigation remain WEB-015/016/023/025.",
       "acceptance": "Restore the shared legal hero and measured desktop/mobile composition after WEB-062 confirms the document/route mapping. Keep document title and updated date in the article hierarchy, preserve page metadata and existing /privacy and /terms reachability, and reconcile the unusual mobile100px inspector leading visually. Reflow naturally on narrow screens; do not force fixed frame heights or alter the approved wishlist form.",
@@ -1196,16 +1196,16 @@
         "segments/11-legal-policies/responsive-metrics.json"
       ],
       "remediation": {
-        "status": "implemented_pending_review",
-        "evidence": "segments/13-website-build/index.html",
-        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+        "status": "verified_locally_pending_visual_signoff",
+        "evidence": "segments/14-remaining-gaps/implementation.json",
+        "note": "Privacy and Terms use the shared legal hero and article hierarchy; unrelated mobile setup heading is absent. Original substantive wording and dates retained."
       }
     },
     {
       "id": "WEB-060",
       "segment": "S11 — Legal & Policies / Privacy and Terms",
       "kind": "confirmed_ui_gap",
-      "status": "open",
+      "status": "resolved_locally",
       "title": "Legal article columns, title placement, typography and spacing differ",
       "observation": "Figma desktop content section is1440×1637 with100px padding. Its1240px introduction row has a295px selector column,20px gap and925px article column. The selector inner list is191×240 with three80px choices. Privacy Policy and the update date are at the article top; article groups have32px gaps. Current pages use a centered768px article shell with704px inner text,64px vertical padding and no in-article document title/date. Figma body is Geist18px/400/100% leading desktop and16px/400/100% mobile, #C8C8C9; current body is16px/24px system sans with a different muted token. Mobile Figma article is358px inside390px section with16px sides and32px gaps; article title34px/500/108%. Current390px viewport has375px content and343px inner text; section headings20px/600/28px. Current longer real copy versus placeholder content explains some height differences and is not itself a clipping defect.",
       "acceptance": "Match the owning desktop columns, article title/date hierarchy, body and heading scale, colors and spacing using approved content. Coordinate contextual navigation with WEB-061 and shared font correction with WEB-004. Set a readable approved text rhythm rather than blindly copying placeholder100% leading. Retain lists, working contact links, semantic headings, vertical scrolling and compact reflow. Do not shorten legal content to fit Figma fixed heights.",
@@ -1221,16 +1221,16 @@
         "segments/11-legal-policies/responsive-metrics.json"
       ],
       "remediation": {
-        "status": "implemented_pending_review",
-        "evidence": "segments/13-website-build/index.html",
-        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+        "status": "verified_locally_pending_visual_signoff",
+        "evidence": "segments/14-remaining-gaps/implementation.json",
+        "note": "Legal pages retain a readable responsive article and contextual document navigation, plus the designed FAQ on the main website only."
       }
     },
     {
       "id": "WEB-061",
       "segment": "S11 — Legal & Policies / Privacy and Terms",
       "kind": "confirmed_flow_gap",
-      "status": "open",
+      "status": "resolved_locally",
       "title": "Contextual policy selection and active-document state are missing",
       "observation": "Desktop Figma has Privacy Policy, Terms of Service and AI Usage Policy choices; Privacy is orange with a right-side indicator. Current pages have only footer Privacy/Terms navigation, with no nearby document selector or active-policy state. The existing footer route switches work, so this is a missing contextual entry/state, not broken legal routes. The mobile reference omits the desktop selector and only shows Privacy content; its intended document switching is unresolved. No independent Terms or AI-policy article state or policy-selector prototype destination was established by this review.",
       "acceptance": "Provide the approved desktop contextual policy navigation and active-document indication; agree the compact/mobile equivalent in WEB-062 before adding controls not shown in the mobile frame. Preserve addressable /privacy and /terms, direct entry, keyboard operation, focus/reading order, browser Back and legal access from the separate live wishlist. Add an AI-policy destination only after its content and scope are approved; do not link to a dead page or invent policy text.",
@@ -1245,16 +1245,16 @@
         "segments/11-legal-policies/responsive-metrics.json"
       ],
       "remediation": {
-        "status": "implemented_pending_review",
-        "evidence": "segments/13-website-build/index.html",
-        "note": "First implementation available for visual review; baseline observation retained for traceability. No strict visual or content sign-off claimed."
+        "status": "verified_locally_pending_visual_signoff",
+        "evidence": "segments/14-remaining-gaps/implementation.json",
+        "note": "Privacy, Terms and AI Usage Policy are separate addressable routes with exactly one active document link. Keyboard transition to AI policy verified."
       }
     },
     {
       "id": "WEB-062",
       "segment": "S11 — Legal & Policies / Privacy and Terms",
       "kind": "design_approval",
-      "status": "open",
+      "status": "resolved_locally",
       "title": "Legal content, dates and incomplete reference states need approval",
       "observation": "Figma Privacy content uses Lorem ipsum placeholders, a Feb1,2026 update label and only a subset of article sections. Current Privacy and Terms have substantive copy and later update dates (27October and14October2026); these differences are not automatically defects or permission to restore an older date. Desktop has an AI Usage Policy label but no verified AI-policy article or Terms-selected state in the inspected references. Mobile retains SIMPLE3-STEP SETUP / From Request to Done above Privacy and has no document selector. Both legal frames also include marketing FAQ content already tracked in WEB-047–049.",
       "acceptance": "Approve final Privacy/Terms wording and dates, combined hero versus separate addressable routes, complete Terms and AI-policy reference/content if wanted, mobile switching and removal/replacement of the unrelated setup heading. Decide whether the marketing FAQ belongs on legal pages while the wishlist is live/separate, coordinating WEB-001/047–049/058. Retain existing legal access until an approved replacement exists. This is a visual/content inventory, not legal advice, legal compliance certification or validation of data-processing/security claims. No legal copy, policy date, consent requirement or route is changed by this audit.",
@@ -1269,9 +1269,28 @@
         "segments/11-legal-policies/reference/desktop-policy-selector.jpg"
       ],
       "remediation": {
-        "status": "implemented_pending_review",
-        "evidence": "segments/13-website-build/index.html",
-        "note": "Shared hero/article/contextual legal navigation implemented; original substantive legal text/dates retained. Mobile policy navigation is an adaptation. AI policy content and legal-page FAQ remain deferred for content/scope approval."
+        "status": "verified_locally_pending_visual_signoff",
+        "evidence": "segments/14-remaining-gaps/implementation.json",
+        "note": "User approved accurate pre-release pages/copy. Added an actual bounded AI policy; retained Privacy/Terms wording and dates. Main legal pages include FAQ; wishlist legal pages omit marketing FAQ. Mobile policy switching is a shared-pattern adaptation; this is not legal/provider acceptance."
+      }
+    },
+    {
+      "id": "WEB-063",
+      "segment": "S14 — Remaining card, FAQ, footer and adapted-page gaps",
+      "kind": "confirmed_flow_gap",
+      "status": "resolved_locally",
+      "title": "Contact can submit before handlers load and lose enquiry context",
+      "observation": "A local early submission fell back to native GET before hydration, putting empty fields in the URL and losing the selected Careers enquiry context. Subsequent client validation did not focus the invalid field. Only disposable local inputs were used; no valid message was sent.",
+      "acceptance": "Prevent submission before client handlers are ready; preserve allowlisted enquiry context and focus the first invalid field without exposing form data in a query string.",
+      "evidence": [
+        "segments/14-remaining-gaps/flow-checks.json",
+        "segments/14-remaining-gaps/contact-validation-320.jpg",
+        "src/components/contact/contact-form.tsx"
+      ],
+      "remediation": {
+        "status": "verified_locally",
+        "evidence": "segments/14-remaining-gaps/implementation.json",
+        "note": "Explicit POST, server-disabled submit until hydration, accessible field errors and focus, and bounded subject prefill now preserve the URL/topic. Name and Email invalid states verified; no backend message sent."
       }
     }
   ],

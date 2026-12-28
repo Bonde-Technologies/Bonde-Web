@@ -15,13 +15,13 @@ assert proof['deployment'] == 'not_performed' and proof['mobile_signing'] == 'de
 assert subprocess.check_output(['git', '-C', '../Bonde-Mobile', 'rev-parse', '--short=8', 'HEAD'], cwd=ROOT, text=True).strip() == proof['mobile_commit']
 assert not subprocess.check_output(['git', '-C', '../Bonde-Mobile', 'status', '--porcelain'], cwd=ROOT)
 audit = json.loads((HERE / 'audit.json').read_text())
-assert len(audit['findings']) == 62
-assert [x['id'] for x in audit['findings']] == [f'WEB-{i:03}' for i in range(1, 63)]
-assert sum(x['status'] == 'open' and x['kind'].startswith('confirmed_') for x in audit['findings']) == 37
+assert len(audit['findings']) == 63
+assert [x['id'] for x in audit['findings']] == [f'WEB-{i:03}' for i in range(1, 64)]
+assert sum(x['status'] == 'open' and x['kind'].startswith('confirmed_') for x in audit['findings']) == 27
 assert {x['id'] for x in audit['findings'] if x['status'] == 'approved_exception'} == {'WEB-007', 'WEB-008', 'WEB-009', 'WEB-013'}
 checklist = (HERE / 'checklist.md').read_text()
-assert len(re.findall(r'^- \[ \] \*\*WEB-', checklist, re.M)) == 53
-assert len(re.findall(r'^- \[x\] \*\*WEB-', checklist, re.M)) == 9
+assert len(re.findall(r'^- \[ \] \*\*WEB-', checklist, re.M)) == 37
+assert len(re.findall(r'^- \[x\] \*\*WEB-', checklist, re.M)) == 26
 for f in audit['findings']:
     checked = 'x' if f['status'] in ['approved_exception','resolved_locally'] else ' '
     assert f"- [{checked}] **{f['id']} — {f['title']}**" in checklist
@@ -112,7 +112,42 @@ ui = json.loads((build_dir / 'ui-checks.json').read_text())
 assert ui['menu'] == {'expanded':'false','focus':'Open menu'}
 assert ui['carouselEnd']['endDisabled'] and ui['carouselEnd']['lastRight'] <= ui['carouselEnd']['trackRight']
 assert ui['faqKeyboard'] and ui['sectionNavigation'] == {'hash':'#features','menuOpen':False,'target':True}
-assert {x['id'] for x in audit['findings'] if x['status'] == 'resolved_locally'} == {'WEB-001','WEB-002','WEB-003','WEB-004','WEB-023'}
+assert {x['id'] for x in audit['findings'] if x['status'] == 'resolved_locally'} == {
+    f'WEB-{n:03}' for n in [1,2,3,4,23,41,42,44,47,48,49,52,53,54,55,56,58,59,60,61,62,63]
+}
+s14 = HERE / 'segments/14-remaining-gaps'
+main = json.loads((s14 / 'main-metrics.json').read_text())
+pages = json.loads((s14 / 'page-metrics.json').read_text())
+wishlist = json.loads((s14 / 'wishlist-metrics.json').read_text())
+assert len(main) == 5 and len(pages) == 50 and len(wishlist) == 5
+for row in main + pages + wishlist:
+    assert row['documentWidth'] <= row['width']
+    assert not row.get('outsideHeadings', [])
+assert all(len(r['cards']) == 6 and all(c['loaded'] for c in r['cards']) for r in main)
+assert all(len(r['faq']) == 6 and all(len(q['answer']) > 100 for q in r['faq']) for r in main)
+s14form = json.loads((s14 / 'form-preservation.json').read_text())
+assert s14form['source_and_shared_input_unchanged']
+assert [x['width'] for x in s14form['matches']] == [1440,1024,768,390,320]
+assert all(x['all_captured_field_and_button_properties_equal'] for x in s14form['matches'])
+flows = json.loads((s14 / 'flow-checks.json').read_text())
+assert flows['careers']['subject'] == 'Careers enquiry'
+assert flows['security']['subject'] == 'Security enquiry'
+for field in ['Name','Email']:
+    row = flows['empty'+field]
+    assert row['focused'] == row['invalid'] == 'contact-'+field.lower()
+    assert row['url'].endswith('/contact?topic=careers#contact-form')
+assert flows['policy']['active'] == ['AI Usage Policy']
+for width in [1440,390]:
+    assert flows[f'carouselStart{width}']['disabled']
+    assert flows[f'carouselEnd{width}']['disabled'] and flows[f'carouselEnd{width}']['lastVisible']
+    assert len(flows[f'faqExpanded{width}']) == 6
+    assert all(x['open'] and x['answerLength'] > 100 for x in flows[f'faqExpanded{width}'])
+assert len(json.loads((s14 / 'reference/card-exports.json').read_text())) == 6
+assert len(json.loads((s14 / 'capture-regions.json').read_text())) == 16
+approval14 = json.loads((HERE / 'approvals/2026-12-28-pre-release-content.json').read_text())
+assert approval14['answer'] == 'Use accurate pre-release copy and pages (Recommended)'
+for name in ['website-build.log','wishlist-build.log']:
+    assert 'Compiled successfully' in (s14 / name).read_text()
 for doc in [HERE / 'checklist.md', *HERE.glob('segments/*/index.html')]:
     text = doc.read_text()
     links = re.findall(r'\]\(([^)]+)\)', text) if doc.suffix == '.md' else re.findall(r'(?:src|href)="([^"]+)"', text)
@@ -120,4 +155,4 @@ for doc in [HERE / 'checklist.md', *HERE.glob('segments/*/index.html')]:
         if link.startswith(('https:', 'http:', '#')):
             continue
         assert (doc.parent / link.split('#')[0]).is_file(), (doc, link)
-print('Verified S01–S13: current source/evidence hashes; 5 locally resolved items; protected wishlist form/styles; 320–1440px captures; mobile unchanged; no deployment/signing.')
+print('Verified S01–S14: current source/evidence hashes; 22 locally resolved items; 37 remain open; protected wishlist form/styles at five widths; 60 viewport checks; both builds; mobile unchanged; no deployment/signing.')

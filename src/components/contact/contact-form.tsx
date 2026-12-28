@@ -1,7 +1,7 @@
 "use client";
 
 import { CheckCircle2, Loader2 } from "lucide-react";
-import { useState, type FormEvent } from "react";
+import { useState, useSyncExternalStore, type FormEvent } from "react";
 import { toast } from "sonner";
 
 import { Button } from "@/components/ui/button";
@@ -11,35 +11,61 @@ import { Textarea } from "@/components/ui/textarea";
 import { ApiError, publicApi } from "@/lib/api";
 import { isValidEmail, maxLength, required } from "@/lib/validation";
 
-export function ContactForm() {
+const subscribeToHydration = () => () => {};
+const clientReady = () => true;
+const serverReady = () => false;
+
+export function ContactForm({
+  initialSubject = "",
+}: {
+  initialSubject?: string;
+}) {
+  const ready = useSyncExternalStore(
+    subscribeToHydration,
+    clientReady,
+    serverReady,
+  );
   const [values, setValues] = useState({
     name: "",
     email: "",
-    subject: "",
+    subject: initialSubject,
     message: "",
   });
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [sent, setSent] = useState(false);
+  const [invalidField, setInvalidField] = useState<keyof typeof values | null>(
+    null,
+  );
 
   function update<K extends keyof typeof values>(key: K, value: string) {
     setValues((current) => ({ ...current, [key]: value }));
+    if (invalidField === key) {
+      setInvalidField(null);
+      setError(null);
+    }
   }
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     setError(null);
+    setInvalidField(null);
+    function fail(field: keyof typeof values, message: string) {
+      setInvalidField(field);
+      setError(message);
+      document.getElementById(`contact-${field}`)?.focus();
+    }
 
-    if (!required(values.name)) {
-      setError("Please tell us your name.");
+    if (!required(values.name) || !maxLength(values.name, 255)) {
+      fail("name", "Please tell us your name (up to 255 characters).");
       return;
     }
     if (!isValidEmail(values.email)) {
-      setError("Enter a valid email address.");
+      fail("email", "Enter a valid email address.");
       return;
     }
     if (!required(values.message) || !maxLength(values.message, 4000)) {
-      setError("Please add a message (up to 4000 characters).");
+      fail("message", "Please add a message (up to 4000 characters).");
       return;
     }
 
@@ -76,7 +102,8 @@ export function ContactForm() {
         <div>
           <p className="font-medium">Thanks for reaching out</p>
           <p className="mt-1 text-sm text-muted-foreground">
-            Your message has landed in our inbox. We usually reply within one business day.
+            Your message has been received. The team can respond using the email
+            you provided.
           </p>
         </div>
       </div>
@@ -84,12 +111,23 @@ export function ContactForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-5" noValidate>
+    <form
+      onSubmit={handleSubmit}
+      method="post"
+      aria-busy={!ready || submitting}
+      className="space-y-5"
+      noValidate
+      aria-label="Contact the team"
+    >
       <div className="grid gap-5 sm:grid-cols-2">
         <div className="space-y-2">
           <Label htmlFor="contact-name">Name</Label>
           <Input
             id="contact-name"
+            aria-invalid={invalidField === "name" || undefined}
+            aria-describedby={
+              invalidField === "name" ? "contact-error" : undefined
+            }
             name="name"
             autoComplete="name"
             maxLength={255}
@@ -103,6 +141,10 @@ export function ContactForm() {
           <Label htmlFor="contact-email">Email</Label>
           <Input
             id="contact-email"
+            aria-invalid={invalidField === "email" || undefined}
+            aria-describedby={
+              invalidField === "email" ? "contact-error" : undefined
+            }
             name="email"
             type="email"
             inputMode="email"
@@ -120,6 +162,10 @@ export function ContactForm() {
         <Label htmlFor="contact-subject">Subject (optional)</Label>
         <Input
           id="contact-subject"
+          aria-invalid={invalidField === "subject" || undefined}
+          aria-describedby={
+            invalidField === "subject" ? "contact-error" : undefined
+          }
           name="subject"
           maxLength={255}
           value={values.subject}
@@ -139,8 +185,10 @@ export function ContactForm() {
           onChange={(event) => update("message", event.target.value)}
           disabled={submitting}
           required
-          aria-invalid={error ? true : undefined}
-          aria-describedby={error ? "contact-error" : undefined}
+          aria-invalid={invalidField === "message" || undefined}
+          aria-describedby={
+            invalidField === "message" ? "contact-error" : undefined
+          }
         />
       </div>
 
@@ -150,7 +198,13 @@ export function ContactForm() {
         </p>
       ) : null}
 
-      <Button type="submit" size="lg" disabled={submitting}>
+      <noscript>
+        <p>
+          Please enable JavaScript to send a message, or contact the team using
+          the email link.
+        </p>
+      </noscript>
+      <Button type="submit" size="lg" disabled={!ready || submitting}>
         {submitting ? <Loader2 className="size-4 animate-spin" /> : null}
         {submitting ? "Sending…" : "Send message"}
       </Button>
