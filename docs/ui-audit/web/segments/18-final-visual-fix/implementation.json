@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-28",
+  "segment": "S18",
+  "branch": "feat/mobile-figma-ui-remediation",
+  "baseline_commit": "370c894",
+  "mode": "implementation_local_review_no_deployment",
+  "closed_ids": [
+    "WEB-021",
+    "WEB-035",
+    "WEB-045"
+  ],
+  "groups": [
+    {
+      "id": "FINAL-UI",
+      "status": "implemented_verified_locally",
+      "findings": [
+        "WEB-021",
+        "WEB-035",
+        "WEB-045"
+      ],
+      "notes": {
+        "WEB-021": "Replaced the wishlist background with the exact desktop hero Background export from Figma node1381:20474. It scales proportionally with the hero width; the separate original mobile backdrop remains in place.",
+        "WEB-035": "Restored the original cropped assistant-feature artwork and source desktop text/phone composition:312:344 columns,32px left inset and measured259px label placement. Natural artwork height replaces forced500/460px crops on tablet/mobile; compact text remains in normal flow.",
+        "WEB-045": "Restored the source650:525 desktop columns and65px gap, capped the phone export at525px, compensated its39px left/35px top shadow bounds, and anchored the text143px into the content area independently of the caption. Accurate copy/caption retains natural height."
+      }
+    }
+  ],
+  "source_changes": [
+    "src/styles/website-finish.css",
+    "src/components/marketing/figma-sections.tsx",
+    "public/design/hero-background-desktop.png"
+  ],
+  "figma": {
+    "desktop_owner": "1381:20472",
+    "mobile_owner": "1654:56281",
+    "hero_background_node": "1381:20474",
+    "export_size": [
+      1420,
+      1013
+    ],
+    "export_sha256": "12131b9e51f237289edda09ce7f584c6e62ed5b3a42209deb2367a6bd2b59a13",
+    "temporary_background_export_preset_removed": true,
+    "geometry_or_text_edited": false,
+    "feature_panel": [
+      715,
+      513
+    ],
+    "feature_text_frame_width": 312,
+    "feature_text_top_within_composition": 234.64,
+    "feature_composition_top": 24.64,
+    "feature_phone_frame": [
+      344,
+      488
+    ],
+    "feature_phone_top_within_composition": 7,
+    "ai_text_frame": [
+      650,
+      595
+    ],
+    "ai_phone_frame": [
+      439,
+      876.08
+    ],
+    "ai_row_gap": 65,
+    "ai_export_includes_shadow": [
+      525,
+      965
+    ]
+  },
+  "verification": {
+    "main_responsive_observations": 14,
+    "wishlist_responsive_observations": 8,
+    "all_images_loaded": true,
+    "no_document_overflow_or_offscreen_controls": true,
+    "feature_phone_inside_panel": true,
+    "form_preserved_at_widths": [
+      320,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "routing_tests": 34,
+    "website_and_wishlist_production_builds": "passed",
+    "lint_and_typescript": "passed",
+    "keyboard_menu_escape_focus_and_faq": "passed"
+  },
+  "limitations": [
+    "Original owner-width desktop/mobile composition reviewed; responsive intermediate layouts interpolate naturally. Approved truthful copy, captions, Coming soon actions and footer differences remain intentional.",
+    "Browser scrollbar reduces content width15px. Gallery comparison columns normalize display width; screenshots are not a pixel-identity assertion.",
+    "720×550 is zoom-equivalent reflow, not native browser/OS enlargement. Physical-device, signing, store and provider acceptance remain deferred.",
+    "Final user visual acceptance remains pending; no new approval inferred."
+  ],
+  "live_wishlist": "unchanged; no deployment or submission",
+  "mobile": "unchanged",
+  "deployment": "not_performed",
+  "signing": "deferred"
+}

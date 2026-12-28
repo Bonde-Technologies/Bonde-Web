@@ -17,11 +17,11 @@ assert not subprocess.check_output(['git', '-C', '../Bonde-Mobile', 'status', '-
 audit = json.loads((HERE / 'audit.json').read_text())
 assert len(audit['findings']) == 63
 assert [x['id'] for x in audit['findings']] == [f'WEB-{i:03}' for i in range(1, 64)]
-assert {x['id'] for x in audit['findings'] if x['status'] == 'open'} == {'WEB-021','WEB-035','WEB-045'}
+assert not any(x['status'] == 'open' for x in audit['findings'])
 assert {x['id'] for x in audit['findings'] if x['status'] == 'approved_exception'} == {'WEB-007', 'WEB-008', 'WEB-009', 'WEB-013'}
 checklist = (HERE / 'checklist.md').read_text()
-assert len(re.findall(r'^- \[ \] \*\*WEB-', checklist, re.M)) == 3
-assert len(re.findall(r'^- \[x\] \*\*WEB-', checklist, re.M)) == 60
+assert len(re.findall(r'^- \[ \] \*\*WEB-', checklist, re.M)) == 0
+assert len(re.findall(r'^- \[x\] \*\*WEB-', checklist, re.M)) == 63
 for f in audit['findings']:
     checked = 'x' if f['status'] in ['approved_exception','resolved_locally'] else ' '
     assert f"- [{checked}] **{f['id']} — {f['title']}**" in checklist
@@ -113,7 +113,7 @@ assert ui['menu'] == {'expanded':'false','focus':'Open menu'}
 assert ui['carouselEnd']['endDisabled'] and ui['carouselEnd']['lastRight'] <= ui['carouselEnd']['trackRight']
 assert ui['faqKeyboard'] and ui['sectionNavigation'] == {'hash':'#features','menuOpen':False,'target':True}
 assert {x['id'] for x in audit['findings'] if x['status'] == 'resolved_locally'} == {
-    f'WEB-{n:03}' for n in range(1,64) if n not in [7,8,9,13,21,35,45]
+    f'WEB-{n:03}' for n in range(1,64) if n not in [7,8,9,13]
 }
 s14 = HERE / 'segments/14-remaining-gaps'
 main = json.loads((s14 / 'main-metrics.json').read_text())
@@ -238,5 +238,25 @@ assert len(release['blockers']) == 5 and release['remote_mutations'] is False
 assert release['github']['VERCEL_AUTO_DEPLOY'] == 'false'
 assert release['hosted_reads']['project_inspect'] == 'forbidden'
 assert release['deployment'] == release['signing'] == 'deferred'
-assert len([f for f in audit['findings'] if f['status'] == 'resolved_locally']) == 56
-print('Verified S01–S17:3 residual UI findings in one finish group;56 locally resolved and4 protected form exceptions. Fresh Figma references and form match; prior66 responsive observations/34 tests/builds retained. Five release gates recorded; product/mobile unchanged; no signing/deployment.')
+assert len([f for f in audit['findings'] if f['status'] == 'resolved_locally']) == 59
+s18 = HERE / 'segments/18-final-visual-fix'
+finish18 = json.loads((s18 / 'implementation.json').read_text())
+assert set(finish18['closed_ids']) == {'WEB-021','WEB-035','WEB-045'}
+assert finish18['deployment'] == 'not_performed' and finish18['signing'] == 'deferred'
+main18 = json.loads((s18 / 'main-metrics.json').read_text())
+wish18 = json.loads((s18 / 'wishlist-metrics.json').read_text())
+assert len(main18) == 14 and len(wish18) == 8
+assert all(r['documentWidth'] <= r['width'] and not r['offscreen'] for r in main18 + wish18)
+assert all(all(i['loaded'] for i in r['images']) for r in main18)
+form18 = json.loads((s18 / 'form-preservation.json').read_text())
+assert form18['source_and_shared_input_unchanged'] and not form18['valid_submission_performed']
+assert len(form18['matches']) == 5 and all(r['all_captured_field_and_button_properties_equal'] for r in form18['matches'])
+flows18 = json.loads((s18 / 'flow-checks.json').read_text())
+assert flows18['menuOpened'] == 'true' and flows18['escape'] == {'expanded':'false','focus':'Open menu'}
+assert flows18['faqOpenCountAfterEnter'] == 2
+for name in ['website-build.log','wishlist-build.log']:
+    assert 'Compiled successfully' in (s18 / name).read_text()
+for name,count in [('site-boundary-tests.log',13),('app-link-tests.log',21)]:
+    log = (s18 / name).read_text(); assert f'# pass {count}' in log and '# fail 0' in log
+assert hashlib.sha256((ROOT / 'public/design/hero-background-desktop.png').read_bytes()).hexdigest() == finish18['figma']['export_sha256']
+print('Verified S01–S18: all3 final visual gaps locally resolved;59 resolved findings and4 protected form exceptions;22 fresh responsive observations,34 routing tests, both production builds. Form/mobile unchanged; five release gates remain; no signing/deployment.')

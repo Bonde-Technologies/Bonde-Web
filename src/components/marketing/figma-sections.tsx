@@ -203,9 +203,9 @@ export function WalletFeatures() {
             </p>
           </div>
           <Image
-            src="/design/ai-phone.webp"
-            width={525}
-            height={965}
+            src="/design/assistant-feature.webp"
+            width={340}
+            height={483}
             alt="Illustrative Bonde AI concept preview"
           />
         </article>

@@ -1,0 +1,2676 @@
+[
+  {
+    "ai": {
+      "height": 1165.703125,
+      "width": 1425,
+      "x": 0,
+      "y": 3894.75
+    },
+    "aiCaption": {
+      "height": 36,
+      "width": 518.3125,
+      "x": 806.6875,
+      "y": 4924.453125
+    },
+    "aiEyebrow": {
+      "height": 16.796875,
+      "width": 641.6875,
+      "x": 100,
+      "y": 4137.75
+    },
+    "aiImage": {
+      "height": 952.703125,
+      "width": 518.3125,
+      "x": 767.6875,
+      "y": 3959.75
+    },
+    "contentWidth": 1425,
+    "documentWidth": 1425,
+    "featurePanel": {
+      "height": 522.171875,
+      "width": 706.25,
+      "x": 618.75,
+      "y": 2090.109375
+    },
+    "featurePhone": {
+      "height": 480.65625,
+      "width": 338.359375,
+      "x": 958.625,
+      "y": 2115.109375
+    },
+    "featureText": {
+      "height": 18,
+      "width": 306.875,
+      "x": 651.75,
+      "y": 2349.734375
+    },
+    "height": 1100,
+    "heroBackground": "url(\"http://localhost:3404/design/hero-background-desktop.png\")",
+    "images": [
+      {
+        "alt": "Bonde",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home, AI assistant and virtual cards app previews",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative time-locked virtual card",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept preview",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative monthly spending limit and remaining balance",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative renewal approval. Decline and Approve are part of the preview image",
+        "loaded": true
+      },
+      {
+        "alt": "Standard card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Self-Destruct card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Merchant-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Time-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Category-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Budget-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept, with some planned features",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home app preview",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde",
+        "loaded": true
+      }
+    ],
+    "offscreen": [],
+    "sections": [
+      {
+        "height": 1024.859375,
+        "id": "hero-title",
+        "width": 1405,
+        "x": 10,
+        "y": 10
+      },
+      {
+        "height": 810.625,
+        "id": "how-it-works",
+        "width": 1425,
+        "x": 0,
+        "y": 1034.859375
+      },
+      {
+        "height": 1273.34375,
+        "id": "features",
+        "width": 1425,
+        "x": 0,
+        "y": 1845.484375
+      },
+      {
+        "height": 775.921875,
+        "id": "cards-title",
+        "width": 1425,
+        "x": 0,
+        "y": 3118.828125
+      },
+      {
+        "height": 1165.703125,
+        "id": "ai",
+        "width": 1425,
+        "x": 0,
+        "y": 3894.75
+      },
+      {
+        "height": 799.5625,
+        "id": "faq",
+        "width": 1425,
+        "x": 0,
+        "y": 5060.453125
+      },
+      {
+        "height": 658.609375,
+        "id": "closing-title",
+        "width": 1425,
+        "x": 0,
+        "y": 5860.015625
+      }
+    ],
+    "width": 1440
+  },
+  {
+    "ai": {
+      "height": 1506.890625,
+      "width": 375,
+      "x": 0,
+      "y": 4651.890625
+    },
+    "aiCaption": {
+      "height": 54,
+      "width": 343,
+      "x": 16,
+      "y": 6072.78125
+    },
+    "aiEyebrow": {
+      "height": 14,
+      "width": 343,
+      "x": 16,
+      "y": 4715.890625
+    },
+    "aiImage": {
+      "height": 630.453125,
+      "width": 343,
+      "x": 16,
+      "y": 5430.328125
+    },
+    "contentWidth": 375,
+    "documentWidth": 375,
+    "featurePanel": {
+      "height": 609.109375,
+      "width": 343,
+      "x": 16,
+      "y": 2764.015625
+    },
+    "featurePhone": {
+      "height": 416.21875,
+      "width": 293,
+      "x": 41,
+      "y": 2955.90625
+    },
+    "featureText": {
+      "height": 18,
+      "width": 293,
+      "x": 41,
+      "y": 2789.015625
+    },
+    "height": 844,
+    "heroBackground": "url(\"http://localhost:3404/design/hero-background-mobile.png\")",
+    "images": [
+      {
+        "alt": "Bonde",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home, AI assistant and virtual cards app previews",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative time-locked virtual card",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept preview",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative monthly spending limit and remaining balance",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative renewal approval. Decline and Approve are part of the preview image",
+        "loaded": true
+      },
+      {
+        "alt": "Standard card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Self-Destruct card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Merchant-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Time-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Category-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Budget-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept, with some planned features",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home app preview",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde",
+        "loaded": true
+      }
+    ],
+    "offscreen": [],
+    "sections": [
+      {
+        "height": 740.5625,
+        "id": "hero-title",
+        "width": 365,
+        "x": 5,
+        "y": 8
+      },
+      {
+        "height": 1333.03125,
+        "id": "how-it-works",
+        "width": 375,
+        "x": 0,
+        "y": 748.5625
+      },
+      {
+        "height": 2007.28125,
+        "id": "features",
+        "width": 375,
+        "x": 0,
+        "y": 2081.59375
+      },
+      {
+        "height": 563.015625,
+        "id": "cards-title",
+        "width": 375,
+        "x": 0,
+        "y": 4088.875
+      },
+      {
+        "height": 1506.890625,
+        "id": "ai",
+        "width": 375,
+        "x": 0,
+        "y": 4651.890625
+      },
+      {
+        "height": 1015.96875,
+        "id": "faq",
+        "width": 375,
+        "x": 0,
+        "y": 6158.78125
+      },
+      {
+        "height": 692.734375,
+        "id": "closing-title",
+        "width": 375,
+        "x": 0,
+        "y": 7174.75
+      }
+    ],
+    "width": 390
+  },
+  {
+    "ai": {
+      "height": 1178,
+      "width": 1440,
+      "x": 72.5,
+      "y": 3901.046875
+    },
+    "aiCaption": {
+      "height": 36,
+      "width": 525,
+      "x": 887.5,
+      "y": 4943.046875
+    },
+    "aiEyebrow": {
+      "height": 16.796875,
+      "width": 650,
+      "x": 172.5,
+      "y": 4144.046875
+    },
+    "aiImage": {
+      "height": 965,
+      "width": 525,
+      "x": 848.5,
+      "y": 3966.046875
+    },
+    "contentWidth": 1585,
+    "documentWidth": 1585,
+    "featurePanel": {
+      "height": 522.171875,
+      "width": 715,
+      "x": 697.5,
+      "y": 2094.84375
+    },
+    "featurePhone": {
+      "height": 487.1875,
+      "width": 342.953125,
+      "x": 1041.546875,
+      "y": 2119.84375
+    },
+    "featureText": {
+      "height": 18,
+      "width": 311.046875,
+      "x": 730.5,
+      "y": 2354.46875
+    },
+    "height": 1000,
+    "heroBackground": "url(\"http://localhost:3404/design/hero-background-desktop.png\")",
+    "images": [
+      {
+        "alt": "Bonde",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home, AI assistant and virtual cards app previews",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative time-locked virtual card",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept preview",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative monthly spending limit and remaining balance",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative renewal approval. Decline and Approve are part of the preview image",
+        "loaded": true
+      },
+      {
+        "alt": "Standard card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Self-Destruct card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Merchant-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Time-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Category-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Budget-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept, with some planned features",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home app preview",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde",
+        "loaded": true
+      }
+    ],
+    "offscreen": [],
+    "sections": [
+      {
+        "height": 1029.59375,
+        "id": "hero-title",
+        "width": 1420,
+        "x": 82.5,
+        "y": 10
+      },
+      {
+        "height": 810.625,
+        "id": "how-it-works",
+        "width": 1440,
+        "x": 72.5,
+        "y": 1039.59375
+      },
+      {
+        "height": 1274.90625,
+        "id": "features",
+        "width": 1440,
+        "x": 72.5,
+        "y": 1850.21875
+      },
+      {
+        "height": 775.921875,
+        "id": "cards-title",
+        "width": 1440,
+        "x": 72.5,
+        "y": 3125.125
+      },
+      {
+        "height": 1178,
+        "id": "ai",
+        "width": 1440,
+        "x": 72.5,
+        "y": 3901.046875
+      },
+      {
+        "height": 799.5625,
+        "id": "faq",
+        "width": 1440,
+        "x": 72.5,
+        "y": 5079.046875
+      },
+      {
+        "height": 658.609375,
+        "id": "closing-title",
+        "width": 1440,
+        "x": 72.5,
+        "y": 5878.609375
+      }
+    ],
+    "width": 1600
+  },
+  {
+    "ai": {
+      "height": 1073.96875,
+      "width": 1086,
+      "x": 0,
+      "y": 3789.703125
+    },
+    "aiCaption": {
+      "height": 54,
+      "width": 366.828125,
+      "x": 619.15625,
+      "y": 4540.953125
+    },
+    "aiEyebrow": {
+      "height": 16.796875,
+      "width": 454.15625,
+      "x": 100,
+      "y": 4032.703125
+    },
+    "aiImage": {
+      "height": 674.25,
+      "width": 366.828125,
+      "x": 580.15625,
+      "y": 3854.703125
+    },
+    "contentWidth": 1086,
+    "documentWidth": 1086,
+    "featurePanel": {
+      "height": 527.15625,
+      "width": 508.5,
+      "x": 477.5,
+      "y": 2008.703125
+    },
+    "featurePhone": {
+      "height": 333.34375,
+      "width": 234.65625,
+      "x": 723.328125,
+      "y": 2033.703125
+    },
+    "featureText": {
+      "height": 18,
+      "width": 212.828125,
+      "x": 510.5,
+      "y": 2268.328125
+    },
+    "height": 900,
+    "heroBackground": "url(\"http://localhost:3404/design/hero-background-desktop.png\")",
+    "images": [
+      {
+        "alt": "Bonde",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home, AI assistant and virtual cards app previews",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative time-locked virtual card",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept preview",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative monthly spending limit and remaining balance",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative renewal approval. Decline and Approve are part of the preview image",
+        "loaded": true
+      },
+      {
+        "alt": "Standard card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Self-Destruct card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Merchant-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Time-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Category-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Budget-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept, with some planned features",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home app preview",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde",
+        "loaded": true
+      }
+    ],
+    "offscreen": [],
+    "sections": [
+      {
+        "height": 917.90625,
+        "id": "hero-title",
+        "width": 1066,
+        "x": 10,
+        "y": 10
+      },
+      {
+        "height": 836.171875,
+        "id": "how-it-works",
+        "width": 1086,
+        "x": 0,
+        "y": 927.90625
+      },
+      {
+        "height": 1249.703125,
+        "id": "features",
+        "width": 1086,
+        "x": 0,
+        "y": 1764.078125
+      },
+      {
+        "height": 775.921875,
+        "id": "cards-title",
+        "width": 1086,
+        "x": 0,
+        "y": 3013.78125
+      },
+      {
+        "height": 1073.96875,
+        "id": "ai",
+        "width": 1086,
+        "x": 0,
+        "y": 3789.703125
+      },
+      {
+        "height": 823.5625,
+        "id": "faq",
+        "width": 1086,
+        "x": 0,
+        "y": 4863.671875
+      },
+      {
+        "height": 658.609375,
+        "id": "closing-title",
+        "width": 1086,
+        "x": 0,
+        "y": 5687.234375
+      }
+    ],
+    "width": 1101
+  },
+  {
+    "ai": {
+      "height": 1094.875,
+      "width": 1085,
+      "x": 0,
+      "y": 3583.203125
+    },
+    "aiCaption": {
+      "height": 36,
+      "width": 482.5,
+      "x": 562.5,
+      "y": 4562.078125
+    },
+    "aiEyebrow": {
+      "height": 16.796875,
+      "width": 482.5,
+      "x": 40,
+      "y": 3769.0625
+    },
+    "aiImage": {
+      "height": 886.875,
+      "width": 482.5,
+      "x": 562.5,
+      "y": 3663.203125
+    },
+    "contentWidth": 1085,
+    "documentWidth": 1085,
+    "featurePanel": {
+      "height": 520,
+      "width": 577.90625,
+      "x": 467.078125,
+      "y": 1873.84375
+    },
+    "featurePhone": {
+      "height": 376.3125,
+      "width": 264.90625,
+      "x": 779.078125,
+      "y": 2016.53125
+    },
+    "featureText": {
+      "height": 18,
+      "width": 271,
+      "x": 492.078125,
+      "y": 2044.0625
+    },
+    "height": 900,
+    "heroBackground": "url(\"http://localhost:3404/design/hero-background-desktop.png\")",
+    "images": [
+      {
+        "alt": "Bonde",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home, AI assistant and virtual cards app previews",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative time-locked virtual card",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept preview",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative monthly spending limit and remaining balance",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative renewal approval. Decline and Approve are part of the preview image",
+        "loaded": true
+      },
+      {
+        "alt": "Standard card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Self-Destruct card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Merchant-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Time-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Category-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Budget-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept, with some planned features",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home app preview",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde",
+        "loaded": true
+      }
+    ],
+    "offscreen": [],
+    "sections": [
+      {
+        "height": 872.59375,
+        "id": "hero-title",
+        "width": 1065,
+        "x": 10,
+        "y": 10
+      },
+      {
+        "height": 770.625,
+        "id": "how-it-works",
+        "width": 1085,
+        "x": 0,
+        "y": 882.59375
+      },
+      {
+        "height": 1202.0625,
+        "id": "features",
+        "width": 1085,
+        "x": 0,
+        "y": 1653.21875
+      },
+      {
+        "height": 727.921875,
+        "id": "cards-title",
+        "width": 1085,
+        "x": 0,
+        "y": 2855.28125
+      },
+      {
+        "height": 1094.875,
+        "id": "ai",
+        "width": 1085,
+        "x": 0,
+        "y": 3583.203125
+      },
+      {
+        "height": 751.5625,
+        "id": "faq",
+        "width": 1085,
+        "x": 0,
+        "y": 4678.078125
+      },
+      {
+        "height": 600,
+        "id": "closing-title",
+        "width": 1085,
+        "x": 0,
+        "y": 5429.640625
+      }
+    ],
+    "width": 1100
+  },
+  {
+    "ai": {
+      "height": 1043.03125,
+      "width": 1009,
+      "x": 0,
+      "y": 3559.921875
+    },
+    "aiCaption": {
+      "height": 54,
+      "width": 444.5,
+      "x": 524.5,
+      "y": 4468.953125
+    },
+    "aiEyebrow": {
+      "height": 16.796875,
+      "width": 444.5,
+      "x": 40,
+      "y": 3719.859375
+    },
+    "aiImage": {
+      "height": 817.03125,
+      "width": 444.5,
+      "x": 524.5,
+      "y": 3639.921875
+    },
+    "contentWidth": 1009,
+    "documentWidth": 1009,
+    "featurePanel": {
+      "height": 527.046875,
+      "width": 533.59375,
+      "x": 435.40625,
+      "y": 1849.859375
+    },
+    "featurePhone": {
+      "height": 346.109375,
+      "width": 243.640625,
+      "x": 724.359375,
+      "y": 2029.796875
+    },
+    "featureText": {
+      "height": 18,
+      "width": 247.953125,
+      "x": 460.40625,
+      "y": 2023.609375
+    },
+    "height": 768,
+    "heroBackground": "url(\"http://localhost:3404/design/hero-background-desktop.png\")",
+    "images": [
+      {
+        "alt": "Bonde",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home, AI assistant and virtual cards app previews",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative time-locked virtual card",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept preview",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative monthly spending limit and remaining balance",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative renewal approval. Decline and Approve are part of the preview image",
+        "loaded": true
+      },
+      {
+        "alt": "Standard card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Self-Destruct card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Merchant-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Time-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Category-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Budget-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept, with some planned features",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home app preview",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde",
+        "loaded": true
+      }
+    ],
+    "offscreen": [],
+    "sections": [
+      {
+        "height": 848.609375,
+        "id": "hero-title",
+        "width": 989,
+        "x": 10,
+        "y": 10
+      },
+      {
+        "height": 770.625,
+        "id": "how-it-works",
+        "width": 1009,
+        "x": 0,
+        "y": 858.609375
+      },
+      {
+        "height": 1202.765625,
+        "id": "features",
+        "width": 1009,
+        "x": 0,
+        "y": 1629.234375
+      },
+      {
+        "height": 727.921875,
+        "id": "cards-title",
+        "width": 1009,
+        "x": 0,
+        "y": 2832
+      },
+      {
+        "height": 1043.03125,
+        "id": "ai",
+        "width": 1009,
+        "x": 0,
+        "y": 3559.921875
+      },
+      {
+        "height": 775.5625,
+        "id": "faq",
+        "width": 1009,
+        "x": 0,
+        "y": 4602.953125
+      },
+      {
+        "height": 600,
+        "id": "closing-title",
+        "width": 1009,
+        "x": 0,
+        "y": 5378.515625
+      }
+    ],
+    "width": 1024
+  },
+  {
+    "ai": {
+      "height": 929.984375,
+      "width": 886,
+      "x": 0,
+      "y": 3584.46875
+    },
+    "aiCaption": {
+      "height": 54,
+      "width": 383,
+      "x": 463,
+      "y": 4380.453125
+    },
+    "aiEyebrow": {
+      "height": 16.796875,
+      "width": 383,
+      "x": 40,
+      "y": 3676.6875
+    },
+    "aiImage": {
+      "height": 703.984375,
+      "width": 383,
+      "x": 463,
+      "y": 3664.46875
+    },
+    "contentWidth": 886,
+    "documentWidth": 886,
+    "featurePanel": {
+      "height": 534.9375,
+      "width": 461.84375,
+      "x": 384.15625,
+      "y": 1862.875
+    },
+    "featurePhone": {
+      "height": 297.1875,
+      "width": 209.203125,
+      "x": 635.796875,
+      "y": 2099.625
+    },
+    "featureText": {
+      "height": 18,
+      "width": 210.640625,
+      "x": 409.15625,
+      "y": 2040.5625
+    },
+    "height": 900,
+    "heroBackground": "url(\"http://localhost:3404/design/hero-background-desktop.png\")",
+    "images": [
+      {
+        "alt": "Bonde",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home, AI assistant and virtual cards app previews",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative time-locked virtual card",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept preview",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative monthly spending limit and remaining balance",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative renewal approval. Decline and Approve are part of the preview image",
+        "loaded": true
+      },
+      {
+        "alt": "Standard card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Self-Destruct card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Merchant-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Time-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Category-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Budget-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept, with some planned features",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home app preview",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde",
+        "loaded": true
+      }
+    ],
+    "offscreen": [],
+    "sections": [
+      {
+        "height": 809.796875,
+        "id": "hero-title",
+        "width": 866,
+        "x": 10,
+        "y": 10
+      },
+      {
+        "height": 822.453125,
+        "id": "how-it-works",
+        "width": 886,
+        "x": 0,
+        "y": 819.796875
+      },
+      {
+        "height": 1214.296875,
+        "id": "features",
+        "width": 886,
+        "x": 0,
+        "y": 1642.25
+      },
+      {
+        "height": 727.921875,
+        "id": "cards-title",
+        "width": 886,
+        "x": 0,
+        "y": 2856.546875
+      },
+      {
+        "height": 929.984375,
+        "id": "ai",
+        "width": 886,
+        "x": 0,
+        "y": 3584.46875
+      },
+      {
+        "height": 775.5625,
+        "id": "faq",
+        "width": 886,
+        "x": 0,
+        "y": 4514.453125
+      },
+      {
+        "height": 600,
+        "id": "closing-title",
+        "width": 886,
+        "x": 0,
+        "y": 5290.015625
+      }
+    ],
+    "width": 901
+  },
+  {
+    "ai": {
+      "height": 1731.109375,
+      "width": 885,
+      "x": 0,
+      "y": 4949.375
+    },
+    "aiCaption": {
+      "height": 36,
+      "width": 450,
+      "x": 217.5,
+      "y": 6564.484375
+    },
+    "aiEyebrow": {
+      "height": 16.796875,
+      "width": 805,
+      "x": 40,
+      "y": 5029.375
+    },
+    "aiImage": {
+      "height": 827.140625,
+      "width": 450,
+      "x": 217.5,
+      "y": 5725.34375
+    },
+    "contentWidth": 885,
+    "documentWidth": 885,
+    "featurePanel": {
+      "height": 567.953125,
+      "width": 805,
+      "x": 40,
+      "y": 2802.28125
+    },
+    "featurePhone": {
+      "height": 541.953125,
+      "width": 381.5,
+      "x": 462.5,
+      "y": 2827.28125
+    },
+    "featureText": {
+      "height": 18,
+      "width": 381.5,
+      "x": 65,
+      "y": 3023.265625
+    },
+    "height": 900,
+    "heroBackground": "url(\"http://localhost:3404/design/hero-background-desktop.png\")",
+    "images": [
+      {
+        "alt": "Bonde",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home, AI assistant and virtual cards app previews",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative time-locked virtual card",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept preview",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative monthly spending limit and remaining balance",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative renewal approval. Decline and Approve are part of the preview image",
+        "loaded": true
+      },
+      {
+        "alt": "Standard card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Self-Destruct card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Merchant-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Time-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Category-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Budget-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept, with some planned features",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home app preview",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde",
+        "loaded": true
+      }
+    ],
+    "offscreen": [],
+    "sections": [
+      {
+        "height": 809.484375,
+        "id": "hero-title",
+        "width": 865,
+        "x": 10,
+        "y": 10
+      },
+      {
+        "height": 1238.40625,
+        "id": "how-it-works",
+        "width": 885,
+        "x": 0,
+        "y": 819.484375
+      },
+      {
+        "height": 2163.5625,
+        "id": "features",
+        "width": 885,
+        "x": 0,
+        "y": 2057.890625
+      },
+      {
+        "height": 727.921875,
+        "id": "cards-title",
+        "width": 885,
+        "x": 0,
+        "y": 4221.453125
+      },
+      {
+        "height": 1731.109375,
+        "id": "ai",
+        "width": 885,
+        "x": 0,
+        "y": 4949.375
+      },
+      {
+        "height": 775.5625,
+        "id": "faq",
+        "width": 885,
+        "x": 0,
+        "y": 6680.484375
+      },
+      {
+        "height": 911.328125,
+        "id": "closing-title",
+        "width": 885,
+        "x": 0,
+        "y": 7456.046875
+      }
+    ],
+    "width": 900
+  },
+  {
+    "ai": {
+      "height": 1731.109375,
+      "width": 753,
+      "x": 0,
+      "y": 4977.171875
+    },
+    "aiCaption": {
+      "height": 36,
+      "width": 450,
+      "x": 151.5,
+      "y": 6592.28125
+    },
+    "aiEyebrow": {
+      "height": 16.796875,
+      "width": 673,
+      "x": 40,
+      "y": 5057.171875
+    },
+    "aiImage": {
+      "height": 827.140625,
+      "width": 450,
+      "x": 151.5,
+      "y": 5753.140625
+    },
+    "contentWidth": 753,
+    "documentWidth": 753,
+    "featurePanel": {
+      "height": 520,
+      "width": 673,
+      "x": 40,
+      "y": 2905.25
+    },
+    "featurePhone": {
+      "height": 448.1875,
+      "width": 315.5,
+      "x": 396.5,
+      "y": 2976.0625
+    },
+    "featureText": {
+      "height": 18,
+      "width": 315.5,
+      "x": 65,
+      "y": 3102.265625
+    },
+    "height": 1024,
+    "heroBackground": "url(\"http://localhost:3404/design/hero-background-desktop.png\")",
+    "images": [
+      {
+        "alt": "Bonde",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home, AI assistant and virtual cards app previews",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative time-locked virtual card",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept preview",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative monthly spending limit and remaining balance",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative renewal approval. Decline and Approve are part of the preview image",
+        "loaded": true
+      },
+      {
+        "alt": "Standard card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Self-Destruct card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Merchant-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Time-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Category-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Budget-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept, with some planned features",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home app preview",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde",
+        "loaded": true
+      }
+    ],
+    "offscreen": [],
+    "sections": [
+      {
+        "height": 795.84375,
+        "id": "hero-title",
+        "width": 733,
+        "x": 10,
+        "y": 10
+      },
+      {
+        "height": 1355.015625,
+        "id": "how-it-works",
+        "width": 753,
+        "x": 0,
+        "y": 805.84375
+      },
+      {
+        "height": 2088.390625,
+        "id": "features",
+        "width": 753,
+        "x": 0,
+        "y": 2160.859375
+      },
+      {
+        "height": 727.921875,
+        "id": "cards-title",
+        "width": 753,
+        "x": 0,
+        "y": 4249.25
+      },
+      {
+        "height": 1731.109375,
+        "id": "ai",
+        "width": 753,
+        "x": 0,
+        "y": 4977.171875
+      },
+      {
+        "height": 833.125,
+        "id": "faq",
+        "width": 753,
+        "x": 0,
+        "y": 6708.28125
+      },
+      {
+        "height": 841.59375,
+        "id": "closing-title",
+        "width": 753,
+        "x": 0,
+        "y": 7541.40625
+      }
+    ],
+    "width": 768
+  },
+  {
+    "ai": {
+      "height": 1422.90625,
+      "width": 752,
+      "x": 0,
+      "y": 4940.765625
+    },
+    "aiCaption": {
+      "height": 54,
+      "width": 380,
+      "x": 186,
+      "y": 6277.671875
+    },
+    "aiEyebrow": {
+      "height": 14,
+      "width": 720,
+      "x": 16,
+      "y": 5004.765625
+    },
+    "aiImage": {
+      "height": 698.46875,
+      "width": 380,
+      "x": 186,
+      "y": 5567.203125
+    },
+    "contentWidth": 752,
+    "documentWidth": 752,
+    "featurePanel": {
+      "height": 1102.671875,
+      "width": 720,
+      "x": 16,
+      "y": 2528.5625
+    },
+    "featurePhone": {
+      "height": 951.78125,
+      "width": 670,
+      "x": 41,
+      "y": 2678.453125
+    },
+    "featureText": {
+      "height": 18,
+      "width": 561.921875,
+      "x": 95.03125,
+      "y": 2553.5625
+    },
+    "height": 900,
+    "heroBackground": "url(\"http://localhost:3404/design/hero-background-mobile.png\")",
+    "images": [
+      {
+        "alt": "Bonde",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home, AI assistant and virtual cards app previews",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative time-locked virtual card",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept preview",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative monthly spending limit and remaining balance",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative renewal approval. Decline and Approve are part of the preview image",
+        "loaded": true
+      },
+      {
+        "alt": "Standard card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Self-Destruct card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Merchant-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Time-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Category-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Budget-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept, with some planned features",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home app preview",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde",
+        "loaded": true
+      }
+    ],
+    "offscreen": [],
+    "sections": [
+      {
+        "height": 721.078125,
+        "id": "hero-title",
+        "width": 742,
+        "x": 5,
+        "y": 8
+      },
+      {
+        "height": 1117.875,
+        "id": "how-it-works",
+        "width": 752,
+        "x": 0,
+        "y": 729.078125
+      },
+      {
+        "height": 2530.796875,
+        "id": "features",
+        "width": 752,
+        "x": 0,
+        "y": 1846.953125
+      },
+      {
+        "height": 563.015625,
+        "id": "cards-title",
+        "width": 752,
+        "x": 0,
+        "y": 4377.75
+      },
+      {
+        "height": 1422.90625,
+        "id": "ai",
+        "width": 752,
+        "x": 0,
+        "y": 4940.765625
+      },
+      {
+        "height": 941.78125,
+        "id": "faq",
+        "width": 752,
+        "x": 0,
+        "y": 6363.671875
+      },
+      {
+        "height": 644.8125,
+        "id": "closing-title",
+        "width": 752,
+        "x": 0,
+        "y": 7305.453125
+      }
+    ],
+    "width": 767
+  },
+  {
+    "ai": {
+      "height": 1475.234375,
+      "width": 305,
+      "x": 0,
+      "y": 4725.640625
+    },
+    "aiCaption": {
+      "height": 72,
+      "width": 273,
+      "x": 16,
+      "y": 6096.875
+    },
+    "aiEyebrow": {
+      "height": 14,
+      "width": 273,
+      "x": 16,
+      "y": 4789.640625
+    },
+    "aiImage": {
+      "height": 501.796875,
+      "width": 273,
+      "x": 16,
+      "y": 5583.078125
+    },
+    "contentWidth": 305,
+    "documentWidth": 305,
+    "featurePanel": {
+      "height": 542.328125,
+      "width": 273,
+      "x": 16,
+      "y": 2857.1875
+    },
+    "featurePhone": {
+      "height": 328.140625,
+      "width": 231,
+      "x": 37,
+      "y": 3070.375
+    },
+    "featureText": {
+      "height": 18,
+      "width": 231,
+      "x": 37,
+      "y": 2878.1875
+    },
+    "height": 568,
+    "heroBackground": "url(\"http://localhost:3404/design/hero-background-mobile.png\")",
+    "images": [
+      {
+        "alt": "Bonde",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home, AI assistant and virtual cards app previews",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative time-locked virtual card",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept preview",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative monthly spending limit and remaining balance",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative renewal approval. Decline and Approve are part of the preview image",
+        "loaded": true
+      },
+      {
+        "alt": "Standard card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Self-Destruct card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Merchant-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Time-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Category-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Budget-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept, with some planned features",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home app preview",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde",
+        "loaded": true
+      }
+    ],
+    "offscreen": [],
+    "sections": [
+      {
+        "height": 693.71875,
+        "id": "hero-title",
+        "width": 295,
+        "x": 5,
+        "y": 8
+      },
+      {
+        "height": 1427.78125,
+        "id": "how-it-works",
+        "width": 305,
+        "x": 0,
+        "y": 701.71875
+      },
+      {
+        "height": 2027.1875,
+        "id": "features",
+        "width": 305,
+        "x": 0,
+        "y": 2129.5
+      },
+      {
+        "height": 568.953125,
+        "id": "cards-title",
+        "width": 305,
+        "x": 0,
+        "y": 4156.6875
+      },
+      {
+        "height": 1475.234375,
+        "id": "ai",
+        "width": 305,
+        "x": 0,
+        "y": 4725.640625
+      },
+      {
+        "height": 1070.53125,
+        "id": "faq",
+        "width": 305,
+        "x": 0,
+        "y": 6200.875
+      },
+      {
+        "height": 684.875,
+        "id": "closing-title",
+        "width": 305,
+        "x": 0,
+        "y": 7271.40625
+      }
+    ],
+    "width": 320
+  },
+  {
+    "ai": {
+      "height": 1422.90625,
+      "width": 705,
+      "x": 0,
+      "y": 4862.515625
+    },
+    "aiCaption": {
+      "height": 54,
+      "width": 380,
+      "x": 162.5,
+      "y": 6199.421875
+    },
+    "aiEyebrow": {
+      "height": 14,
+      "width": 673,
+      "x": 16,
+      "y": 4926.515625
+    },
+    "aiImage": {
+      "height": 698.46875,
+      "width": 380,
+      "x": 162.5,
+      "y": 5488.953125
+    },
+    "contentWidth": 705,
+    "documentWidth": 705,
+    "featurePanel": {
+      "height": 1035.90625,
+      "width": 673,
+      "x": 16,
+      "y": 2513.734375
+    },
+    "featurePhone": {
+      "height": 885.015625,
+      "width": 623,
+      "x": 41,
+      "y": 2663.625
+    },
+    "featureText": {
+      "height": 18,
+      "width": 561.921875,
+      "x": 71.53125,
+      "y": 2538.734375
+    },
+    "height": 550,
+    "heroBackground": "url(\"http://localhost:3404/design/hero-background-mobile.png\")",
+    "images": [
+      {
+        "alt": "Bonde",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home, AI assistant and virtual cards app previews",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative time-locked virtual card",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept preview",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative monthly spending limit and remaining balance",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative renewal approval. Decline and Approve are part of the preview image",
+        "loaded": true
+      },
+      {
+        "alt": "Standard card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Self-Destruct card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Merchant-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Time-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Category-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Budget-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept, with some planned features",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home app preview",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde",
+        "loaded": true
+      }
+    ],
+    "offscreen": [],
+    "sections": [
+      {
+        "height": 706.25,
+        "id": "hero-title",
+        "width": 695,
+        "x": 5,
+        "y": 8
+      },
+      {
+        "height": 1117.875,
+        "id": "how-it-works",
+        "width": 705,
+        "x": 0,
+        "y": 714.25
+      },
+      {
+        "height": 2467.375,
+        "id": "features",
+        "width": 705,
+        "x": 0,
+        "y": 1832.125
+      },
+      {
+        "height": 563.015625,
+        "id": "cards-title",
+        "width": 705,
+        "x": 0,
+        "y": 4299.5
+      },
+      {
+        "height": 1422.90625,
+        "id": "ai",
+        "width": 705,
+        "x": 0,
+        "y": 4862.515625
+      },
+      {
+        "height": 962.78125,
+        "id": "faq",
+        "width": 705,
+        "x": 0,
+        "y": 6285.421875
+      },
+      {
+        "height": 644.8125,
+        "id": "closing-title",
+        "width": 705,
+        "x": 0,
+        "y": 7248.203125
+      }
+    ],
+    "width": 720
+  },
+  {
+    "ai": {
+      "height": 1475.234375,
+      "width": 305,
+      "x": 0,
+      "y": 4725.640625
+    },
+    "aiCaption": {
+      "height": 72,
+      "width": 273,
+      "x": 16,
+      "y": 6096.875
+    },
+    "aiEyebrow": {
+      "height": 14,
+      "width": 273,
+      "x": 16,
+      "y": 4789.640625
+    },
+    "aiImage": {
+      "height": 501.796875,
+      "width": 273,
+      "x": 16,
+      "y": 5583.078125
+    },
+    "contentWidth": 305,
+    "documentWidth": 305,
+    "featurePanel": {
+      "height": 542.328125,
+      "width": 273,
+      "x": 16,
+      "y": 2857.1875
+    },
+    "featurePhone": {
+      "height": 328.140625,
+      "width": 231,
+      "x": 37,
+      "y": 3070.375
+    },
+    "featureText": {
+      "height": 18,
+      "width": 231,
+      "x": 37,
+      "y": 2878.1875
+    },
+    "height": 280,
+    "heroBackground": "url(\"http://localhost:3404/design/hero-background-mobile.png\")",
+    "images": [
+      {
+        "alt": "Bonde",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home, AI assistant and virtual cards app previews",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative time-locked virtual card",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept preview",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative monthly spending limit and remaining balance",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative renewal approval. Decline and Approve are part of the preview image",
+        "loaded": true
+      },
+      {
+        "alt": "Standard card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Self-Destruct card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Merchant-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Time-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Category-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Budget-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept, with some planned features",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home app preview",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde",
+        "loaded": true
+      }
+    ],
+    "offscreen": [],
+    "sections": [
+      {
+        "height": 693.71875,
+        "id": "hero-title",
+        "width": 295,
+        "x": 5,
+        "y": 8
+      },
+      {
+        "height": 1427.78125,
+        "id": "how-it-works",
+        "width": 305,
+        "x": 0,
+        "y": 701.71875
+      },
+      {
+        "height": 2027.1875,
+        "id": "features",
+        "width": 305,
+        "x": 0,
+        "y": 2129.5
+      },
+      {
+        "height": 568.953125,
+        "id": "cards-title",
+        "width": 305,
+        "x": 0,
+        "y": 4156.6875
+      },
+      {
+        "height": 1475.234375,
+        "id": "ai",
+        "width": 305,
+        "x": 0,
+        "y": 4725.640625
+      },
+      {
+        "height": 1070.53125,
+        "id": "faq",
+        "width": 305,
+        "x": 0,
+        "y": 6200.875
+      },
+      {
+        "height": 684.875,
+        "id": "closing-title",
+        "width": 305,
+        "x": 0,
+        "y": 7271.40625
+      }
+    ],
+    "width": 320
+  },
+  {
+    "ai": {
+      "height": 1731.109375,
+      "width": 829,
+      "x": 0,
+      "y": 4892.46875
+    },
+    "aiCaption": {
+      "height": 36,
+      "width": 450,
+      "x": 189.5,
+      "y": 6507.578125
+    },
+    "aiEyebrow": {
+      "height": 16.796875,
+      "width": 749,
+      "x": 40,
+      "y": 4972.46875
+    },
+    "aiImage": {
+      "height": 827.140625,
+      "width": 450,
+      "x": 189.5,
+      "y": 5668.4375
+    },
+    "contentWidth": 829,
+    "documentWidth": 829,
+    "featurePanel": {
+      "height": 528.171875,
+      "width": 749,
+      "x": 40,
+      "y": 2806.203125
+    },
+    "featurePhone": {
+      "height": 502.171875,
+      "width": 353.5,
+      "x": 434.5,
+      "y": 2831.203125
+    },
+    "featureText": {
+      "height": 18,
+      "width": 353.5,
+      "x": 65,
+      "y": 3007.296875
+    },
+    "height": 390,
+    "heroBackground": "url(\"http://localhost:3404/design/hero-background-desktop.png\")",
+    "images": [
+      {
+        "alt": "Bonde",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home, AI assistant and virtual cards app previews",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative time-locked virtual card",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept preview",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative monthly spending limit and remaining balance",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative renewal approval. Decline and Approve are part of the preview image",
+        "loaded": true
+      },
+      {
+        "alt": "Standard card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Self-Destruct card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Merchant-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Time-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Category-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Budget-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept, with some planned features",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home app preview",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde",
+        "loaded": true
+      }
+    ],
+    "offscreen": [],
+    "sections": [
+      {
+        "height": 791.8125,
+        "id": "hero-title",
+        "width": 809,
+        "x": 10,
+        "y": 10
+      },
+      {
+        "height": 1260,
+        "id": "how-it-works",
+        "width": 829,
+        "x": 0,
+        "y": 801.8125
+      },
+      {
+        "height": 2102.734375,
+        "id": "features",
+        "width": 829,
+        "x": 0,
+        "y": 2061.8125
+      },
+      {
+        "height": 727.921875,
+        "id": "cards-title",
+        "width": 829,
+        "x": 0,
+        "y": 4164.546875
+      },
+      {
+        "height": 1731.109375,
+        "id": "ai",
+        "width": 829,
+        "x": 0,
+        "y": 4892.46875
+      },
+      {
+        "height": 799.5625,
+        "id": "faq",
+        "width": 829,
+        "x": 0,
+        "y": 6623.578125
+      },
+      {
+        "height": 881.75,
+        "id": "closing-title",
+        "width": 829,
+        "x": 0,
+        "y": 7423.140625
+      }
+    ],
+    "width": 844
+  }
+]
