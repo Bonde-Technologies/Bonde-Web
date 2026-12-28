@@ -7,5 +7,6 @@
       "staging": true
     }
   },
-  "installCommand": "npm ci --include=dev"
+  "installCommand": "npm ci --include=dev",
+  "ignoreCommand": "node scripts/vercel-ignore.mjs"
 }

@@ -69,14 +69,23 @@
   "repository_publication": "main/staging histories uploaded for all four projects; latest original remote tips being reconciled",
   "validation": {
     "backend_local_gate": "passed: 1045 unit, 362 e2e, migration diff and build",
-    "backend_tooling": 53,
+    "backend_tooling": 54,
     "additional_release_controller_tests": 2,
     "web_build_modes": [
       "waitlist",
       "landing"
     ],
     "web_http_routing_tests": 34,
-    "environment_tool_tests_per_other_project": 16,
+    "environment_tool_tests_per_other_project": {
+      "admin": 17,
+      "web": 17,
+      "mobile": 16
+    },
     "admin_local_build": "blocked by Google Fonts connectivity; public CI build passed"
+  },
+  "candidate_status": {
+    "admin": "staging READY; /login 200",
+    "web": "staging READY; / 200 and four approved form fields present",
+    "backend": "first staging candidate rejected for 300s duration under legacy 60s setting; Fluid Compute fix prepared"
   }
 }

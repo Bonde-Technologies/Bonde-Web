@@ -21,10 +21,12 @@ This checklist supersedes the older manual-only deployment instructions while th
 - [x] Sync all remote application environments (Backend: 85; Admin: 4; Web: 16 scoped records).
 - [x] Remove the approved 50 retired backend records after replacement values are synced.
 - [x] Configure both encrypted release-activation tokens and Mobile staging/main build environments.
-- [x] Complete local backend check (1,045 unit + 362 e2e), 53 backend tooling tests, two release-controller tests, Web builds in both modes, and 34 Web HTTP routing tests. Admin lint/type/environment checks pass; its local build hit Google Fonts connectivity, while its public CI build passes.
+- [x] Complete local backend check (1,045 unit + 362 e2e), 54 backend tooling tests, two release-controller tests, Web builds in both modes, and 34 Web HTTP routing tests. Admin lint/type/environment checks pass; its local build hit Google Fonts connectivity, while its public CI build passes.
 - [x] Scan new deployment commits and open staging PRs in all four public repositories.
 - [ ] Merge reviewed configuration to staging/main and synchronize both remotes.
-- [ ] Verify removal of project ignored-build gates and native branch-triggered deployments.
+- [x] Remove obsolete project ignored-build gates; native Git staging deployments are triggered.
+- [ ] Verify the final source guard and healthy candidate deployments. Original pappycoder sources must be skipped by Vercel.
+- [ ] Verify Backend Fluid Compute supports the existing 300-second consumer (first candidate was rejected under the old 60-second setting).
 - [ ] Move the existing domains from the pappy7 Vercel account only after the Bonde candidate deployments pass checks; keep the old projects serving traffic until handoff. Verify staging/main health and the unchanged live wishlist after the move.
 - [ ] Verify automatic queue activation on the published backend release.
 

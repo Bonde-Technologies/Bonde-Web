@@ -755,3 +755,8 @@ The browser viewport override was reset. Original Figma export and actual websit
 </details>
 
 </details>
+
+
+## Bonde deployment handoff — 2026-12-28
+
+The approved visual implementation and wishlist form remain unchanged. Deployment ownership, scoped environments, native Git automation, and the pappy7 domain handoff are tracked in [the deployment checklist](../../deployment/README.md). Historical gallery and source-hash evidence is retained; hosting context pins from earlier accounts do not attest to this new deployment configuration.

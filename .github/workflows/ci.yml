@@ -3,7 +3,7 @@
 # -----------------------------------------------------------------------------
 # Quality gate: lint + production build (both site modes). Every job is
 # required; the `check` gate summarises them so branch protection can require a
-# single status. Only the dependent deployment job may publish checked commits.
+# single status. Native Vercel Git owns publication; the legacy deploy job stays disabled.
 #
 # The project uses npm (package-lock.json) and Node 22 (matches Bonde-Backend
 # and Bonde-Admin). `next build` performs the TypeScript type-check + prerender
@@ -38,7 +38,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node --test scripts/env-vercel.test.mjs
+      - run: node --test scripts/env-vercel.test.mjs scripts/vercel-ignore.test.mjs
 
   lint:
     name: Lint
@@ -83,7 +83,7 @@ jobs:
 
   deploy:
     name: Deploy checked commit
-    # Keep releases manual until CI credentials have verified project access.
+    # Native Vercel Git owns releases. Keep this legacy external pipeline disabled.
     if: vars.VERCEL_AUTO_DEPLOY == 'true' && github.event_name == 'push' && (github.ref_name == 'staging' || github.ref_name == 'main')
     needs: [check]
     runs-on: ubuntu-latest

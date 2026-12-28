@@ -13,7 +13,7 @@
     "env:plan": "node scripts/env-vercel.mjs plan",
     "env:validate": "node scripts/env-vercel.mjs validate",
     "env:export": "node scripts/env-vercel.mjs export",
-    "test:env": "node --test scripts/env-vercel.test.mjs",
+    "test:env": "node --test scripts/env-vercel.test.mjs scripts/vercel-ignore.test.mjs",
     "env:github": "node scripts/env-vercel.mjs github",
     "test:app-links": "node --test scripts/test-app-links.mjs",
     "build:website": "NEXT_PUBLIC_SITE_MODE=landing next build",
