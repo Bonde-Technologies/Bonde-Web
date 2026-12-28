@@ -1,5 +1,7 @@
 # Vercel environments and checked deployments
 
+> Current rollout: see [deployment setup](deployment/README.md) for the approved pre-release sandbox exception, Bonde public Git sources, native Git release setup, and remaining gates. The older CI-only instructions below describe the previous deployment path.
+
 Vercel releases are manual by default. All PR and branch quality checks still run.
 Enable automatic publication only after verifying deployment credentials, by setting
 the GitHub repository variable `VERCEL_AUTO_DEPLOY=true`. This GitHub Actions control

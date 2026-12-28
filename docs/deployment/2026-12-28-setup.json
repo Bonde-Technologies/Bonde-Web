@@ -1,0 +1,65 @@
+{
+  "status": "verification_in_progress",
+  "date": "2026-12-28",
+  "decisions": {
+    "main": "pre-release sandbox; shared staging Supabase explicitly approved",
+    "mobile_signing_distribution": "deferred",
+    "web_site_mode": "waitlist; existing form unchanged",
+    "github_originals": "preserved",
+    "native_git_branches": [
+      "staging",
+      "main"
+    ]
+  },
+  "projects": [
+    {
+      "project": "Backend",
+      "repository": "Bonde-Technologies/Bonde-Backend",
+      "original_repository": "pappycoder/Bonde-Backend",
+      "visibility": "public",
+      "vercel_project_id": "prj_ptbRfzgdHBsneu2pOI5ODy5FO0gP",
+      "vercel_team_id": "team_yBTo0AqiVHvRrAQk547X1bgT"
+    },
+    {
+      "project": "Admin",
+      "repository": "Bonde-Technologies/Bonde-Admin",
+      "original_repository": "pappycoder/Bonde-Admin",
+      "visibility": "public",
+      "vercel_project_id": "prj_hedpKjEYXRAcHFZQ5rFS6ZduTeKd",
+      "vercel_team_id": "team_yBTo0AqiVHvRrAQk547X1bgT"
+    },
+    {
+      "project": "Web",
+      "repository": "Bonde-Technologies/Bonde-Web",
+      "original_repository": "pappycoder/Bonde-Web",
+      "visibility": "public",
+      "vercel_project_id": "prj_8cqmOCckwz7SxN9NsmKj7CcAZMqL",
+      "vercel_team_id": "team_yBTo0AqiVHvRrAQk547X1bgT"
+    },
+    {
+      "project": "Mobile",
+      "repository": "Bonde-Technologies/Bonde-Mobile",
+      "original_repository": "pappycoder/Bonde-Mobile",
+      "visibility": "public",
+      "vercel_project_id": "",
+      "vercel_team_id": ""
+    }
+  ],
+  "pending": [
+    "complete checks and deployment validation",
+    "verify custom domains without interrupting existing live routing",
+    "verify post-deployment queue activation"
+  ],
+  "git_connections": "verified for all three Vercel projects",
+  "environment_sync": {
+    "backend": 85,
+    "admin": 4,
+    "web": 16,
+    "mobile": "scoped GitHub build environments configured"
+  },
+  "approvals": {
+    "retired_backend_records": 50,
+    "scoped_release_automation": true
+  },
+  "domains": "currently owned by pappy7; move only after candidate health verification"
+}
