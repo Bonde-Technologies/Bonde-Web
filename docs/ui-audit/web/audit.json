@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "website_baseline": "f7070018e699bfa796f69aed9c9a38b78e4a1cbc",
   "branch": "feat/mobile-figma-ui-remediation",
   "mode": "audit_only_no_implementation",
-  "scope": "S01–S06 reviewed through AI / Beyond Manual Payment; S05 reference/behavior items remain open; remaining web segments pending.",
+  "scope": "S01–S07 reviewed through FAQ. S05 off-screen variant/mobile interaction details and S07 answer/copy/support decisions remain open; remaining web segments pending.",
   "authority": "checklist.md is the single live checklist; this JSON is a dated evidence snapshot.",
   "live_url": "https://www.usebonde.com/",
   "constraints": [
@@ -14,9 +14,9 @@
     "Finish the segment audits and consolidate the checklist before implementation."
   ],
   "counts": {
-    "open_confirmed_ui_gaps": 24,
-    "open_confirmed_flow_gaps": 8,
-    "open_design_decisions_or_approvals": 9,
+    "open_confirmed_ui_gaps": 25,
+    "open_confirmed_flow_gaps": 9,
+    "open_design_decisions_or_approvals": 10,
     "open_responsive_reviews": 1,
     "approved_exceptions": 4
   },
@@ -697,6 +697,55 @@
         "segments/06-beyond-manual-payment/reference/ai-mobile-figma-canvas.jpg",
         "src/components/marketing/feature-grid.tsx",
         "segments/06-beyond-manual-payment/current/landing-dom.txt"
+      ]
+    },
+    {
+      "id": "WEB-047",
+      "segment": "S07 — FAQ / A few things worth knowing",
+      "kind": "confirmed_ui_gap",
+      "status": "open",
+      "title": "FAQ section, six-question content and support invitation are missing",
+      "observation": "Figma has GOOD QUESTIONS. CLEAR ANSWERS. / A few things worth knowing., a support invitation and orange Let’s talk pill, plus six questions. Desktop places introduction/support left and questions right; mobile stacks them. What is Bonde? is initially expanded in a dark panel with an orange minus; five other rows show gray plus icons and dividers. Current landing has no FAQ heading, list, answer panel or matching support invitation.",
+      "acceptance": "Implement the complete owning FAQ segment after AI and before the closing CTA, with approved question/answer copy, measured heading, surfaces, plus/minus treatment, divider rules, support copy and CTA. Desktop inspector1440×745, padding104px top/bottom and100px sides, gap104px; heading Geist Medium56px/108%, width447px. Mobile390×1064,16px sides,32px gap and named spacing-7xl vertical padding; heading34px/108%. Preserve natural reflow as answers grow; visually reconcile suspect tracking rather than hard-code -200%/-100%. Shared font remains WEB-004.",
+      "evidence": [
+        "src/components/marketing/landing-page.tsx",
+        "segments/07-faq/reference/faq-desktop-figma-crop.png",
+        "segments/07-faq/reference/faq-mobile-figma-canvas.jpg",
+        "segments/07-faq/reference/desktop-section-inspector.txt",
+        "segments/07-faq/reference/mobile-section-inspector.txt",
+        "segments/07-faq/responsive-metrics.json"
+      ]
+    },
+    {
+      "id": "WEB-048",
+      "segment": "S07 — FAQ / A few things worth knowing",
+      "kind": "confirmed_flow_gap",
+      "status": "open",
+      "title": "FAQ disclosure behavior and contextual help entry are absent",
+      "observation": "Current landing has no FAQ target, disclosure controls or Let’s talk link. Visitors cannot expand the reference questions or enter help from that section. Existing Get started links do reach /contact, and Contact → Bonde home return works, so this is a missing contextual entry/accordion rather than a broken Contact route. Header FAQ link/target absence is already WEB-016.",
+      "acceptance": "Provide accessible question buttons with expanded state and answer relationships, correct reading/focus order, keyboard activation and predictable collapse/expand behavior. Match initial first-question-open styling, then explicitly settle single-open versus multiple-open behavior because the static reference does not establish it. Add the approved contextual support destination and verify navigation/return without conflating it with account signup. Coordinate the FAQ anchor with WEB-016; do not count it twice.",
+      "evidence": [
+        "segments/07-faq/responsive-metrics.json",
+        "segments/07-faq/current/landing-dom.txt",
+        "segments/07-faq/reference/question-children-inventory.txt",
+        "segments/07-faq/contact-handoff.json",
+        "src/app/contact/page.tsx"
+      ]
+    },
+    {
+      "id": "WEB-049",
+      "segment": "S07 — FAQ / A few things worth knowing",
+      "kind": "design_approval",
+      "status": "open",
+      "title": "Business/free-trial/team copy, five answers and support destination need confirmation",
+      "observation": "Reference answer describes an intelligent finance workspace for your business and account linking. Questions additionally assume a free trial and team invitations. These do not by themselves establish supported scope for the consumer/assisted app being prepared. The inspected mobile layer inventory contains one Answer under Expanded question; each of the other five Question frames contains only Question text and Expand, with no supplied answer layer. A Figma Let’s talk destination was not established; /contact is an existing working local option, not a verified Figma target.",
+      "acceptance": "Approve truthful FAQ wording for the intended product, including whether business workspaces, bank linking, trials and teams belong here; provide/approve the five missing answers and final support destination. Confirm desired disclosure behavior and keep answers consistent with supported AI/security/provider behavior. Do not invent trial terms, team capabilities or unsupported integrations to fill the reference. Keep provider acceptance and release deferred.",
+      "evidence": [
+        "segments/07-faq/reference/faq-desktop-figma-crop.png",
+        "segments/07-faq/reference/question-children-inventory.txt",
+        "segments/07-faq/reference/collapsed-question-inspector.txt",
+        "segments/07-faq/reference/support-action-inspector.txt",
+        "segments/07-faq/contact-handoff.json"
       ]
     }
   ],

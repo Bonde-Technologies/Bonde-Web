@@ -66,8 +66,8 @@
     "AGENTS.md": "e826354eabba00942da892982069f936dbb118e9c8dc094c2e6894d03ca35814"
   },
   "evidence_sha256": {
-    "docs/ui-audit/web/audit.json": "43811f9e41421222706aab3e44b997ba0d3b5730957c525a50380d97f0c60ab2",
-    "docs/ui-audit/web/checklist.md": "bfb7fa10036a6172af596abc479710f4647b9f59843f2084c7e7314e68609c53",
+    "docs/ui-audit/web/audit.json": "9367e0ee6674a98c570d06a43cae4b6ccd8307668b0ce79b37b41365b6bc8ac6",
+    "docs/ui-audit/web/checklist.md": "47a99b6252508aa094af71b5cad8ea85e18962e9ffbcc8c8e76e80ebacbee78a",
     "docs/ui-audit/web/segments/01-wishlist/desktop-metrics.json": "a65b0122618c9bd0299a1d0e4e0ab17f565be8948bb01043d147a7584d8b9ca5",
     "docs/ui-audit/web/segments/01-wishlist/live-observation.json": "57986ac240a736bc8dc2c3e5864cfc9ced863c984859f1f8e336d1e96390fa82",
     "docs/ui-audit/web/segments/01-wishlist/figma-measurements.json": "f697c2d446024d5ad50510da579c0d7b0a6d35420027e3923650ea07515c1bb1",
@@ -85,7 +85,7 @@
     "docs/ui-audit/web/segments/01-wishlist/current/wishlist-320x568.jpg": "fb9e035a946b555e62fd753774164bbcc2384ae20258f1b5f2fefc5011521456",
     "docs/ui-audit/web/segments/01-wishlist/current/live-desktop-1440x1038.jpg": "8019dc9aaaa168a306a32ba3623328f54f4e9495e88a2ddd1b704541375b3178",
     "docs/ui-audit/web/segments/01-wishlist/current/wishlist-1024x768.jpg": "ec18b35ae8c65ee01ee6430d4e4932eec7a470eb212d6baf157288383efdef8e",
-    "docs/ui-audit/web/verify_audit.py": "366b961426babe812c915b8d4581336743504cf063c916f8a377902d19ae1c0d",
+    "docs/ui-audit/web/verify_audit.py": "af85054abee5ad1866171ccb6159568b0128e7057a9a31a4b1d71a35e1e6c486",
     "docs/ui-audit/web/approvals/2026-12-27-wishlist-form.json": "8e40f02f18adf0cebb3ece96d368b271a2cb26c5a6c11a6f1b47b9b584acdd65",
     "docs/ui-audit/web/segments/02-header-navigation-hero/menu-observation.json": "8768e2d68c8ef6464dbdb71dc6f69abe66dcb99b33428623c14640b90b40a3e5",
     "docs/ui-audit/web/segments/02-header-navigation-hero/index.html": "669d2b9217536ca67768cafe6eb17a24a594fa15e480808ffc50ec1c7caa255d",
@@ -181,7 +181,29 @@
     "docs/ui-audit/web/segments/06-beyond-manual-payment/reference/ai-mobile-figma-canvas.jpg": "1234be83286933909c752ca2afdf017409e0c8a12d7c82ab397e5a2d7471e633",
     "docs/ui-audit/web/segments/06-beyond-manual-payment/current/generic-ai-feature-390.jpg": "4455e53a48e45c2394c55d68543cbebdcc15b9b6b2a16bd1acc838c3a3bb680f",
     "docs/ui-audit/web/segments/06-beyond-manual-payment/current/generic-ai-feature-1440.jpg": "cb5ffd751fba64e29a684c2fb78fd6113b6e377e2af5dcca618cc5330de86635",
-    "docs/ui-audit/web/segments/06-beyond-manual-payment/current/landing-dom.txt": "fb99c860b8d67a53afcf547843f4ebe29dfa39f7bf385604e5de056dbdfb7b5a"
+    "docs/ui-audit/web/segments/06-beyond-manual-payment/current/landing-dom.txt": "fb99c860b8d67a53afcf547843f4ebe29dfa39f7bf385604e5de056dbdfb7b5a",
+    "docs/ui-audit/web/segments/07-faq/contact-handoff.json": "0fa7c2bed3437f4f0910efcd5ed9158edf8aab646f7484fecde1055ef9ee8b2d",
+    "docs/ui-audit/web/segments/07-faq/index.html": "a3ee358b725c4b94e3a1928ced698765a2735d5f1e93707cbba78ccfc0b5a193",
+    "docs/ui-audit/web/segments/07-faq/mobile-figma-vs-current.jpg": "ccbfc3f2faaf9d8836714322b7e95491971972ab71e5d21b62fb9c126f4b4cf3",
+    "docs/ui-audit/web/segments/07-faq/desktop-figma-vs-current.jpg": "0945bde0d055c01336aed31ff9631b2c17817a62c00b447bac9f60dc8adfdfcf",
+    "docs/ui-audit/web/segments/07-faq/responsive-metrics.json": "803394950b2d3c736a6d55cc126f140c6327c8c965d79cce11a0d2a1a67652a0",
+    "docs/ui-audit/web/segments/07-faq/figma-and-preview.json": "da6cae04ec8c5bc17fb68247329551cb419afd5e7cce63a89624cbf5c580ab09",
+    "docs/ui-audit/web/segments/07-faq/reference/mobile-section-fit-inspector.jpg": "199be6b8d8fa7c96c20529717e0a7c5a920e6e9373c622ab75237d6bc8e1c3e9",
+    "docs/ui-audit/web/segments/07-faq/reference/faq-question-inventory.txt": "b7d30ed1978c0a8700b8bf138a711b8b19c00e825ec127bb20bbac62c441315b",
+    "docs/ui-audit/web/segments/07-faq/reference/mobile-section-inspector.txt": "8b1bb9595dd9497ae03b1c6ab36a40a87c52cf9aea7c03c55b78eb04b73d1bcd",
+    "docs/ui-audit/web/segments/07-faq/reference/mobile-heading-inspector.txt": "2e5b099f88bf1058a05bba467318147bc26f65ee3aaccf78c9362b997dcae0cd",
+    "docs/ui-audit/web/segments/07-faq/reference/desktop-heading-inspector.txt": "a053399bf2c19789d9cf1144b5e130c11fd8a1a8ffd678d7871236687f1b5efd",
+    "docs/ui-audit/web/segments/07-faq/reference/desktop-section-inspector.txt": "b1ad8457454863a9bb46418215bb70c9b24b752ea48049fea211a88627216db3",
+    "docs/ui-audit/web/segments/07-faq/reference/collapsed-question-inspector.txt": "3be3ecadf9111f511a4a2c71cd5305feb057bdd8bb220d0ab4a983866b4d13e1",
+    "docs/ui-audit/web/segments/07-faq/reference/support-action-inspector.txt": "bc3c4f6a964b4246f34a0c10e42e03c3576275f41131a9e97ca8f6a4dce060d6",
+    "docs/ui-audit/web/segments/07-faq/reference/question-children-inventory.txt": "4d4aa6743af4e0c33fcb04e6fa87c08ba776069d32403e1b1447443cc833884f",
+    "docs/ui-audit/web/segments/07-faq/reference/faq-desktop-figma-crop.png": "3c6724a6f0a80709b5ac33a31f0bb03b440ac8a3c2b5c3fd181c1981e3a3da4d",
+    "docs/ui-audit/web/segments/07-faq/reference/faq-mobile-figma-canvas.jpg": "c5b34570ae43d4e6cd7474af153e53e546062c78220163ef06a9fe9f39c6d652",
+    "docs/ui-audit/web/segments/07-faq/current/contact-handoff-390.jpg": "88ddcaea98b812a24475524441b3df00c67a2b51ccf45d91d9adc4522414d3ca",
+    "docs/ui-audit/web/segments/07-faq/current/landing-bottom-1440.jpg": "680e53c282194875d5b647b05db666555938c1a4ec87701fde0a703a30dbc810",
+    "docs/ui-audit/web/segments/07-faq/current/landing-bottom-390.jpg": "fa39e54060f3f6f3ba563596ddef8c6d10d4637918d107f6a58c2909ba5065e5",
+    "docs/ui-audit/web/segments/07-faq/current/landing-dom.txt": "fb99c860b8d67a53afcf547843f4ebe29dfa39f7bf385604e5de056dbdfb7b5a",
+    "docs/ui-audit/web/segments/07-faq/current/contact-dom.txt": "cebe60b212ccd65fd3396fca004cece26400a70f088c7033c93ebd8c03340431"
   },
   "context_source_sha256": {
     "../Bonde-Backend/src/modules/marketing/marketing.dto.ts": "4542a5272ba01886b45f7421cad54147a78b1146d82d7fc5737f04d214fbdce4",
@@ -194,7 +216,8 @@
     "S03 From Request to Done",
     "S04 More Than a Wallet",
     "S05 Cards With Purpose; mobile behavior and full off-screen variant identity unresolved",
-    "S06 AI Beyond Manual Payment"
+    "S06 AI Beyond Manual Payment",
+    "S07 FAQ; product copy/five answers/support intent unresolved"
   ],
   "wishlist_form_approved": "2026-12-27"
 }

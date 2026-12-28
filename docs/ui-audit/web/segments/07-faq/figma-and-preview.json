@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-28",
+  "desktop": {
+    "node": "1417:22153",
+    "width": 1440,
+    "height": 745,
+    "padding": {
+      "top": 104,
+      "bottom": 104,
+      "left": 100,
+      "right": 100
+    },
+    "gap": 104,
+    "heading": {
+      "font": "Geist",
+      "weight": 500,
+      "size": 56,
+      "line_height": "108%",
+      "width": 447,
+      "height": 120,
+      "tracking_inspector": "-200%; suspect"
+    }
+  },
+  "mobile": {
+    "node": "1654:56631",
+    "width": 390,
+    "height": 1064,
+    "padding": {
+      "top": "spacing-7xl",
+      "bottom": "spacing-7xl",
+      "left": 16,
+      "right": 16
+    },
+    "gap": 32,
+    "heading": {
+      "font": "Geist",
+      "weight": 500,
+      "size": 34,
+      "line_height": "108%",
+      "tracking_inspector": "-100%; suspect"
+    },
+    "closed_row": {
+      "width": 358,
+      "height": 102,
+      "padding_top_bottom": 24,
+      "gap": 20,
+      "border_bottom": 1,
+      "border_color": "#4E4C52"
+    }
+  },
+  "copy": {
+    "eyebrow": "GOOD QUESTIONS. CLEAR ANSWERS.",
+    "heading": "A few things worth knowing.",
+    "support": "Still have a question? Our team is here to help you find your way.",
+    "cta": "Let’s talk",
+    "questions": [
+      "What is Bonde?",
+      "How does Bonde’s AI spending assistant work?",
+      "Can I connect my existing bank accounts?",
+      "How does Bonde keep my money secure?",
+      "What happens after my free trial?",
+      "Can I invite my team?"
+    ],
+    "initial_open_index": 0,
+    "first_answer": "Bonde is an intelligent finance workspace for your business. Connect your accounts, manage cards and spending, and turn real-time cash flow insights into better decisions — all in one place.",
+    "other_five_answers": "not supplied in inspected closed mobile Question layer structures"
+  },
+  "behavior_limits": {
+    "single_or_multi_open": "not established",
+    "support_destination": "not established",
+    "current_contact_route": "opened and returned without submission"
+  },
+  "reference_provenance": {
+    "desktop": "Original S02 landing export crop y4856..5601",
+    "mobile": "Canvas clip x408,y40,width279,height768 at72% zoom; no export preset added"
+  },
+  "preview": {
+    "directory": "/tmp/bonde-main-header-audit",
+    "mode": "landing",
+    "source_byte_identical": true,
+    "backend": "http://127.0.0.1:1",
+    "env_files_copied": false,
+    "app_changes": false,
+    "deployment": false
+  }
+}

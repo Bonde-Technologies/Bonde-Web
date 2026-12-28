@@ -1,0 +1,58 @@
+- banner:
+  - link "Bonde home":
+    - /url: /
+    - img "Bonde"
+  - button "Toggle theme":
+  - button "Open menu":
+- main:
+  - paragraph: Contact
+  - heading "Let's talk" [level=1]
+  - paragraph: Whether it's a question, a partnership or feedback, we'd love to hear from you.
+  - generic: Name
+  - textbox "Name"
+  - generic: Email
+  - textbox "Email"
+  - generic: Subject (optional)
+  - textbox "Subject (optional)"
+  - generic: Message
+  - textbox "Message"
+  - button "Send message"
+  - heading "Email us" [level=2]:
+    - text: Email us
+  - paragraph:
+    - text: Prefer email? Reach the team directly at
+    - link "usebonde@gmail.com":
+      - /url: mailto:usebonde@gmail.com
+    - text: .
+  - heading "What to expect" [level=2]:
+    - text: What to expect
+  - list:
+    - listitem: A real person reads every message.
+    - listitem: We usually reply within one business day.
+    - listitem: We never share your details with third parties.
+  - heading "Follow along" [level=2]:
+    - text: Follow along
+  - link "X (Twitter)":
+    - /url: https://x.com/usebonde?s=11
+  - link "Instagram":
+    - /url: https://www.instagram.com/use_bonde?vrfl=dWs3cnZyOTM2M3hz&utm_source=qr
+  - link "LinkedIn":
+    - /url: https://www.linkedin.com/company/usebonde/
+- contentinfo:
+  - img "Bonde"
+  - paragraph: Bonde is an AI-powered fintech app that helps you spend, save and move money with confidence — smart insights, virtual cards and instant transfers in one place.
+  - navigation "Legal":
+    - heading "Legal" [level=2]
+    - list:
+      - link "Privacy":
+        - /url: /privacy
+      - link "Terms":
+        - /url: /terms
+      - link "usebonde@gmail.com":
+        - /url: mailto:usebonde@gmail.com
+        - text: usebonde@gmail.com
+  - paragraph: © 2026 BONDE TECHNOLOGIES AND INNOVATIONS LIMITED. All rights reserved.
+  - paragraph: Built in Lagos, for everyone.
+- region "Notifications alt+T"
+- button "Open Next.js Dev Tools":
+- alert: Contact · Bonde

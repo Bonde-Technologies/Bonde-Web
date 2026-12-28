@@ -1,6 +1,6 @@
 # Web app audit — one checklist
 
-Updated 2026-12-27. **Audit only; no UI or flow implementation yet.** “Wishlist” is the pre-launch waitlist page in the code.
+Updated 2026-12-28. **Audit only; no UI or flow implementation yet.** “Wishlist” is the pre-launch waitlist page in the code.
 
 ## Settled scope
 
@@ -21,7 +21,8 @@ Updated 2026-12-27. **Audit only; no UI or flow implementation yet.** “Wishlis
 | S04 — More Than a Wallet | **Reviewed:** 6 confirmed gaps and 1 copy/product decision; no implementation. |
 | S05 — One Wallet / Cards With Purpose | Reviewed:2 confirmed gaps and2 reconciliation items; full off-screen variant identity/mobile behavior remain open in WEB-043/044. |
 | S06 — AI / Beyond Manual Payment | Reviewed:1 missing-section UI gap and1 copy/product decision; no implementation. |
-| Remaining landing-page sections | **Next: FAQ / A few things worth knowing**, then closing CTA and footer. Desktop Prcing layer still needs visible-content/scope inventory; no pricing requirement inferred from name alone. |
+| S07 — FAQ / A few things worth knowing | Reviewed:2 confirmed gaps and1 content/design decision; missing answer references/support intent remain WEB-049. |
+| Remaining landing-page sections | **Next: closing CTA**, then footer. Desktop Prcing layer still needs visible-content/scope inventory; no pricing requirement inferred from name alone. |
 | Connected pages: Features, How it works, About and Contact | Routes inventoried; page-by-page Figma review pending. /features was opened only to verify the separation boundary. |
 | Shared footer, legal, fallbacks/404 and cross-page/responsive flows | Full review pending. Privacy entry/return checked only within S01. |
 
@@ -259,7 +260,43 @@ The current main-site captures come from an isolated local `landing` preview wit
 - Isolated preview source was byte-identical to the branch; no secrets copied and backend proxy pointed to an unused local port. Only informational text was clicked. No form submission, AI request, account linking, subscription action, notification delivery or financial transaction tested. Preview stopped and viewport reset.
 - Wishlist remains live/separate with approved current form unchanged. Mobile signing, provider acceptance and deployment remain deferred.
 
-**Next segment:** FAQ / “A few things worth knowing.” Review question/answer content, accordion behavior, Let’s talk destination, typography, layout and responsive/keyboard states. The desktop layer named Prcing still needs inventory during the remaining pass; no pricing content or required page is inferred from its name alone.
+**S06 handoff:** FAQ reviewed below as S07. Remaining answer/copy/support decisions stay on this checklist; desktop Prcing layer inventory remains pending.
+
+## S07 — FAQ / A few things worth knowing
+
+Reviewed **2026-12-28**. **2 confirmed gaps (1 missing UI segment,1 disclosure/help-flow gap)** and **1 content/design decision**, WEB-047–049. Section styling is grouped as one missing segment; shared font WEB-004 and FAQ header target WEB-016 remain cross-references. No application changes.
+
+[Desktop comparison](segments/07-faq/desktop-figma-vs-current.jpg) · [Mobile comparison](segments/07-faq/mobile-figma-vs-current.jpg) · [Evidence gallery](segments/07-faq/index.html) · [Figma desktop FAQ](https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1417-22153) · [Figma mobile FAQ](https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1654-56631)
+
+| Aspect | Figma | Current local landing page |
+| --- | --- | --- |
+| Introduction | GOOD QUESTIONS. CLEAR ANSWERS. / A few things worth knowing. | Missing |
+| Questions | Six rows; first expanded, remaining five collapsed | Missing |
+| Desktop arrangement | Left introduction/support, right questions | No corresponding section |
+| Mobile arrangement | Introduction, support CTA, questions stacked | No corresponding section |
+| Disclosure visuals | Dark expanded panel, orange minus; gray plus and1px rules for closed rows | Missing |
+| Help entry | Still have a question? … / Let’s talk | FAQ CTA absent; separate /contact route works |
+| Answer coverage | First answer supplied; other five inspected frames have question/icon only | No FAQ answers implemented |
+
+**Question inventory:** What is Bonde?; How does Bonde’s AI spending assistant work?; Can I connect my existing bank accounts?; How does Bonde keep my money secure?; What happens after my free trial?; Can I invite my team?
+
+- [ ] **WEB-047 — FAQ section, six-question content and support invitation are missing** (confirmed ui gap). Figma has GOOD QUESTIONS. CLEAR ANSWERS. / A few things worth knowing., a support invitation and orange Let’s talk pill, plus six questions. Desktop places introduction/support left and questions right; mobile stacks them. What is Bonde? is initially expanded in a dark panel with an orange minus; five other rows show gray plus icons and dividers. Current landing has no FAQ heading, list, answer panel or matching support invitation. **Close when:** Implement the complete owning FAQ segment after AI and before the closing CTA, with approved question/answer copy, measured heading, surfaces, plus/minus treatment, divider rules, support copy and CTA. Desktop inspector1440×745, padding104px top/bottom and100px sides, gap104px; heading Geist Medium56px/108%, width447px. Mobile390×1064,16px sides,32px gap and named spacing-7xl vertical padding; heading34px/108%. Preserve natural reflow as answers grow; visually reconcile suspect tracking rather than hard-code -200%/-100%. Shared font remains WEB-004.
+
+- [ ] **WEB-048 — FAQ disclosure behavior and contextual help entry are absent** (confirmed flow gap). Current landing has no FAQ target, disclosure controls or Let’s talk link. Visitors cannot expand the reference questions or enter help from that section. Existing Get started links do reach /contact, and Contact → Bonde home return works, so this is a missing contextual entry/accordion rather than a broken Contact route. Header FAQ link/target absence is already WEB-016. **Close when:** Provide accessible question buttons with expanded state and answer relationships, correct reading/focus order, keyboard activation and predictable collapse/expand behavior. Match initial first-question-open styling, then explicitly settle single-open versus multiple-open behavior because the static reference does not establish it. Add the approved contextual support destination and verify navigation/return without conflating it with account signup. Coordinate the FAQ anchor with WEB-016; do not count it twice.
+
+- [ ] **WEB-049 — Business/free-trial/team copy, five answers and support destination need confirmation** (design approval). Reference answer describes an intelligent finance workspace for your business and account linking. Questions additionally assume a free trial and team invitations. These do not by themselves establish supported scope for the consumer/assisted app being prepared. The inspected mobile layer inventory contains one Answer under Expanded question; each of the other five Question frames contains only Question text and Expand, with no supplied answer layer. A Figma Let’s talk destination was not established; /contact is an existing working local option, not a verified Figma target. **Close when:** Approve truthful FAQ wording for the intended product, including whether business workspaces, bank linking, trials and teams belong here; provide/approve the five missing answers and final support destination. Confirm desired disclosure behavior and keep answers consistent with supported AI/security/provider behavior. Do not invent trial terms, team capabilities or unsupported integrations to fill the reference. Keep provider acceptance and release deferred.
+
+### S07 responsive, behavior, support and evidence checks
+
+- Fresh isolated landing preview checked at **320×568,390×844,768×1024,1024×768,1440×1100**: FAQ absent, no FAQ anchor/disclosure controls/contextual help link, no horizontal document overflow. **An absent FAQ cannot receive responsive or keyboard sign-off.** No claim that accordion open/close behavior passed.
+- Existing Get started → `/contact` opens the Let’s talk form with name,email,optional subject and message. Bonde home returns to `/`. This is a read-only route/return check, not a test of the missing FAQ button. No form entered/submitted, email sent or response-time promise validated. Contact page’s full UI audit remains pending.
+- Figma establishes one expanded and five closed rows visually. The inspected mobile Questions hierarchy has exactly one Answer layer; each closed Question exposes only Question text and Expand. No hidden answer text or single-open/multiple-open interaction policy was invented. The support Action inspector did not establish a destination; /contact is a working candidate, not a confirmed prototype link.
+- Desktop reference is `(0,4856)–(1440,5601)` crop of the original landing export, corroborated by1440×745 inspector. Mobile reference is a complete canvas crop at72% zoom. No Figma design/export settings changed. Original frame shows business/free-trial/team copy; resolving that is a product-copy decision, not permission to build those features.
+- Comparisons show Figma left and the actual current closing area right, labeled **FAQ absent**. No placeholder or after-image was fabricated. Development indicator is preview chrome, not a product defect.
+- Figma connection first timed out during automatic permission review; one retry succeeded. The current file also showed a transient saving-connection indicator; no edits were attempted. Static frame/inspector evidence is retained; prototype behavior and support destination are not certified.
+- Local preview source was byte-identical to branch; no secrets copied, API proxy unused local port. Preview stopped and viewport reset. Wishlist remains live/separate with approved form unchanged; mobile signing, provider acceptance and deployment stay deferred.
+
+**Next segment:** closing CTA / “Your finances, in your hand. Your future, on your terms.” Review orange panel, app artwork, store/pre-release actions and desktop/mobile layout. Footer follows. Desktop Prcing layer inventory remains pending; no pricing requirement is inferred from the layer name alone.
 
 ## Checks and limits (S01 evidence)
 
