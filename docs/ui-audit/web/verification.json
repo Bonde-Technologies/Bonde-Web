@@ -121,7 +121,7 @@
     "docs/ui-audit/web/approved-form-baseline.json": "5723fbdb38ec5f2260b708174bb95e302650ab49d96018c2aa4f338d83a95f7d",
     "docs/ui-audit/web/asset-provenance.json": "54bca89d117578ad1e8343d5c8c659ea991ecbb576b3414b5c5762bd60f3d216",
     "docs/ui-audit/web/audit.json": "78daf943a749e5c51ab59c767145f1c60cf41928285a61abea9b0a458bfcb8e0",
-    "docs/ui-audit/web/checklist.md": "7807d013a2e7bb76259fe233d0eb0b2df9c74944f554138542ca7d17f633102e",
+    "docs/ui-audit/web/checklist.md": "282c61d5f95cf097b164d1dd25dbaecc5c1bc11fa14053568bc2a46492b8bafe",
     "docs/ui-audit/web/segments/01-wishlist/current/desktop-1440x1038.jpg": "8019dc9aaaa168a306a32ba3623328f54f4e9495e88a2ddd1b704541375b3178",
     "docs/ui-audit/web/segments/01-wishlist/current/empty-validation-390x844.jpg": "b35f9db1f042a5abf7029b55ac58ff401ededd4578cca2bf171cefbc46c8fcdc",
     "docs/ui-audit/web/segments/01-wishlist/current/live-desktop-1440x1038.jpg": "8019dc9aaaa168a306a32ba3623328f54f4e9495e88a2ddd1b704541375b3178",
@@ -809,7 +809,7 @@
     "docs/ui-audit/web/segments/18-final-visual-fix/wishlist-844x390.jpg": "80bd4636b283e0857d1e856cc2b80147bb497126d8ce5f8cee1f030bbf3482ff",
     "docs/ui-audit/web/segments/18-final-visual-fix/wishlist-build.log": "d3e04922958fba2d56a26a19cf587f9f039f08a8ed89f8cf0b322b0a40d98a2a",
     "docs/ui-audit/web/segments/18-final-visual-fix/wishlist-metrics.json": "902a7ca839e471844bb7d2e91e88c09e8fd7ba782eb836f87a4f8acc5afb21e3",
-    "docs/ui-audit/web/segments/19-hosting-readiness/readiness.json": "3804cb13fea15e84e62a36a1c4b59858bd6582a385f9e681ede3c3c922573082",
+    "docs/ui-audit/web/segments/19-hosting-readiness/readiness.json": "247739a83a998a4f3d572edd28b17c8efbab7f9fa62b37cc80096002fa1d353f",
     "docs/ui-audit/web/verify_audit.py": "0d6f20d0dedca2441518bd4efb39d9df00e7721837e0ec71a4f80ae571f50cc0"
   },
   "context_source_sha256": {

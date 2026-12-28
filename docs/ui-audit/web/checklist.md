@@ -20,6 +20,8 @@ Updated **28 December 2026**. User approved the S18 visuals (`2da535f`) and then
 - [ ] **Delivery acceptance:** valid wishlist/duplicate/error/confirmation/team and Contact delivery remain unexecuted. Prior health responses do not certify delivery. No valid submission or email sent.
 - [ ] **Deliberate deployment authorization:** the local wishlist route/sitemap guards are ready in source but are not claimed live. Keep the current live wishlist and form; deploying either selected mode requires a later explicit release action. Store/native/provider/signing and physical-device acceptance remain separately deferred.
 
+**Integration execution:** [Staging pull request #15](https://github.com/pappycoder/Bonde-Web/pull/15). Its merge event/checks and subsequent staging-to-main promotion are the authoritative GitHub integration record.
+
 ## Historical evidence
 
 S18’s pending-visual-acceptance wording and S17/S18’s separate-main-host requirement below are historical. This user approval and explicit existing-environment-switch decision supersede those requirements. The implementation evidence remains unchanged.

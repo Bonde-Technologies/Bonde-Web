@@ -48,5 +48,6 @@
   "all_previous_product_and_context_source_hashes_unchanged": true,
   "product_code_changed": false,
   "deployment": "not_performed",
-  "mobile_signing": "deferred"
+  "mobile_signing": "deferred",
+  "opened_staging_pull_request": "https://github.com/pappycoder/Bonde-Web/pull/15"
 }
