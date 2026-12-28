@@ -1,0 +1,277 @@
+[
+  {
+    "background": "oklab(0.269 0.00165715 -0.00576662 / 0.3)",
+    "columns": "628.797px 419.203px",
+    "copy": "Bonde is an AI-powered fintech app that helps you spend, save and move money with confidence — smart insights, virtual cards and instant transfers in one place.",
+    "copyright": [
+      "© 2026 BONDE TECHNOLOGIES AND INNOVATIONS LIMITED. All rights reserved.",
+      "Built in Lagos, for everyone."
+    ],
+    "documentWidth": 1425,
+    "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "footerRect": {
+      "height": 286,
+      "width": 1425,
+      "x": 0,
+      "y": 2740
+    },
+    "height": 1100,
+    "links": [
+      {
+        "href": "/privacy",
+        "text": "Privacy"
+      },
+      {
+        "href": "/terms",
+        "text": "Terms"
+      },
+      {
+        "href": "mailto:usebonde@gmail.com",
+        "text": "usebonde@gmail.com"
+      }
+    ],
+    "logo": {
+      "height": 28,
+      "width": 88.875
+    },
+    "navNames": [
+      "Legal"
+    ],
+    "padding": "48px 32px",
+    "sectionTargets": [
+      {
+        "id": "how-it-works",
+        "present": true
+      },
+      {
+        "id": "features",
+        "present": true
+      },
+      {
+        "id": "faq",
+        "present": false
+      }
+    ],
+    "width": 1440
+  },
+  {
+    "background": "oklab(0.269 0.00165715 -0.00576662 / 0.3)",
+    "columns": "543px 362px",
+    "copy": "Bonde is an AI-powered fintech app that helps you spend, save and move money with confidence — smart insights, virtual cards and instant transfers in one place.",
+    "copyright": [
+      "© 2026 BONDE TECHNOLOGIES AND INNOVATIONS LIMITED. All rights reserved.",
+      "Built in Lagos, for everyone."
+    ],
+    "documentWidth": 1009,
+    "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "footerRect": {
+      "height": 286,
+      "width": 1009,
+      "x": 0,
+      "y": 2820
+    },
+    "height": 768,
+    "links": [
+      {
+        "href": "/privacy",
+        "text": "Privacy"
+      },
+      {
+        "href": "/terms",
+        "text": "Terms"
+      },
+      {
+        "href": "mailto:usebonde@gmail.com",
+        "text": "usebonde@gmail.com"
+      }
+    ],
+    "logo": {
+      "height": 28,
+      "width": 88.875
+    },
+    "navNames": [
+      "Legal"
+    ],
+    "padding": "48px 32px",
+    "sectionTargets": [
+      {
+        "id": "how-it-works",
+        "present": true
+      },
+      {
+        "id": "features",
+        "present": true
+      },
+      {
+        "id": "faq",
+        "present": false
+      }
+    ],
+    "width": 1024
+  },
+  {
+    "background": "oklab(0.269 0.00165715 -0.00576662 / 0.3)",
+    "columns": "399px 266px",
+    "copy": "Bonde is an AI-powered fintech app that helps you spend, save and move money with confidence — smart insights, virtual cards and instant transfers in one place.",
+    "copyright": [
+      "© 2026 BONDE TECHNOLOGIES AND INNOVATIONS LIMITED. All rights reserved.",
+      "Built in Lagos, for everyone."
+    ],
+    "documentWidth": 753,
+    "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "footerRect": {
+      "height": 286,
+      "width": 753,
+      "x": 0,
+      "y": 3590
+    },
+    "height": 1024,
+    "links": [
+      {
+        "href": "/privacy",
+        "text": "Privacy"
+      },
+      {
+        "href": "/terms",
+        "text": "Terms"
+      },
+      {
+        "href": "mailto:usebonde@gmail.com",
+        "text": "usebonde@gmail.com"
+      }
+    ],
+    "logo": {
+      "height": 28,
+      "width": 88.875
+    },
+    "navNames": [
+      "Legal"
+    ],
+    "padding": "48px 24px",
+    "sectionTargets": [
+      {
+        "id": "how-it-works",
+        "present": true
+      },
+      {
+        "id": "features",
+        "present": true
+      },
+      {
+        "id": "faq",
+        "present": false
+      }
+    ],
+    "width": 768
+  },
+  {
+    "background": "oklab(0.269 0.00165715 -0.00576662 / 0.3)",
+    "columns": "343px",
+    "copy": "Bonde is an AI-powered fintech app that helps you spend, save and move money with confidence — smart insights, virtual cards and instant transfers in one place.",
+    "copyright": [
+      "© 2026 BONDE TECHNOLOGIES AND INNOVATIONS LIMITED. All rights reserved.",
+      "Built in Lagos, for everyone."
+    ],
+    "documentWidth": 375,
+    "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "footerRect": {
+      "height": 490,
+      "width": 375,
+      "x": 0,
+      "y": 4660
+    },
+    "height": 844,
+    "links": [
+      {
+        "href": "/privacy",
+        "text": "Privacy"
+      },
+      {
+        "href": "/terms",
+        "text": "Terms"
+      },
+      {
+        "href": "mailto:usebonde@gmail.com",
+        "text": "usebonde@gmail.com"
+      }
+    ],
+    "logo": {
+      "height": 28,
+      "width": 88.875
+    },
+    "navNames": [
+      "Legal"
+    ],
+    "padding": "48px 16px",
+    "sectionTargets": [
+      {
+        "id": "how-it-works",
+        "present": true
+      },
+      {
+        "id": "features",
+        "present": true
+      },
+      {
+        "id": "faq",
+        "present": false
+      }
+    ],
+    "width": 390
+  },
+  {
+    "background": "oklab(0.269 0.00165715 -0.00576662 / 0.3)",
+    "columns": "273px",
+    "copy": "Bonde is an AI-powered fintech app that helps you spend, save and move money with confidence — smart insights, virtual cards and instant transfers in one place.",
+    "copyright": [
+      "© 2026 BONDE TECHNOLOGIES AND INNOVATIONS LIMITED. All rights reserved.",
+      "Built in Lagos, for everyone."
+    ],
+    "documentWidth": 305,
+    "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "footerRect": {
+      "height": 490,
+      "width": 305,
+      "x": 0,
+      "y": 5092
+    },
+    "height": 568,
+    "links": [
+      {
+        "href": "/privacy",
+        "text": "Privacy"
+      },
+      {
+        "href": "/terms",
+        "text": "Terms"
+      },
+      {
+        "href": "mailto:usebonde@gmail.com",
+        "text": "usebonde@gmail.com"
+      }
+    ],
+    "logo": {
+      "height": 28,
+      "width": 88.875
+    },
+    "navNames": [
+      "Legal"
+    ],
+    "padding": "48px 16px",
+    "sectionTargets": [
+      {
+        "id": "how-it-works",
+        "present": true
+      },
+      {
+        "id": "features",
+        "present": true
+      },
+      {
+        "id": "faq",
+        "present": false
+      }
+    ],
+    "width": 320
+  }
+]

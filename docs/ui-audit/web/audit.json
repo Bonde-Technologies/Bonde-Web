@@ -3,7 +3,7 @@
   "website_baseline": "f7070018e699bfa796f69aed9c9a38b78e4a1cbc",
   "branch": "feat/mobile-figma-ui-remediation",
   "mode": "audit_only_no_implementation",
-  "scope": "S01–S08 reviewed through closing CTA; earlier reference/copy/acquisition decisions remain open. Footer and remaining web route/inventory reviews pending.",
+  "scope": "S01–S09 reviewed through shared footer. Remaining Figma frame inventory, connected pages, full legal/fallback/cross-page review and tracked design decisions remain open.",
   "authority": "checklist.md is the single live checklist; this JSON is a dated evidence snapshot.",
   "live_url": "https://www.usebonde.com/",
   "constraints": [
@@ -14,9 +14,9 @@
     "Finish the segment audits and consolidate the checklist before implementation."
   ],
   "counts": {
-    "open_confirmed_ui_gaps": 27,
-    "open_confirmed_flow_gaps": 9,
-    "open_design_decisions_or_approvals": 10,
+    "open_confirmed_ui_gaps": 28,
+    "open_confirmed_flow_gaps": 11,
+    "open_design_decisions_or_approvals": 12,
     "open_responsive_reviews": 1,
     "approved_exceptions": 4
   },
@@ -783,6 +783,89 @@
         "segments/08-closing-cta/reference/cta-desktop-figma-crop.png",
         "segments/08-closing-cta/reference/cta-mobile-figma-canvas.jpg",
         "segments/08-closing-cta/responsive-metrics.json"
+      ]
+    },
+    {
+      "id": "WEB-052",
+      "segment": "S09 — Shared footer",
+      "kind": "confirmed_ui_gap",
+      "status": "open",
+      "title": "Footer brand block, typography, surfaces and responsive layout differ",
+      "observation": "Figma has a larger orange wordmark, short AI-powered money management, on your own terms description, social row and three navigation groups. Desktop footer is1440×353,64px top/100px side/32px bottom padding. Mobile is390×731,24px sides,40px gap, named spacing-7xl top and32px bottom; brand/socials sit above a two-column Explore/Company area with Legal below. Current footer uses a28px-high logo, long product description, brand plus one Legal block at desktop and a single stacked column on phones, different dark surface/divider treatment and a separate copyright bar. Current heights286px desktop and490px at390px reflect missing content, not independent height defects. Privacy/Terms labels and support-email placement also differ.",
+      "acceptance": "Restore the owning brand/copy scale, navigation hierarchy, spacing, surfaces, dividers and desktop/mobile arrangement using natural reflow. Resolve content extensions under WEB-056 and future destinations under WEB-055. Match measured token/visual references without forcing fixed footer heights or clipping long company names. Shared font remains WEB-004; keep the approved wishlist form and standalone wishlist footer unchanged.",
+      "evidence": [
+        "src/components/layout/site-footer.tsx",
+        "src/config/site.ts",
+        "segments/09-shared-footer/reference/footer-desktop-figma-crop.png",
+        "segments/09-shared-footer/reference/footer-mobile-figma-canvas.jpg",
+        "segments/09-shared-footer/reference/desktop-footer-inspector.txt",
+        "segments/09-shared-footer/reference/mobile-footer-inspector.txt",
+        "segments/09-shared-footer/responsive-metrics.json"
+      ]
+    },
+    {
+      "id": "WEB-053",
+      "segment": "S09 — Shared footer",
+      "kind": "confirmed_flow_gap",
+      "status": "open",
+      "title": "Explore and Company/Support navigation entries are missing",
+      "observation": "Figma desktop Explore lists How it works,Features,FAQs; Company & Support lists About BONDE,Contact / support,Guides,What’s new; Legal lists Privacy Policy,Terms of service,Careers,Security. Mobile shows the same Explore/Legal entries but only About BONDE and Contact / support in Company & Support. Current shared footer has only Privacy,Terms and mailto support; no Explore,About or contextual Contact entry and none of the additional Figma items. Existing internal routes include /features,/how-it-works,/about,/contact; FAQs is not implemented.",
+      "acceptance": "Restore the agreed main-site navigation groups and contextual support entry with real destinations, deciding section anchors versus separate pages and unimplemented content in WEB-055. Do not add dead placeholder URLs. Preserve legal reachability and make the shared shell respect the live wishlist/main-site boundary before exposing main-site navigation on live legal/fallback pages; coordinate WEB-001. Missing FAQ target remains WEB-016/047, not another duplicate target defect.",
+      "evidence": [
+        "src/components/layout/site-footer.tsx",
+        "src/config/nav.ts",
+        "src/components/layout/chrome.tsx",
+        "segments/09-shared-footer/reference/footer-desktop-figma-crop.png",
+        "segments/09-shared-footer/reference/footer-mobile-figma-canvas.jpg",
+        "segments/09-shared-footer/responsive-metrics.json"
+      ]
+    },
+    {
+      "id": "WEB-054",
+      "segment": "S09 — Shared footer",
+      "kind": "confirmed_flow_gap",
+      "status": "open",
+      "title": "Footer social links are absent",
+      "observation": "Figma desktop/mobile brand block includes Twitter,Facebook and Instagram icons. Current SiteFooter has no social row or social anchors at any tested width. Source config already supplies X,Instagram and LinkedIn destinations used elsewhere, but no Facebook destination. This is absence of footer links, not proof that configured profile URLs are broken.",
+      "acceptance": "Add the agreed footer social controls with clear accessible names, appropriate focus/tap targets and verified profile destinations. Resolve legacy Twitter versus X treatment, Facebook availability and any intentional LinkedIn substitution under WEB-055; never silently link to a generic platform homepage. External profile ownership/availability remains unverified in this audit.",
+      "evidence": [
+        "src/components/layout/site-footer.tsx",
+        "src/config/site.ts",
+        "segments/09-shared-footer/reference/footer-desktop-figma-crop.png",
+        "segments/09-shared-footer/reference/footer-mobile-figma-canvas.jpg",
+        "segments/09-shared-footer/responsive-metrics.json"
+      ]
+    },
+    {
+      "id": "WEB-055",
+      "segment": "S09 — Shared footer",
+      "kind": "design_approval",
+      "status": "open",
+      "title": "Additional destinations, mobile omissions and social-account choices need confirmation",
+      "observation": "Figma labels Guides,What’s new,Careers,Security, but the repository has no corresponding dedicated routes; prototype URLs for these labels were not established. Desktop includes Guides/What’s new while mobile omits them. Figma uses Facebook; source config has X,Instagram,LinkedIn and no Facebook URL. Existing Features/How it works routes and in-page anchors are different possible targets, so labels alone do not establish the intended route.",
+      "acceptance": "Confirm real destinations or approved pre-release omissions for Guides,What’s new,Careers,Security; choose page versus section targets for Explore; reconcile mobile omissions; approve social channels and provide/verify any missing Facebook profile. Record unsupported destinations honestly instead of building new pages/integrations or inventing account URLs during a visual audit. Keep wishlist separation, signing and deployment deferred.",
+      "evidence": [
+        "src/config/site.ts",
+        "src/config/nav.ts",
+        "segments/09-shared-footer/reference/footer-desktop-figma-crop.png",
+        "segments/09-shared-footer/reference/footer-mobile-figma-canvas.jpg",
+        "segments/09-shared-footer/figma-and-preview.json"
+      ]
+    },
+    {
+      "id": "WEB-056",
+      "segment": "S09 — Shared footer",
+      "kind": "design_approval",
+      "status": "open",
+      "title": "Copyright/company identity and extra footer copy need deliberate approval",
+      "observation": "Figma shows © Copyright2022,All Rights Reserved. Current source renders the current year2026,registered name BONDE TECHNOLOGIES AND INNOVATIONS LIMITED,All rights reserved,and Built in Lagos,for everyone. The current long description also differs from Figma’s short tagline. These are content extensions; the current-year/registered-name difference is not automatically a defect that should be reverted to an old reference year.",
+      "acceptance": "Approve the final company/copyright/year/tagline wording and its placement/wrapping. Retain accurate current information unless explicitly revised; do not blindly restore2022 for visual fidelity. No legal-content correctness or company-registration validation is claimed. The existing wishlist footer-extension review WEB-012 is a separate scope; the form approval remains unchanged.",
+      "evidence": [
+        "src/components/layout/site-footer.tsx",
+        "src/config/site.ts",
+        "segments/09-shared-footer/reference/footer-desktop-figma-crop.png",
+        "segments/09-shared-footer/reference/footer-mobile-figma-canvas.jpg",
+        "segments/09-shared-footer/responsive-metrics.json"
       ]
     }
   ],

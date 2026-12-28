@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-28",
+  "keyboard": {
+    "tabFromPrivacy": "/terms",
+    "tabFromTerms": "mailto:usebonde@gmail.com",
+    "termsEnter": "verified with completed URL transition"
+  },
+  "legal": [
+    {
+      "link": "Privacy",
+      "activation": "click",
+      "url": "http://127.0.0.1:3403/privacy",
+      "heading": "Privacy Policy",
+      "footer": "Bonde is an AI-powered fintech app that helps you spend, save and move money with confidence — smart insights, virtual cards and instant transfers in one place.\n\nLegal\nPrivacy\nTerms\nusebonde@gmail.com\n\n© 2026 BONDE TECHNOLOGIES AND INNOVATIONS LIMITED. All rights reserved.\n\nBuilt in Lagos, for everyone.",
+      "links": [
+        "/privacy",
+        "/terms",
+        "mailto:usebonde@gmail.com"
+      ],
+      "returnUrl": "http://127.0.0.1:3403/"
+    },
+    {
+      "link": "Terms",
+      "activation": "Enter",
+      "url": "http://127.0.0.1:3403/terms",
+      "heading": "Terms of Service",
+      "footer": "Bonde is an AI-powered fintech app that helps you spend, save and move money with confidence — smart insights, virtual cards and instant transfers in one place.\n\nLegal\nPrivacy\nTerms\nusebonde@gmail.com\n\n© 2026 BONDE TECHNOLOGIES AND INNOVATIONS LIMITED. All rights reserved.\n\nBuilt in Lagos, for everyone.",
+      "links": [
+        "/privacy",
+        "/terms",
+        "mailto:usebonde@gmail.com"
+      ],
+      "returnUrl": "http://127.0.0.1:3403/"
+    }
+  ],
+  "mailto": "href inspected only; no email client opened or message sent",
+  "social": "No footer social links exist; configured profiles source-reviewed only",
+  "observationCorrection": "Initial route samples were taken before asynchronous navigation completed; replaced with explicit completed URL waits."
+}

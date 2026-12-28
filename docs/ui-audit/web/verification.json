@@ -66,8 +66,8 @@
     "AGENTS.md": "e826354eabba00942da892982069f936dbb118e9c8dc094c2e6894d03ca35814"
   },
   "evidence_sha256": {
-    "docs/ui-audit/web/audit.json": "33392771e5c12d278b3393f5eaee5798c12ebb26bc154ec552d7d2de4cff168d",
-    "docs/ui-audit/web/checklist.md": "7118b270165635d72f56529d7048f4ad3fe5216ba167b7518d49c0ca5aa16426",
+    "docs/ui-audit/web/audit.json": "e51f71e006b9fe7125a5f942ab207249ba2f676a09e923e59966a555956cb6e1",
+    "docs/ui-audit/web/checklist.md": "94c38aa9cea9f5538e07496d8861ee7dc2bf6cdf3358d78adacc8fb415591202",
     "docs/ui-audit/web/segments/01-wishlist/desktop-metrics.json": "a65b0122618c9bd0299a1d0e4e0ab17f565be8948bb01043d147a7584d8b9ca5",
     "docs/ui-audit/web/segments/01-wishlist/live-observation.json": "57986ac240a736bc8dc2c3e5864cfc9ced863c984859f1f8e336d1e96390fa82",
     "docs/ui-audit/web/segments/01-wishlist/figma-measurements.json": "f697c2d446024d5ad50510da579c0d7b0a6d35420027e3923650ea07515c1bb1",
@@ -85,7 +85,7 @@
     "docs/ui-audit/web/segments/01-wishlist/current/wishlist-320x568.jpg": "fb9e035a946b555e62fd753774164bbcc2384ae20258f1b5f2fefc5011521456",
     "docs/ui-audit/web/segments/01-wishlist/current/live-desktop-1440x1038.jpg": "8019dc9aaaa168a306a32ba3623328f54f4e9495e88a2ddd1b704541375b3178",
     "docs/ui-audit/web/segments/01-wishlist/current/wishlist-1024x768.jpg": "ec18b35ae8c65ee01ee6430d4e4932eec7a470eb212d6baf157288383efdef8e",
-    "docs/ui-audit/web/verify_audit.py": "88ed0e4d009ad9fd9bbc85b70672b068deb6785e2fd2ac612a96eae3d64cc133",
+    "docs/ui-audit/web/verify_audit.py": "2b9f2653ebf79857ccbf08e879418e20f7b3d488e059f006ff7dcb26fd09dc2f",
     "docs/ui-audit/web/approvals/2026-12-27-wishlist-form.json": "8e40f02f18adf0cebb3ece96d368b271a2cb26c5a6c11a6f1b47b9b584acdd65",
     "docs/ui-audit/web/segments/02-header-navigation-hero/menu-observation.json": "8768e2d68c8ef6464dbdb71dc6f69abe66dcb99b33428623c14640b90b40a3e5",
     "docs/ui-audit/web/segments/02-header-navigation-hero/index.html": "669d2b9217536ca67768cafe6eb17a24a594fa15e480808ffc50ec1c7caa255d",
@@ -222,7 +222,24 @@
     "docs/ui-audit/web/segments/08-closing-cta/current/cta-1440x1100.jpg": "da8ebe51f41a284eba76a29cea8d7dc94ee8f326965ae90d82d52407ed18480e",
     "docs/ui-audit/web/segments/08-closing-cta/current/cta-1024x768.jpg": "53f4e01880836080e52bb8fc04596251187b2db42cdea5e5be720696bfa85e6d",
     "docs/ui-audit/web/segments/08-closing-cta/current/cta-390x844.jpg": "9a2bf0d5e66d87418f6e0ecde854c131d0548f6bca7c71bb01abe7fe6deada5a",
-    "docs/ui-audit/web/segments/08-closing-cta/current/landing-dom.txt": "fb99c860b8d67a53afcf547843f4ebe29dfa39f7bf385604e5de056dbdfb7b5a"
+    "docs/ui-audit/web/segments/08-closing-cta/current/landing-dom.txt": "fb99c860b8d67a53afcf547843f4ebe29dfa39f7bf385604e5de056dbdfb7b5a",
+    "docs/ui-audit/web/segments/09-shared-footer/link-checks.json": "61c317afe1587f795487c46d5759d4c6f02858c5afb8f0b7b0f0aea5feb1b31e",
+    "docs/ui-audit/web/segments/09-shared-footer/index.html": "c7e6adf53699a715ea8cfe816b5f06eb04bcefc52c2067a3c2ef980912e5c403",
+    "docs/ui-audit/web/segments/09-shared-footer/mobile-figma-vs-current.jpg": "9c2c1e62d62c37d9306834c1f9a42ddc7e254f5dcdcc98fbbd427375d6d829cb",
+    "docs/ui-audit/web/segments/09-shared-footer/desktop-figma-vs-current.jpg": "74a3b8c636a0856a5aa9829b434d9fe36fcba28854ad8a43d08815d7dea060d8",
+    "docs/ui-audit/web/segments/09-shared-footer/responsive-metrics.json": "ad8d40abf0177922a1a253890bd7cb44324fa722ef0d0e792f6a8c6870c7aa76",
+    "docs/ui-audit/web/segments/09-shared-footer/figma-and-preview.json": "1ddd98d16b597c4dd918c5f5d5afaee55832370f8aef4ba849a4d0eca75df660",
+    "docs/ui-audit/web/segments/09-shared-footer/reference/mobile-footer-inspector.txt": "837e95a3cbe0237bb41cace7f7b411c97f907284a342efa009d9e0ed8308f311",
+    "docs/ui-audit/web/segments/09-shared-footer/reference/footer-mobile-figma-canvas.jpg": "d44f576e856ecb8f98393e9a29a2439a2905f2e5a0cc2444df45dfc4423592e0",
+    "docs/ui-audit/web/segments/09-shared-footer/reference/footer-desktop-figma-crop.png": "5b7523117b52d335f032c173ae3a45d93cae4f3c6036ccccf6bd806f6f052443",
+    "docs/ui-audit/web/segments/09-shared-footer/reference/desktop-footer-inspector.txt": "cdb35d9384d5de8cef7637d929043cefcacfc96ca94f0debec0dce4c6b72d4fb",
+    "docs/ui-audit/web/segments/09-shared-footer/reference/mobile-footer-fit-inspector.jpg": "45b1bb800751b0eb95379f72ee95a38d08e41cb7257ba7946385deb656921fb7",
+    "docs/ui-audit/web/segments/09-shared-footer/current/footer-320x568.jpg": "c0b61fd340e4d47fe281947f204a7b8ab40207cfa6a7cdd1fd4509cdbb2d26b8",
+    "docs/ui-audit/web/segments/09-shared-footer/current/footer-768x1024.jpg": "65d183ed9935b112e10f67603bc427384536ee7f26658e01e85b6e829e486919",
+    "docs/ui-audit/web/segments/09-shared-footer/current/footer-1440x1100.jpg": "b43f07443fdde112737d45971cc295b71c406ef4ee94bc6759c0a1e60cac348c",
+    "docs/ui-audit/web/segments/09-shared-footer/current/landing-dom.txt": "fb99c860b8d67a53afcf547843f4ebe29dfa39f7bf385604e5de056dbdfb7b5a",
+    "docs/ui-audit/web/segments/09-shared-footer/current/footer-1024x768.jpg": "b27e67e38e42c02a237c5b3164540a978a8594c99e7b8678e0ee202d09e29c15",
+    "docs/ui-audit/web/segments/09-shared-footer/current/footer-390x844.jpg": "63f3c9fa00ff487ab8c1593dd35d79c7bb05912259870b8aad5d7f4f528103b8"
   },
   "context_source_sha256": {
     "../Bonde-Backend/src/modules/marketing/marketing.dto.ts": "4542a5272ba01886b45f7421cad54147a78b1146d82d7fc5737f04d214fbdce4",
@@ -237,7 +254,8 @@
     "S05 Cards With Purpose; mobile behavior and full off-screen variant identity unresolved",
     "S06 AI Beyond Manual Payment",
     "S07 FAQ; product copy/five answers/support intent unresolved",
-    "S08 closing CTA; shared acquisition/store decisions retained"
+    "S08 closing CTA; shared acquisition/store decisions retained",
+    "S09 shared footer;destination/social/copyright decisions retained"
   ],
   "wishlist_form_approved": "2026-12-27"
 }

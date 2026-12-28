@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-28",
+  "desktop": {
+    "node": "1630:27789",
+    "width": 1440,
+    "height": 353,
+    "padding": {
+      "top": 64,
+      "bottom": 32,
+      "left": 100,
+      "right": 100
+    },
+    "groups": {
+      "Explore": [
+        "How it works",
+        "Features",
+        "FAQs"
+      ],
+      "Company & Support": [
+        "About BONDE",
+        "Contact / support",
+        "Guides",
+        "What’s new"
+      ],
+      "Legal": [
+        "Privacy Policy",
+        "Terms of service",
+        "Careers",
+        "Security"
+      ]
+    }
+  },
+  "mobile": {
+    "node": "1654:56735",
+    "width": 390,
+    "height": 731,
+    "padding": {
+      "top": "spacing-7xl",
+      "bottom": 32,
+      "left": 24,
+      "right": 24
+    },
+    "gap": 40,
+    "company_support": [
+      "About BONDE",
+      "Contact / support"
+    ],
+    "layout": "brand/socials above two-column Explore/Company;Legal below"
+  },
+  "copy": {
+    "description": "AI- powered money management, on your own terms",
+    "social_icons": [
+      "Twitter",
+      "Facebook",
+      "Instagram"
+    ],
+    "copyright": "© Copyright 2022, All Rights Reserved"
+  },
+  "source_route_inventory": [
+    "/",
+    "/about",
+    "/contact",
+    "/features",
+    "/how-it-works",
+    "/privacy",
+    "/terms",
+    "/app/[...path]"
+  ],
+  "configured_socials": {
+    "x": "https://x.com/usebonde?s=11",
+    "instagram": "https://www.instagram.com/use_bonde?vrfl=dWs3cnZyOTM2M3hz&utm_source=qr",
+    "linkedin": "https://www.linkedin.com/company/usebonde/",
+    "facebook": null,
+    "verification": "source defaults only; external ownership/availability not checked"
+  },
+  "reference_provenance": {
+    "desktop": "Original S02 landing export final353px,y6252..6605",
+    "mobile": "canvas clip x344,y40,width406,height768 at105% zoom;no export preset added"
+  },
+  "preview": {
+    "directory": "/tmp/bonde-main-header-audit",
+    "mode": "landing",
+    "source_byte_identical": true,
+    "backend": "http://127.0.0.1:1",
+    "env_files_copied": false,
+    "app_changes": false,
+    "deployment": false
+  }
+}
