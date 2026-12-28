@@ -14,12 +14,12 @@ assert not subprocess.check_output(['git', 'diff', proof['baseline'], '--', 'src
 assert subprocess.check_output(['git', '-C', '../Bonde-Mobile', 'rev-parse', '--short=8', 'HEAD'], cwd=ROOT, text=True).strip() == proof['mobile_commit']
 assert not subprocess.check_output(['git', '-C', '../Bonde-Mobile', 'status', '--porcelain'], cwd=ROOT)
 audit = json.loads((HERE / 'audit.json').read_text())
-assert len(audit['findings']) == 49
-assert [x['id'] for x in audit['findings']] == [f'WEB-{i:03}' for i in range(1, 50)]
-assert sum(x['status'] == 'open' and x['kind'].startswith('confirmed_') for x in audit['findings']) == 34
+assert len(audit['findings']) == 51
+assert [x['id'] for x in audit['findings']] == [f'WEB-{i:03}' for i in range(1, 52)]
+assert sum(x['status'] == 'open' and x['kind'].startswith('confirmed_') for x in audit['findings']) == 36
 assert {x['id'] for x in audit['findings'] if x['status'] == 'approved_exception'} == {'WEB-007', 'WEB-008', 'WEB-009', 'WEB-013'}
 checklist = (HERE / 'checklist.md').read_text()
-assert len(re.findall(r'^- \[ \] \*\*WEB-', checklist, re.M)) == 45
+assert len(re.findall(r'^- \[ \] \*\*WEB-', checklist, re.M)) == 47
 assert len(re.findall(r'^- \[x\] \*\*WEB-', checklist, re.M)) == 4
 for f in audit['findings']:
     checked = 'x' if f['status'] == 'approved_exception' else ' '
@@ -55,6 +55,12 @@ assert all(r['documentWidth'] <= r['width'] and not r['faqPresent'] and not r['f
 assert all(r['accordionControls'] == 0 and not r['helpLinks'] for r in s07sizes)
 contact = json.loads((HERE / 'segments/07-faq/contact-handoff.json').read_text())
 assert contact['contactUrl'].endswith('/contact') and contact['returnUrl'].endswith(':3403/') and not contact['submitted']
+s08sizes = json.loads((HERE / 'segments/08-closing-cta/responsive-metrics.json').read_text())
+assert [(r['width'],r['height']) for r in s08sizes] == [(1440,1100),(1024,768),(768,1024),(390,844),(320,568)]
+assert all(r['documentWidth'] <= r['width'] and r['images'] == 0 and r['opacity'] == '1' for r in s08sizes)
+assert all(r['links'] == [{'href':'/contact','text':'Get started'}] for r in s08sizes)
+cta_contact = json.loads((HERE / 'segments/08-closing-cta/contact-handoff.json').read_text())
+assert cta_contact['contactUrl'].endswith('/contact') and cta_contact['returnUrl'].endswith(':3403/') and not cta_contact['submitted']
 sizes = json.loads((HERE / 'segments/01-wishlist/responsive-metrics.json').read_text())
 assert [r['width'] for r in sizes] == [320, 390, 768, 1024]
 assert all(r['documentWidth'] <= r['width'] for r in sizes)
@@ -65,4 +71,4 @@ for doc in [HERE / 'checklist.md', *HERE.glob('segments/*/index.html')]:
         if link.startswith(('https:', 'http:', '#')):
             continue
         assert (doc.parent / link.split('#')[0]).is_file(), (doc, link)
-print('Verified: S01–S07 audited; 34 open confirmed gaps, 10 decisions, 1 responsive review, 4 approved form exceptions. App source unchanged; signing/deployment deferred.')
+print('Verified: S01–S08 audited; 36 open confirmed gaps, 10 decisions, 1 responsive review, 4 approved form exceptions. App source unchanged; signing/deployment deferred.')

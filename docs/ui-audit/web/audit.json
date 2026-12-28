@@ -3,7 +3,7 @@
   "website_baseline": "f7070018e699bfa796f69aed9c9a38b78e4a1cbc",
   "branch": "feat/mobile-figma-ui-remediation",
   "mode": "audit_only_no_implementation",
-  "scope": "S01–S07 reviewed through FAQ. S05 off-screen variant/mobile interaction details and S07 answer/copy/support decisions remain open; remaining web segments pending.",
+  "scope": "S01–S08 reviewed through closing CTA; earlier reference/copy/acquisition decisions remain open. Footer and remaining web route/inventory reviews pending.",
   "authority": "checklist.md is the single live checklist; this JSON is a dated evidence snapshot.",
   "live_url": "https://www.usebonde.com/",
   "constraints": [
@@ -14,7 +14,7 @@
     "Finish the segment audits and consolidate the checklist before implementation."
   ],
   "counts": {
-    "open_confirmed_ui_gaps": 25,
+    "open_confirmed_ui_gaps": 27,
     "open_confirmed_flow_gaps": 9,
     "open_design_decisions_or_approvals": 10,
     "open_responsive_reviews": 1,
@@ -359,12 +359,13 @@
       "kind": "design_approval",
       "status": "open",
       "title": "Get started destination needs pre-release intent",
-      "observation": "Current header and hero Get started both reach /contact, which renders the general Let’s talk name/email/message form. Figma shows a Get started header action and store-led hero, but a working prototype destination was not established in this audit. Contact may be a deliberate temporary handoff; it is not account creation.",
+      "observation": "Current header and hero Get started both reach /contact, which renders the general Let’s talk name/email/message form. Figma shows a Get started header action and store-led hero, but a working prototype destination was not established in this audit. Contact may be a deliberate temporary handoff; it is not account creation. S08 also verified closing Get started → /contact → home without submission; intended acquisition destination remains undecided.",
       "acceptance": "Choose an explicit honest pre-release destination/label after the audit, normally the separate live wishlist if that is the intended acquisition flow. Do not silently promise account creation or publish the main site.",
       "evidence": [
         "segments/02-header-navigation-hero/contact-handoff.txt",
         "segments/02-header-navigation-hero/current/get-started-contact.jpg",
-        "src/components/layout/site-header.tsx"
+        "src/components/layout/site-header.tsx",
+        "segments/08-closing-cta/contact-handoff.json"
       ]
     },
     {
@@ -387,13 +388,15 @@
       "kind": "design_approval",
       "status": "open",
       "title": "Store badges and release destinations remain deferred",
-      "observation": "Figma hero has Google Play and App Store badges on desktop/mobile. Current StoreButtons returns null with empty URLs (as observed in this no-secret isolated preview); even configured buttons use generic download icons rather than branded badges. Production store URL availability was not inspected, and no store release is authorized.",
+      "observation": "Figma hero has Google Play and App Store badges on desktop/mobile. Current StoreButtons returns null with empty URLs (as observed in this no-secret isolated preview); even configured buttons use generic download icons rather than branded badges. Production store URL availability was not inspected, and no store release is authorized. S08 confirms the closing CtaBand has no StoreButtons rendering at all, independently of URL availability.",
       "acceptance": "Before eventual launch, supply verified store destinations and owning badge artwork. For pre-release review agree a clear unavailable/coming-soon or wishlist treatment; do not fabricate links or require signing/deployment now.",
       "evidence": [
         "src/components/marketing/store-buttons.tsx",
         "src/config/site.ts",
         "segments/02-header-navigation-hero/responsive-metrics.json",
-        "segments/02-header-navigation-hero/reference/header-hero-mobile-figma-2x.png"
+        "segments/02-header-navigation-hero/reference/header-hero-mobile-figma-2x.png",
+        "src/components/marketing/cta.tsx",
+        "segments/08-closing-cta/responsive-metrics.json"
       ]
     },
     {
@@ -746,6 +749,40 @@
         "segments/07-faq/reference/collapsed-question-inspector.txt",
         "segments/07-faq/reference/support-action-inspector.txt",
         "segments/07-faq/contact-handoff.json"
+      ]
+    },
+    {
+      "id": "WEB-050",
+      "segment": "S08 — Closing CTA",
+      "kind": "confirmed_ui_gap",
+      "status": "open",
+      "title": "Closing CTA copy, type hierarchy and text alignment differ",
+      "observation": "Figma has the small MAKE ROOM FOR WHAT’S NEXT. eyebrow and Your finances, in your hand. Your future, on your terms. headline. Desktop title is Geist Medium62px/108%,647px wide and268px tall, off-white #F4F3EF, left aligned in the orange panel. Mobile title is Geist Medium34px/108%,342×148px and centered. Current omits the eyebrow and uses Ready to make your money make sense? with an added explanatory paragraph; heading is system sans36px/40px weight600 desktop and30px/36px weight600 mobile, centered at every size.",
+      "acceptance": "Match the owning eyebrow, headline, typography, line breaks, color and desktop/mobile alignment. Reconcile the added description and acquisition wording with WEB-024/026 before final sign-off. Reuse the shared font fix WEB-004 while preserving the approved wishlist form; visually reconcile suspicious -200%/-100% inspector tracking instead of copying it literally.",
+      "evidence": [
+        "src/components/marketing/cta.tsx",
+        "segments/08-closing-cta/reference/desktop-heading-inspector.txt",
+        "segments/08-closing-cta/reference/mobile-heading-inspector.txt",
+        "segments/08-closing-cta/responsive-metrics.json",
+        "segments/08-closing-cta/desktop-figma-vs-current.jpg"
+      ]
+    },
+    {
+      "id": "WEB-051",
+      "segment": "S08 — Closing CTA",
+      "kind": "confirmed_ui_gap",
+      "status": "open",
+      "title": "Closing CTA panel, phone artwork and store-action composition differ",
+      "observation": "Figma uses a wide rounded textured orange banner, with desktop text/store badges on the left and a large clipped Home-screen phone on the right. Mobile stacks centered text, Google Play/App Store badges and the cropped phone inside the orange panel. Current uses a dark bordered centered text panel, no phone image or orange texture, and one small muted Get started action. CtaBand does not render StoreButtons at all, so configuring URLs alone would not add closing badges. At1440px current panel1088×290 versus the inspected Figma inner frame1325×500; at390px current panel343×346 versus the tall illustrated reference.",
+      "acceptance": "Recreate the owning orange surface/texture, panel width/radius/spacing, Home artwork crop, desktop split composition and mobile stack as one segment. Restore the agreed badge/pre-release action treatment under WEB-026 and keep its destinations under WEB-024. Desktop outer section1440×650 with50px sides; mobile390×667 with8px sides and32px top/bottom. Use those as reference measurements, not fixed heights that clip reflowing text. Keep sample balances/card details decorative, not real account data or new financial controls.",
+      "evidence": [
+        "src/components/marketing/cta.tsx",
+        "src/components/marketing/store-buttons.tsx",
+        "segments/08-closing-cta/reference/desktop-section-inspector.txt",
+        "segments/08-closing-cta/reference/mobile-section-inspector.txt",
+        "segments/08-closing-cta/reference/cta-desktop-figma-crop.png",
+        "segments/08-closing-cta/reference/cta-mobile-figma-canvas.jpg",
+        "segments/08-closing-cta/responsive-metrics.json"
       ]
     }
   ],
