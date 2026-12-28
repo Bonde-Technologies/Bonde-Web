@@ -1,0 +1,369 @@
+- application [active]
+- status: Screenreader support for the board is currently disabled. To enable it via Accessibility settings, press Ctrl+K, type Accessibility Settings, and press Enter. To see available keyboard shortcuts, enter Ctrl+Shift+Question mark .
+- status
+- region "Comments on canvas":
+  - button "Create new comment"
+- region "Left sidebar":
+  - toolbar "Navigation Bar":
+    - button "Main menu":
+    - separator
+    - button "File" [expanded]:
+      - generic: File
+    - button "Agents":
+      - generic: Agents
+  - button "BONDE, file name": BONDE
+  - generic: File name
+  - button "Edit file menu":
+  - button "Minimize UI":
+  - heading "Pages Find" [level=2]:
+    - button "Pages" [expanded]:
+      - generic: Pages
+    - button "Find":
+  - grid:
+    - row "The UI Ready for dev":
+      - gridcell "The UI Ready for dev":
+        - button "The UI Ready for dev":
+          - generic: The UI
+          - img "Ready for dev"
+    - row "Design System":
+      - gridcell "Design System":
+        - button "Design System":
+          - generic: Design System
+    - row "Sandbox":
+      - gridcell "Sandbox":
+        - button "Sandbox":
+          - generic: Sandbox
+  - slider "Resize handle"
+  - heading "Layers" [level=2]:
+    - button "Layers" [expanded]:
+      - generic: Layers
+  - treegrid:
+    - row "Search":
+      - button:
+      - gridcell:
+      - gridcell "Search":
+        - generic: Search
+    - row "Astrology":
+      - button:
+      - gridcell:
+      - gridcell "Astrology":
+        - generic: Astrology
+    - row "Delivery":
+      - button:
+      - gridcell:
+      - gridcell "Delivery":
+        - generic: Delivery
+    - row "Building":
+      - button:
+      - gridcell:
+      - gridcell "Building":
+        - generic: Building
+    - row "Grid":
+      - button:
+      - gridcell:
+      - gridcell "Grid":
+        - generic: Grid
+    - row "Business":
+      - button:
+      - gridcell:
+      - gridcell "Business":
+        - generic: Business
+    - row "School, Learning":
+      - button:
+      - gridcell:
+      - gridcell "School, Learning":
+        - generic: School, Learning
+    - row "Car":
+      - button:
+      - gridcell:
+      - gridcell "Car":
+        - generic: Car
+    - row "Shop":
+      - button:
+      - gridcell:
+      - gridcell "Shop":
+        - generic: Shop
+    - row "Call":
+      - button:
+      - gridcell:
+      - gridcell "Call":
+        - generic: Call
+    - row "Location":
+      - button:
+      - gridcell:
+      - gridcell "Location":
+        - generic: Location
+    - row "Essetional":
+      - button:
+      - gridcell:
+      - gridcell "Essetional":
+        - generic: Essetional
+    - row "Design, Tools":
+      - button:
+      - gridcell:
+      - gridcell "Design, Tools":
+        - generic: Design, Tools
+    - row "Computers, Devices, Electronics":
+      - button:
+      - gridcell:
+      - gridcell "Computers, Devices, Electronics":
+        - generic: Computers, Devices, Electronics
+    - row "Emails, Messages":
+      - button:
+      - gridcell:
+      - gridcell "Emails, Messages":
+        - generic: Emails, Messages
+    - row "Support, Like, Question":
+      - button:
+      - gridcell:
+      - gridcell "Support, Like, Question":
+        - generic: Support, Like, Question
+    - row "bold":
+      - button:
+      - gridcell:
+      - gridcell "bold":
+        - generic: bold
+    - row "Time - ‌Bold":
+      - button:
+      - gridcell:
+      - gridcell "Time - ‌Bold":
+        - generic: Time - ‌Bold
+    - row "Archive-bold":
+      - button:
+      - gridcell:
+      - gridcell "Archive-bold":
+        - generic: Archive-bold
+    - row "Settings":
+      - button:
+      - gridcell:
+      - gridcell "Settings":
+        - generic: Settings
+    - row "Programing":
+      - button:
+      - gridcell:
+      - gridcell "Programing":
+        - generic: Programing
+    - row "Notifications":
+      - button:
+      - gridcell:
+      - gridcell "Notifications":
+        - generic: Notifications
+    - row "Content":
+      - button:
+      - gridcell:
+      - gridcell "Content":
+        - generic: Content
+    - row "Security":
+      - button:
+      - gridcell:
+      - gridcell "Security":
+        - generic: Security
+    - row "Crypto Currency":
+      - button:
+      - gridcell:
+      - gridcell "Crypto Currency":
+        - generic: Crypto Currency
+    - row "Files":
+      - button:
+      - gridcell:
+      - gridcell "Files":
+        - generic: Files
+    - row "Users":
+      - button:
+      - gridcell:
+      - gridcell "Users":
+        - generic: Users
+    - row "Weather":
+      - button:
+      - gridcell:
+      - gridcell "Weather":
+        - generic: Weather
+    - row "Arrow":
+      - button:
+      - gridcell:
+      - gridcell "Arrow":
+        - generic: Arrow
+    - row "Video, Audio, Image":
+      - button:
+      - gridcell:
+      - gridcell "Video, Audio, Image":
+        - generic: Video, Audio, Image
+    - row "Type, Paragraph, Character":
+      - button:
+      - gridcell:
+      - gridcell "Type, Paragraph, Character":
+        - generic: Type, Paragraph, Character
+    - row "Money":
+      - button:
+      - gridcell:
+      - gridcell "Money":
+        - generic: Money
+    - row "Violet":
+      - button:
+      - gridcell:
+      - gridcell "Violet":
+        - generic: Violet
+    - row "Grid":
+      - button:
+      - gridcell:
+      - gridcell "Grid":
+        - generic: Grid
+    - row "Input":
+      - button:
+      - gridcell:
+      - gridcell "Input":
+        - generic: Input
+    - row "Component":
+      - button:
+      - gridcell:
+      - gridcell "Component":
+        - generic: Component
+    - row "Sytem":
+      - button:
+      - gridcell:
+      - gridcell "Sytem":
+        - generic: Sytem
+    - row "Welcome":
+      - button:
+      - gridcell:
+      - gridcell "Welcome":
+        - generic: Welcome
+    - row "Thumbnail":
+      - button:
+      - gridcell:
+      - gridcell "Thumbnail":
+        - generic: Thumbnail
+    - row "Palette":
+      - gridcell:
+      - gridcell "Palette":
+        - generic: Palette
+  - slider "Resize handle"
+- region "Right sidebar":
+  - button "Multiplayer tools":
+  - group "Prototype view":
+    - button "Present":
+    - button "Prototype view":
+  - button "Share":
+    - generic: Share
+  - tablist:
+    - tab "Comments":
+      - generic: Comments
+      - generic: Comments
+    - tab "Properties" [selected]:
+      - generic: Properties
+      - generic: Properties
+  - button "2%, zoom and view options":
+    - text: 2%
+  - generic: Get coding, faster
+  - button "Close":
+  - img "Mock box model and css code snippet"
+  - text: Dev Mode simplifies handoff, speeds up inspection, and integrates with tools like VS Code and Storybook.
+  - button "Request access":
+    - generic: Request access
+  - heading "Styles" [level=2]
+  - generic: Text styles
+  - tree:
+    - treeitem "caption caption · 12/150":
+      - gridcell "caption":
+        - img "caption"
+      - generic: caption
+      - generic: · 12/150
+    - row "Toggle folder Display" [level=1]:
+      - gridcell "Toggle folder":
+        - button "Toggle folder":
+      - gridcell "Display":
+        - generic: Display
+    - row "Toggle folder Heading" [level=1]:
+      - gridcell "Toggle folder":
+        - button "Toggle folder":
+      - gridcell "Heading":
+        - generic: Heading
+    - row "Toggle folder Body" [level=1]:
+      - gridcell "Toggle folder":
+        - button "Toggle folder":
+      - gridcell "Body":
+        - generic: Body
+    - row "Toggle folder Label" [level=1]:
+      - gridcell "Toggle folder":
+        - button "Toggle folder":
+      - gridcell "Label":
+        - generic: Label
+    - row "Toggle folder Caption" [level=1]:
+      - gridcell "Toggle folder":
+        - button "Toggle folder":
+      - gridcell "Caption":
+        - generic: Caption
+  - generic: Color styles
+  - tree:
+    - row "Toggle folder Foundation" [level=1]:
+      - gridcell "Toggle folder":
+        - button "Toggle folder":
+      - gridcell "Foundation":
+        - generic: Foundation
+    - row "Toggle folder Semantics" [level=1]:
+      - gridcell "Toggle folder":
+        - button "Toggle folder":
+      - gridcell "Semantics":
+        - generic: Semantics
+    - row "Toggle folder Neturals" [level=1]:
+      - gridcell "Toggle folder":
+        - button "Toggle folder":
+      - gridcell "Neturals":
+        - generic: Neturals
+    - row "Toggle folder Shade" [level=1]:
+      - gridcell "Toggle folder":
+        - button "Toggle folder":
+      - gridcell "Shade":
+        - generic: Shade
+    - row "Toggle folder Gradient" [level=1]:
+      - gridcell "Toggle folder":
+        - button "Toggle folder":
+      - gridcell "Gradient":
+        - generic: Gradient
+  - generic: Effect styles
+  - tree:
+    - row "Toggle folder blur" [level=1]:
+      - gridcell "Toggle folder":
+        - button "Toggle folder":
+      - gridcell "blur":
+        - generic: blur
+  - generic: Layout guide styles
+  - tree:
+    - treeitem "Mobile Mobile":
+      - gridcell "Mobile":
+        - img "Mobile":
+      - generic: Mobile
+    - treeitem "Web Web":
+      - gridcell "Web":
+        - img "Web":
+      - generic: Web
+  - button "Export":
+    - generic: Export
+  - button "Add export settings":
+  - slider "Resize handle"
+- region "Application toolbar":
+  - toolbar "Editor":
+    - button "Move" [pressed]:
+    - button "Hand tool":
+    - text: Ask to edit Request sent Get admin access
+    - button "Comment (6 unread)":
+    - button "Ask to edit":
+      - generic: Ask to edit
+    - text: Request sent Get admin access
+    - text: Ask to edit Request sent Get admin access
+    - radiogroup "Toolbelt Mode":
+      - generic: Toolbelt Mode
+      - radio "Draw"
+      - generic: Draw
+      - radio "Design" [checked]
+      - generic: Design
+      - radio "Motion"
+      - generic: Motion
+      - radio "Dev Mode"
+      - generic: Dev Mode
+- region "Help/zoom toolbar":
+  - toolbar "Help/zoom toolbar":
+    - button "Help":
+- status
+- alert
+- alert

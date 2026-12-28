@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Main landing mobile",
+    "node": "1654:56281",
+    "width": 390,
+    "height": 8282.53,
+    "review": "S02\u2013S09"
+  },
+  {
+    "name": "Legal & Policies mobile (also named Landing Page)",
+    "node": "1891:63660",
+    "width": 390,
+    "height": 4453,
+    "review": "next"
+  }
+]

@@ -3,7 +3,7 @@
   "website_baseline": "f7070018e699bfa796f69aed9c9a38b78e4a1cbc",
   "branch": "feat/mobile-figma-ui-remediation",
   "mode": "audit_only_no_implementation",
-  "scope": "S01–S09 reviewed through shared footer. Remaining Figma frame inventory, connected pages, full legal/fallback/cross-page review and tracked design decisions remain open.",
+  "scope": "S01–S10 reviewed through remaining Figma frame inventory. Legal/connected-page, fallback/cross-page reviews and tracked copy/destination/scope decisions remain open.",
   "authority": "checklist.md is the single live checklist; this JSON is a dated evidence snapshot.",
   "live_url": "https://www.usebonde.com/",
   "constraints": [
@@ -16,7 +16,7 @@
   "counts": {
     "open_confirmed_ui_gaps": 28,
     "open_confirmed_flow_gaps": 11,
-    "open_design_decisions_or_approvals": 12,
+    "open_design_decisions_or_approvals": 14,
     "open_responsive_reviews": 1,
     "approved_exceptions": 4
   },
@@ -616,7 +616,7 @@
       "status": "open",
       "title": "Entire card-purpose section and variant presentation are missing",
       "observation": "Figma includes DESIGNED TO DO MORE / One Wallet. Cards With Purpose after More Than a Wallet. Desktop shows individually separated card offerings with artwork, variant badges, titles and explanatory copy: Standard, Self-Destruct, Merchant-Locked and a partially visible Time-Locked card. Mobile layer inventory contains six Card offering children. Current landing has no matching section, collection, variant artwork or copy; its single Virtual cards feature is not this segment.",
-      "acceptance": "Implement this as one complete section after the feature panels: owning two-line heading, eyebrow dot, separated offering surfaces, artwork, variant labels/descriptions, spacing and responsive composition. Desktop inspector1440×753, padding104px top/bottom and100px sides, gap48px; heading Geist Medium48px/108%. Mobile heading34px/108%, section390×504, side padding16px, top64px, gap32px, bottom spacing-7xl. Treat those as reference measurements, not permission to clip growing text or blindly copy suspect -200%/-100% tracking. Complete the off-screen variant inventory before implementation; see WEB-044. Shared font remains WEB-004.",
+      "acceptance": "Implement this as one complete section after the feature panels: owning two-line heading, eyebrow dot, separated offering surfaces, artwork, variant labels/descriptions, spacing and responsive composition. Desktop inspector1440×753, padding104px top/bottom and100px sides, gap48px; heading Geist Medium48px/108%. Mobile heading34px/108%, section390×504, side padding16px, top64px, gap32px, bottom spacing-7xl. Treat those as reference measurements, not permission to clip growing text or blindly copy suspect -200%/-100% tracking. S10 resolved all six title identities, including Budget-Lockrd Card; finish artwork/copy/capability reconciliation and spelling approval under WEB-044 before implementation. Shared font remains WEB-004.",
       "evidence": [
         "src/components/marketing/landing-page.tsx",
         "src/components/marketing/feature-grid.tsx",
@@ -660,13 +660,15 @@
       "kind": "design_approval",
       "status": "open",
       "title": "Variant capability claims and off-screen offering copy need final reconciliation",
-      "observation": "Visible Figma copy describes everyday Standard payments, Self-Destruct after a set number of uses, a Merchant-Locked card restricted to a merchant, and Time-Locked activation/expiry. A fifth offering exposes Category-Locked Card in inspector; the sixth exposes spending-limit copy, but its exact title/artwork was not established because off-screen children remain clipped by the parent. Six mobile offering frames were counted; only the first four variants are visually established in the owning section screenshot. No provider capability acceptance was performed.",
-      "acceptance": "Before implementation sign-off, inspect/confirm complete title, purpose, artwork and copy for all six offerings and align the claims to supported card rules, eligibility and provider behavior. Do not invent the sixth title or promise unsupported restrictions/automatic deletion. Retain sample numbers as decorative marketing content. Keep live provider validation, signing and deployment deferred.",
+      "observation": "Figma identifies Standard, Self-Destruct, Merchant-Locked, Time-Locked, Category-Locked and, resolved in S10 via the Text Content inspector, Budget-Lockrd Card (verbatim typo). The sixth description sets a spending limit and shows what remains. Only the first four variants are visually established in the owning section screenshot; complete off-screen artwork and supported capability claims still need reconciliation. No provider acceptance was performed.",
+      "acceptance": "Confirm final copy/spelling (including Budget-Lockrd Card), complete artwork and purpose for all six offerings, and align claims to supported card rules and eligibility. Exact sixth-title uncertainty is resolved; do not count it as missing evidence. Keep sample numbers decorative and provider validation, signing and deployment deferred.",
       "evidence": [
         "segments/05-cards-with-purpose/reference/mobile-variant-inventory.txt",
         "segments/05-cards-with-purpose/reference/category-locked-inspector.txt",
         "segments/05-cards-with-purpose/reference/final-variant-inspector.txt",
-        "segments/05-cards-with-purpose/reference/cards-desktop-figma-crop.png"
+        "segments/05-cards-with-purpose/reference/cards-desktop-figma-crop.png",
+        "segments/10-frame-inventory/reference/sixth-card-title.txt",
+        "segments/10-frame-inventory/reference/sixth-card-title-inspector.jpg"
       ]
     },
     {
@@ -866,6 +868,39 @@
         "segments/09-shared-footer/reference/footer-desktop-figma-crop.png",
         "segments/09-shared-footer/reference/footer-mobile-figma-canvas.jpg",
         "segments/09-shared-footer/responsive-metrics.json"
+      ]
+    },
+    {
+      "id": "WEB-057",
+      "segment": "S10 — Remaining Figma frame inventory",
+      "kind": "design_approval",
+      "status": "open",
+      "title": "Non-rendering pricing/positioning and Sandbox alternatives need canonical scope",
+      "observation": "Desktop landing has eight rendered sections already audited and two muted/non-rendering children: Problem and positioning (The Future of Your Finances) and Prcing. Prcing contains Monthly/Yearly plans and Raycast AI, clipboard, themes and shared commands template text. Sandbox contains alternative Bonde landing/hero/footer and unrelated Givingli/Stacks/Bitcoin templates. These are reference/scope ambiguities, not confirmed missing Bonde pricing or crypto features.",
+      "acceptance": "Confirm whether the two non-rendering sections remain excluded and which, if any, Sandbox alternatives are intended. If pricing is wanted, supply approved Bonde plans/copy and desktop/mobile references before implementation. Do not build billing, restore template claims or replace canonical sections from layer names alone.",
+      "evidence": [
+        "segments/10-frame-inventory/inventory.json",
+        "segments/10-frame-inventory/reference/desktop-layer-rendering.json",
+        "segments/10-frame-inventory/reference/prcing-content-layers.txt",
+        "segments/10-frame-inventory/reference/prcing-late-visible-plan-layers.txt",
+        "segments/10-frame-inventory/reference/problem-heading-inspector.txt",
+        "segments/10-frame-inventory/sandbox-observations.json"
+      ]
+    },
+    {
+      "id": "WEB-058",
+      "segment": "S10 — Remaining Figma frame inventory",
+      "kind": "design_approval",
+      "status": "open",
+      "title": "Connected-page ownership and combined legal-page mapping need confirmation",
+      "observation": "Authoritative website groups contain main landing and Legal & Policies in desktop/mobile sizes. Both mobile owners are named Landing Page but represent different pages. Source /features, /how-it-works, /about and /contact exist, without a dedicated authoritative website owner located in the inspected groups/root outlines. Figma combined Legal & Policies differs structurally from the existing separate /privacy and /terms routes.",
+      "acceptance": "During the next page reviews, map combined legal reference to Privacy/Terms while retaining legal reachability; agree how existing Features/How/About/Contact reuse landing sections, adapt the shared system or are deliberately omitted from main navigation. Check actual route UI/flows before declaring new implementation gaps. Coordinate WEB-055 destinations and WEB-001 wishlist separation; no guessed pages or live switch.",
+      "evidence": [
+        "segments/10-frame-inventory/reference/legal-desktop-owner.txt",
+        "segments/10-frame-inventory/reference/legal-mobile-owner.txt",
+        "segments/10-frame-inventory/reference/root-layer-inventory.txt",
+        "segments/10-frame-inventory/reference/sandbox-page-inventory.txt",
+        "segments/09-shared-footer/figma-and-preview.json"
       ]
     }
   ],

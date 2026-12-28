@@ -14,12 +14,12 @@ assert not subprocess.check_output(['git', 'diff', proof['baseline'], '--', 'src
 assert subprocess.check_output(['git', '-C', '../Bonde-Mobile', 'rev-parse', '--short=8', 'HEAD'], cwd=ROOT, text=True).strip() == proof['mobile_commit']
 assert not subprocess.check_output(['git', '-C', '../Bonde-Mobile', 'status', '--porcelain'], cwd=ROOT)
 audit = json.loads((HERE / 'audit.json').read_text())
-assert len(audit['findings']) == 56
-assert [x['id'] for x in audit['findings']] == [f'WEB-{i:03}' for i in range(1, 57)]
+assert len(audit['findings']) == 58
+assert [x['id'] for x in audit['findings']] == [f'WEB-{i:03}' for i in range(1, 59)]
 assert sum(x['status'] == 'open' and x['kind'].startswith('confirmed_') for x in audit['findings']) == 39
 assert {x['id'] for x in audit['findings'] if x['status'] == 'approved_exception'} == {'WEB-007', 'WEB-008', 'WEB-009', 'WEB-013'}
 checklist = (HERE / 'checklist.md').read_text()
-assert len(re.findall(r'^- \[ \] \*\*WEB-', checklist, re.M)) == 52
+assert len(re.findall(r'^- \[ \] \*\*WEB-', checklist, re.M)) == 54
 assert len(re.findall(r'^- \[x\] \*\*WEB-', checklist, re.M)) == 4
 for f in audit['findings']:
     checked = 'x' if f['status'] == 'approved_exception' else ' '
@@ -72,6 +72,16 @@ assert all(r['returnUrl'].endswith(':3403/') and r['links'] == ['/privacy','/ter
 sizes = json.loads((HERE / 'segments/01-wishlist/responsive-metrics.json').read_text())
 assert [r['width'] for r in sizes] == [320, 390, 768, 1024]
 assert all(r['documentWidth'] <= r['width'] for r in sizes)
+inventory = json.loads((HERE / 'segments/10-frame-inventory/inventory.json').read_text())
+assert {x['node'] for x in inventory['primary_owners']} == {'1381:20472','1654:56281','1891:63349','1891:63660'}
+assert len(inventory['desktop_children']) == 10 and inventory['rendered_sections'] == 8
+assert inventory['muted_nonrendering_layers'] == ['Problem and positioning','Prcing']
+assert len(inventory['assets']) == 17 and len(inventory['sandbox']) == 10
+assert inventory['sixth_card_title']['verbatim'] == 'Budget-Lockrd Card'
+assert 'Budget-Lockrd Card' in (HERE / 'segments/10-frame-inventory/reference/sixth-card-title.txt').read_text()
+for item in inventory['assets']:
+    assert (HERE / 'segments/10-frame-inventory' / item['image']).is_file()
+    assert (HERE / 'segments/10-frame-inventory' / item['inspector']).is_file()
 for doc in [HERE / 'checklist.md', *HERE.glob('segments/*/index.html')]:
     text = doc.read_text()
     links = re.findall(r'\]\(([^)]+)\)', text) if doc.suffix == '.md' else re.findall(r'(?:src|href)="([^"]+)"', text)
@@ -79,4 +89,4 @@ for doc in [HERE / 'checklist.md', *HERE.glob('segments/*/index.html')]:
         if link.startswith(('https:', 'http:', '#')):
             continue
         assert (doc.parent / link.split('#')[0]).is_file(), (doc, link)
-print('Verified: S01–S09 audited; 39 open confirmed gaps, 12 decisions, 1 responsive review, 4 approved form exceptions. App source unchanged; signing/deployment deferred.')
+print('Verified: S01–S10 audited; 39 open confirmed gaps, 14 decisions, 1 responsive review, 4 approved form exceptions. App source unchanged; signing/deployment deferred.')

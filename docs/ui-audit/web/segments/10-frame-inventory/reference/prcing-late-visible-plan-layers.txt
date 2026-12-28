@@ -1,0 +1,288 @@
+- application
+- status: Screenreader support for the board is currently disabled. To enable it via Accessibility settings, press Ctrl+K, type Accessibility Settings, and press Enter. To see available keyboard shortcuts, enter Ctrl+Shift+Question mark .
+- status
+- region "Comments on canvas":
+  - button "Create new comment"
+- region "Left sidebar":
+  - toolbar "Navigation Bar":
+    - button "Main menu":
+    - separator
+    - button "File" [expanded]:
+      - generic: File
+    - button "Agents":
+      - generic: Agents
+    - button "Review library updates":
+  - button "BONDE, file name": BONDE
+  - generic: File name
+  - button "Edit file menu":
+  - button "Minimize UI":
+  - heading "Pages Find" [level=2]:
+    - button "Pages" [expanded]:
+      - generic: Pages
+    - button "Find":
+  - grid:
+    - row "The UI Ready for dev":
+      - gridcell "The UI Ready for dev":
+        - button "The UI Ready for dev":
+          - generic: The UI
+          - img "Ready for dev"
+    - row "Design System":
+      - gridcell "Design System":
+        - button "Design System":
+          - generic: Design System
+    - row "Sandbox":
+      - gridcell "Sandbox":
+        - button "Sandbox":
+          - generic: Sandbox
+  - slider "Resize handle"
+  - heading "Layers Collapse layers" [level=2]:
+    - button "Layers" [expanded]:
+      - generic: Layers
+    - button "Collapse layers" [active]:
+  - treegrid:
+    - row "List → Item → SVG" [level=7] [selected]:
+      - button:
+      - gridcell:
+      - gridcell "List → Item → SVG":
+        - generic: List → Item → SVG
+    - row "List → Item → Unlimited Shared Quicklinks" [level=7] [selected]:
+      - gridcell:
+      - gridcell "List → Item → Unlimited Shared Quicklinks":
+        - generic: List → Item → Unlimited Shared Quicklinks
+    - row "List → Item → SVG" [level=7] [selected]:
+      - button:
+      - gridcell:
+      - gridcell "List → Item → SVG":
+        - generic: List → Item → SVG
+    - row "List → Item → Unlimited Shared Commands" [level=7] [selected]:
+      - gridcell:
+      - gridcell "List → Item → Unlimited Shared Commands":
+        - generic: List → Item → Unlimited Shared Commands
+    - row "List → Item → SVG" [level=7] [selected]:
+      - button:
+      - gridcell:
+      - gridcell "List → Item → SVG":
+        - generic: List → Item → SVG
+    - row "List → Item → Everything in Pro" [level=7] [selected]:
+      - gridcell:
+      - gridcell "List → Item → Everything in Pro":
+        - generic: List → Item → Everything in Pro
+    - row "List → Item → SVG" [level=7] [selected]:
+      - button:
+      - gridcell:
+      - gridcell "List → Item → SVG":
+        - generic: List → Item → SVG
+    - row "What’s included" [level=7] [selected]:
+      - gridcell:
+      - gridcell "What’s included":
+        - generic: What’s included
+    - row "Separator" [level=6]:
+      - gridcell:
+      - gridcell "Separator":
+        - generic: Separator
+    - row "p" [expanded] [level=6]:
+      - button:
+      - gridcell:
+      - gridcell "p":
+        - generic: p
+    - row "Supercharge your team and maximize productivity." [level=7] [selected]:
+      - gridcell:
+      - gridcell "Supercharge your team and maximize productivity.":
+        - generic: Supercharge your team and maximize productivity.
+    - row "div.Pricing_planHeader__cRw79" [expanded] [level=6]:
+      - button:
+      - gridcell:
+      - gridcell "div.Pricing_planHeader__cRw79":
+        - generic: div.Pricing_planHeader__cRw79
+    - row "span.RedTag_tag__i96tr" [level=7] [selected]:
+      - button:
+      - gridcell:
+      - gridcell "span.RedTag_tag__i96tr":
+        - generic: span.RedTag_tag__i96tr
+    - row "Strong → Team" [level=7] [selected]:
+      - gridcell:
+      - gridcell "Strong → Team":
+        - generic: Strong → Team
+    - row "div.Pricing_plan__zWGCa" [expanded] [level=5]:
+      - button:
+      - gridcell:
+      - gridcell "div.Pricing_plan__zWGCa":
+        - generic: div.Pricing_plan__zWGCa
+    - row "Frame 1618871692" [expanded] [level=6]:
+      - button:
+      - gridcell:
+      - gridcell "Frame 1618871692":
+        - generic: Frame 1618871692
+    - row "Select Plan" [level=7] [selected]:
+      - gridcell:
+      - gridcell "Select Plan":
+        - generic: Select Plan
+    - row "span.Pricing_perMonth__cnbFA" [expanded] [level=6]:
+      - button:
+      - gridcell:
+      - gridcell "span.Pricing_perMonth__cnbFA":
+        - generic: span.Pricing_perMonth__cnbFA
+    - row "/ month" [level=7] [selected]:
+      - gridcell:
+      - gridcell "/ month":
+        - generic: / month
+    - row "Strong → $0" [level=7] [selected]:
+      - gridcell:
+      - gridcell "Strong → $0":
+        - generic: Strong → $0
+    - row "div.Pricing_whatsIncluded__O1NBd" [expanded] [level=6]:
+      - button:
+      - gridcell:
+      - gridcell "div.Pricing_whatsIncluded__O1NBd":
+        - generic: div.Pricing_whatsIncluded__O1NBd
+    - row "List → Item → Developer Tools" [level=7] [selected]:
+      - gridcell:
+      - gridcell "List → Item → Developer Tools":
+        - generic: List → Item → Developer Tools
+    - row "List → Item → SVG" [level=7] [selected]:
+      - button:
+      - gridcell:
+      - gridcell "List → Item → SVG":
+        - generic: List → Item → SVG
+    - row "List → Item → Custom Extensions" [level=7] [selected]:
+      - gridcell:
+      - gridcell "List → Item → Custom Extensions":
+        - generic: List → Item → Custom Extensions
+    - row "List → Item → SVG" [level=7] [selected]:
+      - button:
+      - gridcell:
+      - gridcell "List → Item → SVG":
+        - generic: List → Item → SVG
+    - row "List → Item → More than 1000 Extensions" [level=7] [selected]:
+      - gridcell:
+      - gridcell "List → Item → More than 1000 Extensions":
+        - generic: List → Item → More than 1000 Extensions
+    - row "List → Item → SVG" [level=7] [selected]:
+      - button:
+      - gridcell:
+      - gridcell "List → Item → SVG":
+        - generic: List → Item → SVG
+    - row "List → Item → Calculator, Quicklinks, Snippets, Window" [level=7] [selected]:
+      - gridcell:
+      - gridcell "List → Item → Calculator, Quicklinks, Snippets, Window":
+        - generic: List → Item → Calculator, Quicklinks, Snippets, Window
+    - row "List → Item → SVG" [level=7] [selected]:
+      - button:
+      - gridcell:
+      - gridcell "List → Item → SVG":
+        - generic: List → Item → SVG
+    - row "What’s included" [level=7] [selected]:
+      - gridcell:
+      - gridcell "What’s included":
+        - generic: What’s included
+    - row "Separator" [level=6]:
+      - gridcell:
+      - gridcell "Separator":
+        - generic: Separator
+    - row "p" [expanded] [level=6]:
+      - button:
+      - gridcell:
+      - gridcell "p":
+        - generic: p
+    - row "Everything you need to supercharge your productivity." [level=7] [selected]:
+      - gridcell:
+      - gridcell "Everything you need to supercharge your productivity.":
+        - generic: Everything you need to supercharge your productivity.
+    - row "div.Pricing_planHeader__cRw79" [expanded] [level=6]:
+      - button:
+      - gridcell:
+      - gridcell "div.Pricing_planHeader__cRw79":
+        - generic: div.Pricing_planHeader__cRw79
+    - row "Strong → Free" [level=7] [selected]:
+      - gridcell:
+      - gridcell "Strong → Free":
+        - generic: Strong → Free
+    - row "Frequently asked questions" [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "Frequently asked questions":
+        - generic: Frequently asked questions
+    - row "Final invitation" [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "Final invitation":
+        - generic: Final invitation
+    - row "Footer" [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "Footer":
+        - generic: Footer
+    - row "Splash screen":
+      - button:
+      - gridcell:
+      - gridcell "Splash screen":
+        - generic: Splash screen
+    - row "Transaction detail · In progress":
+      - button:
+      - gridcell:
+      - gridcell "Transaction detail · In progress":
+        - generic: Transaction detail · In progress
+  - slider "Resize handle"
+- region "Right sidebar":
+  - button "Multiplayer tools":
+  - group "Prototype view":
+    - button "Present":
+    - button "Prototype view":
+  - button "Share":
+    - generic: Share
+  - tablist:
+    - tab "Comments":
+      - generic: Comments
+      - generic: Comments
+    - tab "Properties" [selected]:
+      - generic: Properties
+      - generic: Properties
+  - button "100%, zoom and view options":
+    - text: 100%
+  - generic: Get coding, faster
+  - button "Close":
+  - img "Mock box model and css code snippet"
+  - text: Dev Mode simplifies handoff, speeds up inspection, and integrates with tools like VS Code and Storybook.
+  - button "Request access":
+    - generic: Request access
+  - generic: 64 Selected
+  - heading "Typography" [level=3]
+  - button "Copy":
+  - heading "Span (A little less admin. A lot more possibility.)" [level=3]
+  - button "Copy":
+  - button "33 more":
+    - generic: 33 more
+  - button "Export":
+    - generic: Export
+  - button "Add export settings":
+  - slider "Resize handle"
+- region "Application toolbar":
+  - toolbar "Editor":
+    - button "Move" [pressed]:
+    - button "Hand tool":
+    - text: Ask to edit Request sent Get admin access
+    - button "Comment (6 unread)":
+    - button "Ask to edit":
+      - generic: Ask to edit
+    - text: Request sent Get admin access
+    - text: Ask to edit Request sent Get admin access
+    - radiogroup "Toolbelt Mode":
+      - generic: Toolbelt Mode
+      - radio "Draw"
+      - generic: Draw
+      - radio "Design" [checked]
+      - generic: Design
+      - radio "Motion"
+      - generic: Motion
+      - radio "Dev Mode"
+      - generic: Dev Mode
+  - toolbar "Shader playback":
+    - button "Play":
+    - button "Open Motion timeline":
+      - generic: Open Motion timeline
+- region "Help/zoom toolbar":
+  - toolbar "Help/zoom toolbar":
+    - button "Help":
+- status
+- alert
+- alert
