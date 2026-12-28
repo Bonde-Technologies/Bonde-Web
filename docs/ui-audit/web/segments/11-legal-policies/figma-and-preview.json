@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-28",
+  "owners": {
+    "desktop": "1891:63349",
+    "mobile": "1891:63660"
+  },
+  "figma": {
+    "desktop": {
+      "frame": [
+        1440,
+        3342
+      ],
+      "hero": [
+        1420,
+        594
+      ],
+      "hero_radius": 33,
+      "hero_heading": {
+        "font": "Geist",
+        "size": 60,
+        "weight": 500,
+        "leading": "100px"
+      },
+      "content_section": [
+        1440,
+        1637
+      ],
+      "content_padding": 100,
+      "intro_width": 1240,
+      "columns": {
+        "selector": 295,
+        "gap": 20,
+        "article": 925
+      },
+      "selector_labels": [
+        "Privacy Policy",
+        "Terms of Service",
+        "AI Usage Policy"
+      ],
+      "selected": "Privacy Policy",
+      "body": {
+        "size": 18,
+        "weight": 400,
+        "leading": "100%",
+        "color": "#C8C8C9"
+      },
+      "faq": [
+        1440,
+        748
+      ]
+    },
+    "mobile": {
+      "frame": [
+        390,
+        4453
+      ],
+      "hero": [
+        380,
+        371
+      ],
+      "hero_radius": 8.83,
+      "hero_heading": {
+        "font": "Geist",
+        "size": 42,
+        "weight": 400,
+        "leading": "100px",
+        "box": [
+          328,
+          77
+        ]
+      },
+      "content_section": [
+        390,
+        2279
+      ],
+      "content_padding": {
+        "top": "spacing-7xl",
+        "right": 16,
+        "bottom": 32,
+        "left": 16
+      },
+      "article_width": 358,
+      "article_title": {
+        "size": 34,
+        "weight": 500,
+        "leading": "108%"
+      },
+      "body": {
+        "size": 16,
+        "weight": 400,
+        "leading": "100%"
+      },
+      "selector_present_in_inspected_outline": false,
+      "leftover_heading": "SIMPLE 3-STEP SETUP / From Request to Done",
+      "faq": [
+        390,
+        1064
+      ],
+      "footer": [
+        390,
+        731
+      ]
+    }
+  },
+  "preview": {
+    "directory": "/tmp/bonde-main-header-audit",
+    "mode": "landing",
+    "source_and_assets_byte_identical": true,
+    "no_env_files": true,
+    "api_url": "http://127.0.0.1:1",
+    "port": 3403,
+    "server_stopped": true,
+    "viewport_reset": true,
+    "forms_submitted": false,
+    "terms_accepted": false,
+    "live_site_changed": false
+  },
+  "evidence": {
+    "hero_exports": "Original PNGs using existing 2x Figma export presets; no presets/design changes",
+    "other_figma": "Read-only canvas screenshots and visible inspector/layer snapshots; not complete original frame exports",
+    "current": "Full-page JPEGs at five verified viewport sizes per route; development indicator is preview chrome",
+    "comparison": "Hero-only labeled Figma/current comparisons; no after image fabricated"
+  },
+  "limits": [
+    "Only Privacy-selected article content established in Figma; independent Terms/AI-policy states and selector prototype destinations unverified.",
+    "Placeholder text and dates are design-content decisions; current policy legality/claims were not assessed.",
+    "No dedicated mobile legal selector provided in inspected frame; adaptation needs approval.",
+    "Turbopack preview hit OS file watch limit; isolated unchanged preview recovered using webpack/polling. The failed initial tab/captures are not evidence of a product defect.",
+    "A short home-navigation wait expired during first compilation; completed home URL/title subsequently verified.",
+    "Copy-as-PNG clipboard returned no image; no full-frame original export claimed.",
+    "Wishlist-mode shared shell behavior source-reviewed; this runtime pass uses isolated landing mode, not a deployment or live site switch."
+  ]
+}

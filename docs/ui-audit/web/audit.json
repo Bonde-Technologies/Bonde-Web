@@ -3,7 +3,7 @@
   "website_baseline": "f7070018e699bfa796f69aed9c9a38b78e4a1cbc",
   "branch": "feat/mobile-figma-ui-remediation",
   "mode": "audit_only_no_implementation",
-  "scope": "S01–S10 reviewed through remaining Figma frame inventory. Legal/connected-page, fallback/cross-page reviews and tracked copy/destination/scope decisions remain open.",
+  "scope": "S01–S11 reviewed through Legal & Policies desktop/mobile against Privacy and Terms. Connected pages, fallback/404 and final cross-page flows plus tracked design/content decisions remain open.",
   "authority": "checklist.md is the single live checklist; this JSON is a dated evidence snapshot.",
   "live_url": "https://www.usebonde.com/",
   "constraints": [
@@ -14,9 +14,9 @@
     "Finish the segment audits and consolidate the checklist before implementation."
   ],
   "counts": {
-    "open_confirmed_ui_gaps": 28,
-    "open_confirmed_flow_gaps": 11,
-    "open_design_decisions_or_approvals": 14,
+    "open_confirmed_ui_gaps": 30,
+    "open_confirmed_flow_gaps": 12,
+    "open_design_decisions_or_approvals": 15,
     "open_responsive_reviews": 1,
     "approved_exceptions": 4
   },
@@ -710,15 +710,18 @@
       "kind": "confirmed_ui_gap",
       "status": "open",
       "title": "FAQ section, six-question content and support invitation are missing",
-      "observation": "Figma has GOOD QUESTIONS. CLEAR ANSWERS. / A few things worth knowing., a support invitation and orange Let’s talk pill, plus six questions. Desktop places introduction/support left and questions right; mobile stacks them. What is Bonde? is initially expanded in a dark panel with an orange minus; five other rows show gray plus icons and dividers. Current landing has no FAQ heading, list, answer panel or matching support invitation.",
-      "acceptance": "Implement the complete owning FAQ segment after AI and before the closing CTA, with approved question/answer copy, measured heading, surfaces, plus/minus treatment, divider rules, support copy and CTA. Desktop inspector1440×745, padding104px top/bottom and100px sides, gap104px; heading Geist Medium56px/108%, width447px. Mobile390×1064,16px sides,32px gap and named spacing-7xl vertical padding; heading34px/108%. Preserve natural reflow as answers grow; visually reconcile suspect tracking rather than hard-code -200%/-100%. Shared font remains WEB-004.",
+      "observation": "Figma has GOOD QUESTIONS. CLEAR ANSWERS. / A few things worth knowing., a support invitation and orange Let’s talk pill, plus six questions. Desktop places introduction/support left and questions right; mobile stacks them. What is Bonde? is initially expanded in a dark panel with an orange minus; five other rows show gray plus icons and dividers. Current landing has no FAQ heading, list, answer panel or matching support invitation. S11 confirms a FAQ section on the Legal desktop/mobile owners too; both current Privacy/Terms pages lack it. Its inclusion on legal pages during the live-wishlist phase needs WEB-062 scope approval.",
+      "acceptance": "Implement the complete owning FAQ segment after AI and before the closing CTA, with approved question/answer copy, measured heading, surfaces, plus/minus treatment, divider rules, support copy and CTA. Desktop inspector1440×745, padding104px top/bottom and100px sides, gap104px; heading Geist Medium56px/108%, width447px. Mobile390×1064,16px sides,32px gap and named spacing-7xl vertical padding; heading34px/108%. Preserve natural reflow as answers grow; visually reconcile suspect tracking rather than hard-code -200%/-100%. Shared font remains WEB-004. S11 legal reuse: desktop legal clone is1440×748 and mobile390×1064; reuse the approved FAQ system after the legal article/before footer if WEB-062 approves that scope. Do not count this as a second missing FAQ implementation.",
       "evidence": [
         "src/components/marketing/landing-page.tsx",
         "segments/07-faq/reference/faq-desktop-figma-crop.png",
         "segments/07-faq/reference/faq-mobile-figma-canvas.jpg",
         "segments/07-faq/reference/desktop-section-inspector.txt",
         "segments/07-faq/reference/mobile-section-inspector.txt",
-        "segments/07-faq/responsive-metrics.json"
+        "segments/07-faq/responsive-metrics.json",
+        "segments/11-legal-policies/reference/desktop-faq-inspector.txt",
+        "segments/11-legal-policies/reference/mobile-faq-inspector.txt",
+        "segments/11-legal-policies/responsive-metrics.json"
       ]
     },
     {
@@ -727,14 +730,15 @@
       "kind": "confirmed_flow_gap",
       "status": "open",
       "title": "FAQ disclosure behavior and contextual help entry are absent",
-      "observation": "Current landing has no FAQ target, disclosure controls or Let’s talk link. Visitors cannot expand the reference questions or enter help from that section. Existing Get started links do reach /contact, and Contact → Bonde home return works, so this is a missing contextual entry/accordion rather than a broken Contact route. Header FAQ link/target absence is already WEB-016.",
+      "observation": "Current landing has no FAQ target, disclosure controls or Let’s talk link. Visitors cannot expand the reference questions or enter help from that section. Existing Get started links do reach /contact, and Contact → Bonde home return works, so this is a missing contextual entry/accordion rather than a broken Contact route. Header FAQ link/target absence is already WEB-016. S11: the legal references reuse the FAQ/support area, while current legal pages have no such controls. Existing article contact links work from both pages; scope remains WEB-062, not a broken contact-route finding.",
       "acceptance": "Provide accessible question buttons with expanded state and answer relationships, correct reading/focus order, keyboard activation and predictable collapse/expand behavior. Match initial first-question-open styling, then explicitly settle single-open versus multiple-open behavior because the static reference does not establish it. Add the approved contextual support destination and verify navigation/return without conflating it with account signup. Coordinate the FAQ anchor with WEB-016; do not count it twice.",
       "evidence": [
         "segments/07-faq/responsive-metrics.json",
         "segments/07-faq/current/landing-dom.txt",
         "segments/07-faq/reference/question-children-inventory.txt",
         "segments/07-faq/contact-handoff.json",
-        "src/app/contact/page.tsx"
+        "src/app/contact/page.tsx",
+        "segments/11-legal-policies/link-checks.json"
       ]
     },
     {
@@ -743,7 +747,7 @@
       "kind": "design_approval",
       "status": "open",
       "title": "Business/free-trial/team copy, five answers and support destination need confirmation",
-      "observation": "Reference answer describes an intelligent finance workspace for your business and account linking. Questions additionally assume a free trial and team invitations. These do not by themselves establish supported scope for the consumer/assisted app being prepared. The inspected mobile layer inventory contains one Answer under Expanded question; each of the other five Question frames contains only Question text and Expand, with no supplied answer layer. A Figma Let’s talk destination was not established; /contact is an existing working local option, not a verified Figma target.",
+      "observation": "Reference answer describes an intelligent finance workspace for your business and account linking. Questions additionally assume a free trial and team invitations. These do not by themselves establish supported scope for the consumer/assisted app being prepared. The inspected mobile layer inventory contains one Answer under Expanded question; each of the other five Question frames contains only Question text and Expand, with no supplied answer layer. A Figma Let’s talk destination was not established; /contact is an existing working local option, not a verified Figma target. S11 legal frames repeat this marketing FAQ; approve its legal-page suitability under WEB-062 before reuse.",
       "acceptance": "Approve truthful FAQ wording for the intended product, including whether business workspaces, bank linking, trials and teams belong here; provide/approve the five missing answers and final support destination. Confirm desired disclosure behavior and keep answers consistent with supported AI/security/provider behavior. Do not invent trial terms, team capabilities or unsupported integrations to fill the reference. Keep provider acceptance and release deferred.",
       "evidence": [
         "segments/07-faq/reference/faq-desktop-figma-crop.png",
@@ -892,15 +896,91 @@
       "segment": "S10 — Remaining Figma frame inventory",
       "kind": "design_approval",
       "status": "open",
-      "title": "Connected-page ownership and combined legal-page mapping need confirmation",
-      "observation": "Authoritative website groups contain main landing and Legal & Policies in desktop/mobile sizes. Both mobile owners are named Landing Page but represent different pages. Source /features, /how-it-works, /about and /contact exist, without a dedicated authoritative website owner located in the inspected groups/root outlines. Figma combined Legal & Policies differs structurally from the existing separate /privacy and /terms routes.",
-      "acceptance": "During the next page reviews, map combined legal reference to Privacy/Terms while retaining legal reachability; agree how existing Features/How/About/Contact reuse landing sections, adapt the shared system or are deliberately omitted from main navigation. Check actual route UI/flows before declaring new implementation gaps. Coordinate WEB-055 destinations and WEB-001 wishlist separation; no guessed pages or live switch.",
+      "title": "Connected-page ownership needs confirmation",
+      "observation": "Source /features, /how-it-works, /about and /contact exist without a dedicated authoritative website owner located in the inspected website groups/root outlines. S11 now compares the combined Legal & Policies references to Privacy/Terms; legal mapping, content and mobile-state approvals are specifically tracked in WEB-062 rather than duplicated here.",
+      "acceptance": "Agree how Features/How/About/Contact reuse landing sections, adapt the shared design system or are deliberately omitted from main navigation. Complete their actual route UI/flow reviews before declaring implementation gaps. Coordinate WEB-055 destinations and WEB-001 wishlist separation; no guessed pages or live switch. Legal mapping approval remains WEB-062.",
       "evidence": [
         "segments/10-frame-inventory/reference/legal-desktop-owner.txt",
         "segments/10-frame-inventory/reference/legal-mobile-owner.txt",
         "segments/10-frame-inventory/reference/root-layer-inventory.txt",
         "segments/10-frame-inventory/reference/sandbox-page-inventory.txt",
         "segments/09-shared-footer/figma-and-preview.json"
+      ]
+    },
+    {
+      "id": "WEB-059",
+      "segment": "S11 — Legal & Policies / Privacy and Terms",
+      "kind": "confirmed_ui_gap",
+      "status": "open",
+      "title": "Legal hero identity, composition and typography differ",
+      "observation": "Figma desktop/mobile show a shared Legal & Policies hero and Information about your rights, privacy, and use of BONDE supporting copy, inside an inset textured dark panel with vertical lines. Current Privacy and Terms each use the generic PageHero: LEGAL eyebrow, document name as the main title and update date as description, full-width glow/divider and no owning panel treatment. Desktop Figma hero1420×594,radius33; mobile380×371,radius8.83. Figma title is Geist60px/500 with100px line-height desktop,42px/400 in a328×77px box mobile. Current desktop title48px/600/48px; mobile36px/600/40px. Shared font mapping remains WEB-004; header styling/navigation remain WEB-015/016/023/025.",
+      "acceptance": "Restore the shared legal hero and measured desktop/mobile composition after WEB-062 confirms the document/route mapping. Keep document title and updated date in the article hierarchy, preserve page metadata and existing /privacy and /terms reachability, and reconcile the unusual mobile100px inspector leading visually. Reflow naturally on narrow screens; do not force fixed frame heights or alter the approved wishlist form.",
+      "evidence": [
+        "src/components/marketing/page-hero.tsx",
+        "src/components/marketing/legal-page.tsx",
+        "segments/11-legal-policies/reference/desktop-hero-figma-2x.png",
+        "segments/11-legal-policies/reference/mobile-hero-figma-2x.png",
+        "segments/11-legal-policies/reference/legal-heading-match-0.txt",
+        "segments/11-legal-policies/reference/legal-heading-match-1.txt",
+        "segments/11-legal-policies/responsive-metrics.json"
+      ]
+    },
+    {
+      "id": "WEB-060",
+      "segment": "S11 — Legal & Policies / Privacy and Terms",
+      "kind": "confirmed_ui_gap",
+      "status": "open",
+      "title": "Legal article columns, title placement, typography and spacing differ",
+      "observation": "Figma desktop content section is1440×1637 with100px padding. Its1240px introduction row has a295px selector column,20px gap and925px article column. The selector inner list is191×240 with three80px choices. Privacy Policy and the update date are at the article top; article groups have32px gaps. Current pages use a centered768px article shell with704px inner text,64px vertical padding and no in-article document title/date. Figma body is Geist18px/400/100% leading desktop and16px/400/100% mobile, #C8C8C9; current body is16px/24px system sans with a different muted token. Mobile Figma article is358px inside390px section with16px sides and32px gaps; article title34px/500/108%. Current390px viewport has375px content and343px inner text; section headings20px/600/28px. Current longer real copy versus placeholder content explains some height differences and is not itself a clipping defect.",
+      "acceptance": "Match the owning desktop columns, article title/date hierarchy, body and heading scale, colors and spacing using approved content. Coordinate contextual navigation with WEB-061 and shared font correction with WEB-004. Set a readable approved text rhythm rather than blindly copying placeholder100% leading. Retain lists, working contact links, semantic headings, vertical scrolling and compact reflow. Do not shorten legal content to fit Figma fixed heights.",
+      "evidence": [
+        "src/components/marketing/legal-page.tsx",
+        "segments/11-legal-policies/reference/desktop-introduction-inspector.txt",
+        "segments/11-legal-policies/reference/desktop-selector-inspector.txt",
+        "segments/11-legal-policies/reference/desktop-article-inspector.txt",
+        "segments/11-legal-policies/reference/desktop-body-type.txt",
+        "segments/11-legal-policies/reference/mobile-article-inspector.txt",
+        "segments/11-legal-policies/reference/mobile-body-type.txt",
+        "segments/11-legal-policies/reference/mobile-privacy-title-type.txt",
+        "segments/11-legal-policies/responsive-metrics.json"
+      ]
+    },
+    {
+      "id": "WEB-061",
+      "segment": "S11 — Legal & Policies / Privacy and Terms",
+      "kind": "confirmed_flow_gap",
+      "status": "open",
+      "title": "Contextual policy selection and active-document state are missing",
+      "observation": "Desktop Figma has Privacy Policy, Terms of Service and AI Usage Policy choices; Privacy is orange with a right-side indicator. Current pages have only footer Privacy/Terms navigation, with no nearby document selector or active-policy state. The existing footer route switches work, so this is a missing contextual entry/state, not broken legal routes. The mobile reference omits the desktop selector and only shows Privacy content; its intended document switching is unresolved. No independent Terms or AI-policy article state or policy-selector prototype destination was established by this review.",
+      "acceptance": "Provide the approved desktop contextual policy navigation and active-document indication; agree the compact/mobile equivalent in WEB-062 before adding controls not shown in the mobile frame. Preserve addressable /privacy and /terms, direct entry, keyboard operation, focus/reading order, browser Back and legal access from the separate live wishlist. Add an AI-policy destination only after its content and scope are approved; do not link to a dead page or invent policy text.",
+      "evidence": [
+        "src/app/privacy/page.tsx",
+        "src/app/terms/page.tsx",
+        "src/components/marketing/legal-page.tsx",
+        "segments/11-legal-policies/reference/desktop-policy-selector.jpg",
+        "segments/11-legal-policies/reference/desktop-privacy-choice.txt",
+        "segments/11-legal-policies/reference/mobile-content-overview.jpg",
+        "segments/11-legal-policies/link-checks.json",
+        "segments/11-legal-policies/responsive-metrics.json"
+      ]
+    },
+    {
+      "id": "WEB-062",
+      "segment": "S11 — Legal & Policies / Privacy and Terms",
+      "kind": "design_approval",
+      "status": "open",
+      "title": "Legal content, dates and incomplete reference states need approval",
+      "observation": "Figma Privacy content uses Lorem ipsum placeholders, a Feb1,2026 update label and only a subset of article sections. Current Privacy and Terms have substantive copy and later update dates (27October and14October2026); these differences are not automatically defects or permission to restore an older date. Desktop has an AI Usage Policy label but no verified AI-policy article or Terms-selected state in the inspected references. Mobile retains SIMPLE3-STEP SETUP / From Request to Done above Privacy and has no document selector. Both legal frames also include marketing FAQ content already tracked in WEB-047–049.",
+      "acceptance": "Approve final Privacy/Terms wording and dates, combined hero versus separate addressable routes, complete Terms and AI-policy reference/content if wanted, mobile switching and removal/replacement of the unrelated setup heading. Decide whether the marketing FAQ belongs on legal pages while the wishlist is live/separate, coordinating WEB-001/047–049/058. Retain existing legal access until an approved replacement exists. This is a visual/content inventory, not legal advice, legal compliance certification or validation of data-processing/security claims. No legal copy, policy date, consent requirement or route is changed by this audit.",
+      "evidence": [
+        "src/app/privacy/page.tsx",
+        "src/app/terms/page.tsx",
+        "segments/11-legal-policies/reference/desktop-article-outline.txt",
+        "segments/11-legal-policies/reference/desktop-body-type.txt",
+        "segments/11-legal-policies/reference/mobile-article-top.jpg",
+        "segments/11-legal-policies/reference/mobile-content-overview.jpg",
+        "segments/11-legal-policies/reference/mobile-faq.jpg",
+        "segments/11-legal-policies/reference/desktop-policy-selector.jpg"
       ]
     }
   ],

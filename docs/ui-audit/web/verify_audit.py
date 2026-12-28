@@ -14,12 +14,12 @@ assert not subprocess.check_output(['git', 'diff', proof['baseline'], '--', 'src
 assert subprocess.check_output(['git', '-C', '../Bonde-Mobile', 'rev-parse', '--short=8', 'HEAD'], cwd=ROOT, text=True).strip() == proof['mobile_commit']
 assert not subprocess.check_output(['git', '-C', '../Bonde-Mobile', 'status', '--porcelain'], cwd=ROOT)
 audit = json.loads((HERE / 'audit.json').read_text())
-assert len(audit['findings']) == 58
-assert [x['id'] for x in audit['findings']] == [f'WEB-{i:03}' for i in range(1, 59)]
-assert sum(x['status'] == 'open' and x['kind'].startswith('confirmed_') for x in audit['findings']) == 39
+assert len(audit['findings']) == 62
+assert [x['id'] for x in audit['findings']] == [f'WEB-{i:03}' for i in range(1, 63)]
+assert sum(x['status'] == 'open' and x['kind'].startswith('confirmed_') for x in audit['findings']) == 42
 assert {x['id'] for x in audit['findings'] if x['status'] == 'approved_exception'} == {'WEB-007', 'WEB-008', 'WEB-009', 'WEB-013'}
 checklist = (HERE / 'checklist.md').read_text()
-assert len(re.findall(r'^- \[ \] \*\*WEB-', checklist, re.M)) == 54
+assert len(re.findall(r'^- \[ \] \*\*WEB-', checklist, re.M)) == 58
 assert len(re.findall(r'^- \[x\] \*\*WEB-', checklist, re.M)) == 4
 for f in audit['findings']:
     checked = 'x' if f['status'] == 'approved_exception' else ' '
@@ -82,6 +82,18 @@ assert 'Budget-Lockrd Card' in (HERE / 'segments/10-frame-inventory/reference/si
 for item in inventory['assets']:
     assert (HERE / 'segments/10-frame-inventory' / item['image']).is_file()
     assert (HERE / 'segments/10-frame-inventory' / item['inspector']).is_file()
+s11sizes = json.loads((HERE / 'segments/11-legal-policies/responsive-metrics.json').read_text())
+assert len(s11sizes) == 10
+for route in ['privacy','terms']:
+    observations = [x for x in s11sizes if x['url'].endswith('/'+route)]
+    assert [(x['width'],x['height']) for x in observations] == [(1440,1100),(1024,768),(768,1024),(390,844),(320,568)]
+    assert all(x['documentWidth'] <= x['width'] and x['h1']['opacity'] == '1' and x['body']['opacity'] == '1' for x in observations)
+    assert all(x['tabs'] == 0 and not x['faq'] for x in observations)
+    assert all(x['policyNavigation'] == [{'name':'Legal','links':['/privacy','/terms','mailto:usebonde@gmail.com']}] for x in observations)
+s11flows = json.loads((HERE / 'segments/11-legal-policies/link-checks.json').read_text())
+assert s11flows['termsToPrivacy']['url'].endswith('/privacy') and s11flows['privacyToTerms']['url'].endswith('/terms')
+assert s11flows['contactBack']['url'].endswith('/privacy') and s11flows['home']['url'].endswith(':3403/')
+assert all(s11flows[key]['url'].endswith('/contact') and not s11flows[key]['submitted'] for key in ['privacyContact','termsContact'])
 for doc in [HERE / 'checklist.md', *HERE.glob('segments/*/index.html')]:
     text = doc.read_text()
     links = re.findall(r'\]\(([^)]+)\)', text) if doc.suffix == '.md' else re.findall(r'(?:src|href)="([^"]+)"', text)
@@ -89,4 +101,4 @@ for doc in [HERE / 'checklist.md', *HERE.glob('segments/*/index.html')]:
         if link.startswith(('https:', 'http:', '#')):
             continue
         assert (doc.parent / link.split('#')[0]).is_file(), (doc, link)
-print('Verified: S01–S10 audited; 39 open confirmed gaps, 14 decisions, 1 responsive review, 4 approved form exceptions. App source unchanged; signing/deployment deferred.')
+print('Verified: S01–S11 audited; 42 open confirmed gaps, 15 decisions, 1 responsive review, 4 approved form exceptions. App source unchanged; signing/deployment deferred.')
