@@ -19,10 +19,12 @@ This checklist supersedes the older manual-only deployment instructions while th
 - [x] Correct stale local project/team references and validate all four manifests.
 - [x] Retain mobile public staging/main API configuration and defer signing/distribution.
 - [x] Sync all remote application environments (Backend: 85; Admin: 4; Web: 16 scoped records).
-- [ ] Finish the approved 50-record retired-setting cleanup.
+- [x] Remove the approved 50 retired backend records after replacement values are synced.
 - [x] Configure both encrypted release-activation tokens and Mobile staging/main build environments.
-- [ ] Finish local checks, scan new commits, and publish reviewed configuration to staging/main on both remotes.
-- [ ] Remove project ignored-build gates after readiness; verify native branch-triggered deployments.
+- [x] Complete local backend check (1,045 unit + 362 e2e), 53 backend tooling tests, two release-controller tests, Web builds in both modes, and 34 Web HTTP routing tests. Admin lint/type/environment checks pass; its local build hit Google Fonts connectivity, while its public CI build passes.
+- [x] Scan new deployment commits and open staging PRs in all four public repositories.
+- [ ] Merge reviewed configuration to staging/main and synchronize both remotes.
+- [ ] Verify removal of project ignored-build gates and native branch-triggered deployments.
 - [ ] Move the existing domains from the pappy7 Vercel account only after the Bonde candidate deployments pass checks; keep the old projects serving traffic until handoff. Verify staging/main health and the unchanged live wishlist after the move.
 - [ ] Verify automatic queue activation on the published backend release.
 

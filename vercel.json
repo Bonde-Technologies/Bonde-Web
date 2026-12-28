@@ -6,5 +6,6 @@
       "main": true,
       "staging": true
     }
-  }
+  },
+  "installCommand": "npm ci --include=dev"
 }

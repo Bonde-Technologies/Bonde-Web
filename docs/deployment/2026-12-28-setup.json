@@ -61,5 +61,22 @@
     "retired_backend_records": 50,
     "scoped_release_automation": true
   },
-  "domains": "currently owned by pappy7; move only after candidate health verification"
+  "domains": "currently owned by pappy7; move only after candidate health verification",
+  "retired_backend_cleanup": {
+    "removed": 50,
+    "approved": true
+  },
+  "repository_publication": "main/staging histories uploaded for all four projects; latest original remote tips being reconciled",
+  "validation": {
+    "backend_local_gate": "passed: 1045 unit, 362 e2e, migration diff and build",
+    "backend_tooling": 53,
+    "additional_release_controller_tests": 2,
+    "web_build_modes": [
+      "waitlist",
+      "landing"
+    ],
+    "web_http_routing_tests": 34,
+    "environment_tool_tests_per_other_project": 16,
+    "admin_local_build": "blocked by Google Fonts connectivity; public CI build passed"
+  }
 }
