@@ -1,0 +1,481 @@
+{
+  "date": "2026-12-28",
+  "branch": "feat/mobile-figma-ui-remediation",
+  "baseline_commit": "d35511b",
+  "mode": "review_and_documentation_only",
+  "product_code_changed": false,
+  "original_open_count": 37,
+  "already_satisfied_count": 15,
+  "remaining_source_finding_count": 22,
+  "fix_or_verification_groups": 9,
+  "standalone_approvals": 1,
+  "matrix": [
+    {
+      "id": "WEB-005",
+      "title": "Hero title size, weight and width differ",
+      "disposition": "already_satisfied",
+      "group": null,
+      "current_finding": "Desktop wishlist heading now measures Geist 64px/700, 80px leading, 1024×160px, matching the owning reference. Compact type is tracked separately in WEB-014."
+    },
+    {
+      "id": "WEB-006",
+      "title": "Supporting copy is narrower, smaller and darker",
+      "disposition": "already_satisfied",
+      "group": null,
+      "current_finding": "Desktop wishlist supporting copy now measures 20px/30px, 928×60px, #C8C8C9; the historical narrower/darker copy defect is gone."
+    },
+    {
+      "id": "WEB-010",
+      "title": "Surrounding wishlist accents differ; approved form excluded",
+      "disposition": "remaining_consolidated_work",
+      "group": "FIX-01",
+      "current_finding": "The form is approved and intact. Surrounding logo/hero/footer rhythm and backdrop placement still differ. Social circles use #FF4B00, but the Coming soon badge still inherits the old wishlist accent token. Extra page height caused by the four-field form is intentional."
+    },
+    {
+      "id": "WEB-011",
+      "title": "Wishlist surrounding composition differs; expanded form is approved",
+      "disposition": "remaining_consolidated_work",
+      "group": "FIX-01",
+      "current_finding": "The form is approved and intact. Surrounding logo/hero/footer rhythm and backdrop placement still differ. Social circles use #FF4B00, but the Coming soon badge still inherits the old wishlist accent token. Extra page height caused by the four-field form is intentional."
+    },
+    {
+      "id": "WEB-012",
+      "title": "Extra legal/contact footer placement needs review",
+      "disposition": "approval_needed",
+      "group": "APPROVAL-01",
+      "current_finding": "The wishlist adds Privacy, Terms and Contact below the social/copyright block; those three links are absent from the minimal owning frame. Their destinations are real and form reassurance remains approved."
+    },
+    {
+      "id": "WEB-014",
+      "title": "Responsive wishlist variants need explicit design reconciliation",
+      "disposition": "remaining_consolidated_work",
+      "group": "FIX-09",
+      "current_finding": "Both homepages have no document overflow or off-screen headings/controls at320,390,768,1024,1440px. No dedicated mobile wishlist owner exists; its surrounding type/layout is an adaptation. Native 200% browser/text enlargement and physical-device keyboard behavior have not been signed off. Current compact reflow must survive the typography/card fixes above."
+    },
+    {
+      "id": "WEB-015",
+      "title": "Header shell, placement and control styling differ",
+      "disposition": "remaining_consolidated_work",
+      "group": "FIX-02",
+      "current_finding": "The correct composition exists, but header/logo placement and scale, desktop tracking/color and mobile title-to-copy spacing remain different. Desktop h1 tracking is -1px versus the inspected 0%. The mobile title adds a 14px gap before its peach line. Original phone artwork meets the CSS backdrop with a visible horizontal seam; the reference texture/vertical lines are not carried through the whole background."
+    },
+    {
+      "id": "WEB-016",
+      "title": "Primary navigation and FAQ destination are absent",
+      "disposition": "already_satisfied",
+      "group": null,
+      "current_finding": "Desktop/mobile section links and real targets exist. Mobile FAQ activation by Enter closes the menu, settles at the FAQ, and next Tab reaches Let’s talk. Escape restores Open menu focus. BODY focus during native fragment navigation is not recorded as a broken handoff because sequential focus resumes at the target."
+    },
+    {
+      "id": "WEB-017",
+      "title": "Hero headline, supporting copy and introduction badge differ",
+      "disposition": "already_satisfied",
+      "group": null,
+      "current_finding": "The exact main hero title/supporting copy and desktop introduction badge are present; the introduction badge is hidden on mobile. Remaining geometry/backdrop differences are WEB-015/018/019/021."
+    },
+    {
+      "id": "WEB-018",
+      "title": "Hero typography, alignment and color hierarchy differ",
+      "disposition": "remaining_consolidated_work",
+      "group": "FIX-02",
+      "current_finding": "The correct composition exists, but header/logo placement and scale, desktop tracking/color and mobile title-to-copy spacing remain different. Desktop h1 tracking is -1px versus the inspected 0%. The mobile title adds a 14px gap before its peach line. Original phone artwork meets the CSS backdrop with a visible horizontal seam; the reference texture/vertical lines are not carried through the whole background."
+    },
+    {
+      "id": "WEB-019",
+      "title": "Hero layout and vertical composition differ",
+      "disposition": "remaining_consolidated_work",
+      "group": "FIX-02",
+      "current_finding": "The correct composition exists, but header/logo placement and scale, desktop tracking/color and mobile title-to-copy spacing remain different. Desktop h1 tracking is -1px versus the inspected 0%. The mobile title adds a 14px gap before its peach line. Original phone artwork meets the CSS backdrop with a visible horizontal seam; the reference texture/vertical lines are not carried through the whole background."
+    },
+    {
+      "id": "WEB-020",
+      "title": "Generic wallet panel replaces Figma app artwork",
+      "disposition": "already_satisfied",
+      "group": null,
+      "current_finding": "Original Home/AI/card composition replaces the generic wallet panel. Artwork crop/blending issues remain in WEB-019/021 rather than a duplicate missing-artwork item."
+    },
+    {
+      "id": "WEB-021",
+      "title": "Hero backdrop and surfaces differ",
+      "disposition": "remaining_consolidated_work",
+      "group": "FIX-02",
+      "current_finding": "The correct composition exists, but header/logo placement and scale, desktop tracking/color and mobile title-to-copy spacing remain different. Desktop h1 tracking is -1px versus the inspected 0%. The mobile title adds a 14px gap before its peach line. Original phone artwork meets the CSS backdrop with a visible horizontal seam; the reference texture/vertical lines are not carried through the whole background."
+    },
+    {
+      "id": "WEB-022",
+      "title": "Main-site action palette and geometry differ",
+      "disposition": "already_satisfied",
+      "group": null,
+      "current_finding": "Main actions use the vivid #FF4B00 pill styling and actual store badge artwork. The approved wishlist controls retain #FF5722. Remaining shell dimensions are WEB-015."
+    },
+    {
+      "id": "WEB-024",
+      "title": "Get started destination needs pre-release intent",
+      "disposition": "already_satisfied",
+      "group": null,
+      "current_finding": "Get started and acquisition point to https://www.usebonde.com/#waitlist, with a real form anchor in the separate wishlist target. This is an honest pre-release destination, not account creation."
+    },
+    {
+      "id": "WEB-025",
+      "title": "Theme selector and light/system variants are app-only adaptations",
+      "disposition": "already_satisfied",
+      "group": null,
+      "current_finding": "The rendered website is forced dark and has no theme selector. No light/system design work is required for the canonical dark Figma treatment."
+    },
+    {
+      "id": "WEB-026",
+      "title": "Store badges and release destinations remain deferred",
+      "disposition": "already_satisfied",
+      "group": null,
+      "current_finding": "Both hero and closing CTA render the original store badge artwork with Coming soon when URLs are unavailable. This satisfies the current pre-release state; verified store URLs, native signing and publication remain deferred release tasks, not missing pre-release buttons."
+    },
+    {
+      "id": "WEB-027",
+      "title": "Steps section is in the wrong page position",
+      "disposition": "already_satisfied",
+      "group": null,
+      "current_finding": "Current order is Hero → From Request to Done → More Than a Wallet → Cards → AI → FAQ → Closing CTA, then shared footer. Steps are immediately after the hero."
+    },
+    {
+      "id": "WEB-028",
+      "title": "Three-step purchase story is replaced by four account-setup steps",
+      "disposition": "already_satisfied",
+      "group": null,
+      "current_finding": "The three purchase-story titles/descriptions, eyebrow and summary replace the old four account-setup steps. Remaining card appearance is WEB-029–032; unconditional instant/safety claims remain WEB-033."
+    },
+    {
+      "id": "WEB-029",
+      "title": "Introduction alignment, hierarchy and typography differ",
+      "disposition": "remaining_consolidated_work",
+      "group": "FIX-03",
+      "current_finding": "The three-step story is restored. Mobile CSS explicitly removes the reference card borders, radius and background; numerals are blurred text rather than the original textured artwork. Mobile summary/body are 14px and titles 28px; the reference visibly uses larger text and enclosed cards. Desktop spacing/type and section padding still need a measured finish (104px implementation versus the recorded 100px reference padding)."
+    },
+    {
+      "id": "WEB-030",
+      "title": "Outlined purchase cards and responsive proportions are absent",
+      "disposition": "remaining_consolidated_work",
+      "group": "FIX-03",
+      "current_finding": "The three-step story is restored. Mobile CSS explicitly removes the reference card borders, radius and background; numerals are blurred text rather than the original textured artwork. Mobile summary/body are 14px and titles 28px; the reference visibly uses larger text and enclosed cards. Desktop spacing/type and section padding still need a measured finish (104px implementation versus the recorded 100px reference padding)."
+    },
+    {
+      "id": "WEB-031",
+      "title": "Large textured step numerals are replaced by small circles",
+      "disposition": "remaining_consolidated_work",
+      "group": "FIX-03",
+      "current_finding": "The three-step story is restored. Mobile CSS explicitly removes the reference card borders, radius and background; numerals are blurred text rather than the original textured artwork. Mobile summary/body are 14px and titles 28px; the reference visibly uses larger text and enclosed cards. Desktop spacing/type and section padding still need a measured finish (104px implementation versus the recorded 100px reference padding)."
+    },
+    {
+      "id": "WEB-032",
+      "title": "Section width, spacing, height and surface treatment differ",
+      "disposition": "remaining_consolidated_work",
+      "group": "FIX-03",
+      "current_finding": "The three-step story is restored. Mobile CSS explicitly removes the reference card borders, radius and background; numerals are blurred text rather than the original textured artwork. Mobile summary/body are 14px and titles 28px; the reference visibly uses larger text and enclosed cards. Desktop spacing/type and section padding still need a measured finish (104px implementation versus the recorded 100px reference padding)."
+    },
+    {
+      "id": "WEB-033",
+      "title": "Instant card/provisioning and payment-safety claims need product reconciliation",
+      "disposition": "remaining_consolidated_work",
+      "group": "FIX-08",
+      "current_finding": "Visible Figma copy still says cards are made instantly and AI handles checkout; AI subscription/reminder claims and embedded flight/automated-transfer imagery exceed the validated assisted flow. Feature grammar and naira headings with dollar-denominated illustrations remain unresolved. Shared metadata also still describes instant transfers. The approved FAQ is more cautious than these claims."
+    },
+    {
+      "id": "WEB-034",
+      "title": "Four feature themes and section copy are replaced by six different cards",
+      "disposition": "already_satisfied",
+      "group": null,
+      "current_finding": "Four owning feature themes, labels and descriptions replace the unrelated six-card narrative. Grammar/capability/currency questions remain WEB-040."
+    },
+    {
+      "id": "WEB-035",
+      "title": "Asymmetric illustrated panel layout is replaced by a uniform icon grid",
+      "disposition": "remaining_consolidated_work",
+      "group": "FIX-04",
+      "current_finding": "The four-panel narrative is present, but phone scale/crop and text placement in the AI panel differ; lower panel proportions and spacing remain off. The rules strip uses a clover glyph in place of the source shield. Mobile panel title/body wrapping and artwork balance differ; source textures and panel outlines remain approximations. At the checked desktop content width the section is 1267px tall versus the reference 1190px; this diagnoses composition, not a fixed-height requirement."
+    },
+    {
+      "id": "WEB-036",
+      "title": "Card, phone, spending bar and approval artwork are missing",
+      "disposition": "remaining_consolidated_work",
+      "group": "FIX-04",
+      "current_finding": "The four-panel narrative is present, but phone scale/crop and text placement in the AI panel differ; lower panel proportions and spacing remain off. The rules strip uses a clover glyph in place of the source shield. Mobile panel title/body wrapping and artwork balance differ; source textures and panel outlines remain approximations. At the checked desktop content width the section is 1267px tall versus the reference 1190px; this diagnoses composition, not a fixed-height requirement."
+    },
+    {
+      "id": "WEB-037",
+      "title": "Heading alignment, typography and feature-label hierarchy differ",
+      "disposition": "remaining_consolidated_work",
+      "group": "FIX-04",
+      "current_finding": "The four-panel narrative is present, but phone scale/crop and text placement in the AI panel differ; lower panel proportions and spacing remain off. The rules strip uses a clover glyph in place of the source shield. Mobile panel title/body wrapping and artwork balance differ; source textures and panel outlines remain approximations. At the checked desktop content width the section is 1267px tall versus the reference 1190px; this diagnoses composition, not a fixed-height requirement."
+    },
+    {
+      "id": "WEB-038",
+      "title": "Section spacing, panel surfaces and decorative treatment differ",
+      "disposition": "remaining_consolidated_work",
+      "group": "FIX-04",
+      "current_finding": "The four-panel narrative is present, but phone scale/crop and text placement in the AI panel differ; lower panel proportions and spacing remain off. The rules strip uses a clover glyph in place of the source shield. Mobile panel title/body wrapping and artwork balance differ; source textures and panel outlines remain approximations. At the checked desktop content width the section is 1267px tall versus the reference 1190px; this diagnoses composition, not a fixed-height requirement."
+    },
+    {
+      "id": "WEB-039",
+      "title": "Feature titles are absent from heading navigation",
+      "disposition": "already_satisfied",
+      "group": null,
+      "current_finding": "All four feature titles are h3 under the section h2, in narrative order. Illustrated approval buttons are images, not live financial actions."
+    },
+    {
+      "id": "WEB-040",
+      "title": "Feature claims, copy accuracy and illustrated currencies need reconciliation",
+      "disposition": "remaining_consolidated_work",
+      "group": "FIX-08",
+      "current_finding": "Visible Figma copy still says cards are made instantly and AI handles checkout; AI subscription/reminder claims and embedded flight/automated-transfer imagery exceed the validated assisted flow. Feature grammar and naira headings with dollar-denominated illustrations remain unresolved. Shared metadata also still describes instant transfers. The approved FAQ is more cautious than these claims."
+    },
+    {
+      "id": "WEB-043",
+      "title": "Mobile carousel prototype settings conflict with the visible horizontal composition",
+      "disposition": "remaining_consolidated_work",
+      "group": "FIX-05",
+      "current_finding": "Original card art is now present and last-card keyboard access works. The current phone layout still shows desktop-style arrows and consumes about624px versus the 504px reference section. Source phone artwork/card text sizing and gaps also differ. Figma prototype metadata conflicts with its horizontal composition and does not establish a reliable auto-loop target."
+    },
+    {
+      "id": "WEB-045",
+      "title": "Dedicated Beyond Manual Payment section is missing",
+      "disposition": "remaining_consolidated_work",
+      "group": "FIX-06",
+      "current_finding": "The dedicated section is implemented. Remaining differences are row icon/text spacing, small body type/wrapping, dividers, headline-to-list spacing and phone scale/crop. Mobile reference retains the rule below the final row; current CSS removes the last divider. Copy capability issues are grouped once under FIX-08."
+    },
+    {
+      "id": "WEB-046",
+      "title": "AI checkout, subscriptions and mockup capability claims need reconciliation",
+      "disposition": "remaining_consolidated_work",
+      "group": "FIX-08",
+      "current_finding": "Visible Figma copy still says cards are made instantly and AI handles checkout; AI subscription/reminder claims and embedded flight/automated-transfer imagery exceed the validated assisted flow. Feature grammar and naira headings with dollar-denominated illustrations remain unresolved. Shared metadata also still describes instant transfers. The approved FAQ is more cautious than these claims."
+    },
+    {
+      "id": "WEB-050",
+      "title": "Closing CTA copy, type hierarchy and text alignment differ",
+      "disposition": "already_satisfied",
+      "group": null,
+      "current_finding": "The closing eyebrow/headline, left desktop/centered mobile alignment and measured 62px/108% desktop and 34px/108% mobile heading are present. Residual panel/artwork/crop differences are WEB-051."
+    },
+    {
+      "id": "WEB-051",
+      "title": "Closing CTA panel, phone artwork and store-action composition differ",
+      "disposition": "remaining_consolidated_work",
+      "group": "FIX-07",
+      "current_finding": "The orange panel and headline are restored, but the phone is oversized/offset relative to the reference and its rectangular crop creates a seam against the recreated orange background. Radius, padding and background grain differ. Coming soon labels and the added wishlist action are intentional pre-release additions and account for some extra height."
+    },
+    {
+      "id": "WEB-057",
+      "title": "Non-rendering pricing/positioning and Sandbox alternatives need canonical scope",
+      "disposition": "already_satisfied",
+      "group": null,
+      "current_finding": "The canonical owner still renders eight sections including its footer. Problem and positioning and Prcing remain muted/non-rendering; Sandbox alternatives are not canonical missing sections. Keep them excluded. This does not approve any Bonde pricing, billing or template-derived features."
+    }
+  ],
+  "groups": [
+    {
+      "id": "FIX-01",
+      "title": "Wishlist surroundings only",
+      "ids": [
+        10,
+        11
+      ],
+      "kind": "fix",
+      "observed": "The form is approved and intact. Surrounding logo/hero/footer rhythm and backdrop placement still differ. Social circles use #FF4B00, but the Coming soon badge still inherits the old wishlist accent token. Extra page height caused by the four-field form is intentional.",
+      "action": "Align the surrounding logo/badge/heading spacing and backdrop to the desktop owner; scope remaining accent changes outside .approved-wishlist-form. Keep the longer natural document and all form states.",
+      "acceptance": "Reference comparison at 1440px plus natural reflow at 320,390,768,1024px; source hashes and every previously captured form field/button style still equal the approved baseline.",
+      "evidence": [
+        "wishlist-figma-current-1440.jpg",
+        "wishlist-metrics.json",
+        "form-preservation.json"
+      ]
+    },
+    {
+      "id": "FIX-02",
+      "title": "Header and hero finish",
+      "ids": [
+        15,
+        18,
+        19,
+        21
+      ],
+      "kind": "fix",
+      "observed": "The correct composition exists, but header/logo placement and scale, desktop tracking/color and mobile title-to-copy spacing remain different. Desktop h1 tracking is -1px versus the inspected 0%. The mobile title adds a 14px gap before its peach line. Original phone artwork meets the CSS backdrop with a visible horizontal seam; the reference texture/vertical lines are not carried through the whole background.",
+      "action": "Match header bounds, wordmark sizing, title hierarchy/spacing and artwork placement from the owner frames; blend the original textured backdrop continuously into the artwork. Preserve Coming soon and honest wishlist acquisition.",
+      "acceptance": "Desktop/mobile owner comparisons without a crop seam or distorted art; match measured 72px/400/100px desktop and 42px/110% phone title, with compact interpolation and no off-screen content.",
+      "evidence": [
+        "hero-title-figma-current-1440.jpg",
+        "hero-title-figma-current-390.jpg",
+        "main-metrics.json"
+      ]
+    },
+    {
+      "id": "FIX-03",
+      "title": "From Request to Done cards and density",
+      "ids": [
+        29,
+        30,
+        31,
+        32
+      ],
+      "kind": "fix",
+      "observed": "The three-step story is restored. Mobile CSS explicitly removes the reference card borders, radius and background; numerals are blurred text rather than the original textured artwork. Mobile summary/body are 14px and titles 28px; the reference visibly uses larger text and enclosed cards. Desktop spacing/type and section padding still need a measured finish (104px implementation versus the recorded 100px reference padding).",
+      "action": "Restore enclosed mobile cards, original textured numerals and measured title/body hierarchy, gaps, subtle surfaces and padding at both owner sizes. Use intrinsic height, not a hard-coded section height.",
+      "acceptance": "Three outlined cards on desktop, three stacked enclosed cards on mobile, exact numeral artwork and correct reading order. Reflow at intermediate widths without clipped body copy.",
+      "evidence": [
+        "how-it-works-figma-current-1440.jpg",
+        "how-it-works-figma-current-390.jpg",
+        "main-metrics.json"
+      ]
+    },
+    {
+      "id": "FIX-04",
+      "title": "More Than a Wallet panels and artwork",
+      "ids": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "kind": "fix",
+      "observed": "The four-panel narrative is present, but phone scale/crop and text placement in the AI panel differ; lower panel proportions and spacing remain off. The rules strip uses a clover glyph in place of the source shield. Mobile panel title/body wrapping and artwork balance differ; source textures and panel outlines remain approximations. At the checked desktop content width the section is 1267px tall versus the reference 1190px; this diagnoses composition, not a fixed-height requirement.",
+      "action": "Reconcile individual panel geometry, phone crop, real shield/rule-strip icon, heading/label/body hierarchy and textured surfaces. Keep the original illustrative card, spending bar and approval artwork as noninteractive media.",
+      "acceptance": "Match the asymmetric desktop and four-panel mobile composition while allowing text to grow. Compare every panel, not only the section title; remove invented glyphs and avoid duplicate art strips.",
+      "evidence": [
+        "features-figma-current-1440.jpg",
+        "features-figma-current-390.jpg",
+        "main-metrics.json"
+      ]
+    },
+    {
+      "id": "FIX-05",
+      "title": "Mobile cards presentation and browsing",
+      "ids": [
+        43
+      ],
+      "kind": "fix_with_reference_ambiguity",
+      "observed": "Original card art is now present and last-card keyboard access works. The current phone layout still shows desktop-style arrows and consumes about624px versus the 504px reference section. Source phone artwork/card text sizing and gaps also differ. Figma prototype metadata conflicts with its horizontal composition and does not establish a reliable auto-loop target.",
+      "action": "Match the mobile card width, art scale, type, peek and spacing; remove desktop-style arrows from the phone composition while retaining focusable keyboard browsing. Keep manual horizontal scroll/swipe, stable ends and reduced-motion support; do not copy the conflicting 800ms auto-scroll.",
+      "acceptance": "Phone layout matches the visible owner, every card is reachable through manual/keyboard browsing, resize updates control state, and enlarged text is not clipped. Manual browsing is the proposed reconciliation; no automatic movement is required for this pass.",
+      "evidence": [
+        "cards-title-figma-current-390.jpg",
+        "navigation-checks.json",
+        "../14-remaining-gaps/flow-checks.json"
+      ]
+    },
+    {
+      "id": "FIX-06",
+      "title": "AI section density and row treatment",
+      "ids": [
+        45
+      ],
+      "kind": "fix",
+      "observed": "The dedicated section is implemented. Remaining differences are row icon/text spacing, small body type/wrapping, dividers, headline-to-list spacing and phone scale/crop. Mobile reference retains the rule below the final row; current CSS removes the last divider. Copy capability issues are grouped once under FIX-08.",
+      "action": "Match row type/gaps/dividers and phone placement against the full mobile export and desktop owner while retaining real headings and decorative phone controls.",
+      "acceptance": "Every row and final divider match the owner treatment, phone remains proportional, and the section reflows at compact/tablet sizes. No website chat or new purchase integration added.",
+      "evidence": [
+        "ai-figma-current-1440.jpg",
+        "ai-figma-current-390.jpg",
+        "main-metrics.json"
+      ]
+    },
+    {
+      "id": "FIX-07",
+      "title": "Closing CTA artwork, texture and pre-release reflow",
+      "ids": [
+        51
+      ],
+      "kind": "fix",
+      "observed": "The orange panel and headline are restored, but the phone is oversized/offset relative to the reference and its rectangular crop creates a seam against the recreated orange background. Radius, padding and background grain differ. Coming soon labels and the added wishlist action are intentional pre-release additions and account for some extra height.",
+      "action": "Match original texture, panel corners/padding and phone scale/position without stretching a crop. Accommodate the honest pre-release controls in natural height; do not force the source 667px phone section to clip those controls.",
+      "acceptance": "No rectangular art seam; reference-equivalent phone framing and texture on desktop/mobile, with all pre-release actions visible and correctly routed.",
+      "evidence": [
+        "closing-title-figma-current-1440.jpg",
+        "closing-title-figma-current-390.jpg"
+      ]
+    },
+    {
+      "id": "FIX-08",
+      "title": "One truthful marketing copy and illustration pass",
+      "ids": [
+        33,
+        40,
+        46
+      ],
+      "kind": "copy_and_capability_reconciliation",
+      "observed": "Visible Figma copy still says cards are made instantly and AI handles checkout; AI subscription/reminder claims and embedded flight/automated-transfer imagery exceed the validated assisted flow. Feature grammar and naira headings with dollar-denominated illustrations remain unresolved. Shared metadata also still describes instant transfers. The approved FAQ is more cautious than these claims.",
+      "action": "Use truthful pre-release/assisted-flow wording consistently across steps, feature panels, AI rows, metadata and image descriptions. Qualify availability/eligibility and approval; remove unconditional automation/security claims. Label artwork as an illustrative intended experience or replace unsupported embedded feature claims using approved existing product visuals. Correct grammar once across all surfaces; keep dollar illustrations clearly illustrative unless currency replacement is explicitly chosen.",
+      "acceptance": "No promise of unconditional instant issuance, automatic retail checkout, flight/price-watch or delivered reminders without evidence. Text, artwork captions and FAQ agree. No provider integrations or financial actions added just to satisfy a marketing image.",
+      "evidence": [
+        "../14-remaining-gaps/after-main-1440.jpg",
+        "main-metrics.json",
+        "../../asset-provenance.json"
+      ]
+    },
+    {
+      "id": "FIX-09",
+      "title": "One final responsive and accessibility verification",
+      "ids": [
+        14
+      ],
+      "kind": "verification_and_adaptation_review",
+      "observed": "Both homepages have no document overflow or off-screen headings/controls at320,390,768,1024,1440px. No dedicated mobile wishlist owner exists; its surrounding type/layout is an adaptation. Native 200% browser/text enlargement and physical-device keyboard behavior have not been signed off. Current compact reflow must survive the typography/card fixes above.",
+      "action": "After all fixes, repeat the complete gallery and one keyboard/200% enlargement/short-screen/reduced-motion pass across the main and wishlist targets. Keep the approved form untouched; exercise menu Escape/focus, section targets, FAQ and first/last-card access as a single regression pass.",
+      "acceptance": "No clipping or hidden essential controls, visible focus, natural scroll and complete content at enlarged text. Record a clear final visual decision for the adapted wishlist surroundings. This row is verification, not a new mobile-app reconciliation.",
+      "evidence": [
+        "main-metrics.json",
+        "wishlist-metrics.json",
+        "keyboard-navigation.json",
+        "form-preservation.json"
+      ]
+    },
+    {
+      "id": "APPROVAL-01",
+      "title": "Retain the wishlist legal/support footer extension",
+      "ids": [
+        12
+      ],
+      "kind": "approval",
+      "observed": "The wishlist adds Privacy, Terms and Contact below the social/copyright block; those three links are absent from the minimal owning frame. Their destinations are real and form reassurance remains approved.",
+      "action": "Recommended decision: retain these useful legal/support links in the adapted footer and approve its final position after FIX-01. This is the sole remaining standalone design approval; it is not a request to change the form.",
+      "acceptance": "Final gallery explicitly shows the extra footer row and records the user decision, with legal access retained.",
+      "evidence": [
+        "wishlist-figma-current-1440.jpg",
+        "wishlist-390.jpg"
+      ]
+    }
+  ],
+  "release_gates": [
+    {
+      "id": "RELEASE-01",
+      "status": "configuration_decision_before_deployment",
+      "title": "Separate production origins and acquisition routing",
+      "details": "www.usebonde.com remains the live wishlist. Choose the separate main-website origin/hosting target, then set its NEXT_PUBLIC_SITE_URL and the wishlist origin correctly before the eventual release. Current no-secret preview intentionally falls back to localhost; do not publish that canonical/sitemap origin. This is release configuration, not an instruction to switch the live root."
+    },
+    {
+      "id": "RELEASE-02",
+      "status": "acceptance_before_deployment",
+      "title": "Production website form delivery",
+      "details": "Production API proxy and support destination must be configured for the chosen target. Valid wishlist signup/duplicate/error/confirmation-mail and Contact delivery have not been exercised. The approved form UI and collection contract stay unchanged. Local read-only route passes do not establish production delivery. No valid submission or email sent in this sweep."
+    },
+    {
+      "id": "RELEASE-03",
+      "status": "deferred_by_user",
+      "title": "Native signing, association verification, app stores and providers",
+      "details": "Android signing fingerprint/Apple association and store destinations remain deferred, as do native/provider acceptance groups skipped by the user. Store badges can remain Coming soon for a pre-release website. These are required before representing native/store/provider functionality as released, not a demand to sign or deploy during this UI review."
+    },
+    {
+      "id": "RELEASE-04",
+      "status": "deployment_deferred",
+      "title": "Final visual acceptance and deliberate publication",
+      "details": "Complete FIX-01–09 as one implementation pass, review desktop/mobile/enlarged-text gallery once, record APPROVAL-01, and rerun both production targets and boundary checks. Website publication and mobile signing remain separately deferred; no production changes, push or deployment are performed by this review."
+    }
+  ],
+  "evidence_scope": {
+    "fresh_figma": "Canonical desktop owner revisited in browser; full mobile original390×8283 PNG exported, temporary setting removed, no geometry/text edited. Existing retained desktop original and measured inspector files reused. Initial mobile-owner screenshot shows enclosing913px section, not390px child; final mobile export/inspector identifies1654:56281 correctly.",
+    "fresh_preview": "Existing isolated production builds; source/assets byte-identical to d35511b in both targets. Five homepage widths each; no document overflow or off-screen non-carousel headings/controls.",
+    "images": "Off-screen Category/Budget card lazy images need not load before being brought into view; these are not recorded as broken assets. S14 records all six loaded and first/last-card tests. Full-page screenshots retain original crop differences; comparison is review evidence, not pixel-diff certification.",
+    "zoom": "200% text/browser enlargement and physical-device input remain final acceptance under FIX-09; not claimed as tested.",
+    "forms": "No source/behavior edits or valid submissions. Approved form sources and all previously captured properties match at all five widths.",
+    "routing": "13 site-boundary and21 read-only app-link tests passed against production builds.",
+    "deployment": "No signing, push, publishing, hosting switch or deployment."
+  }
+}
