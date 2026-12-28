@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-28",
+  "approved_visual_commit": "2da535fcf349d526de7a9a1e200e7363800c9b78",
+  "visual_approval": "I approve the visuals.",
+  "hosting_instruction": "we already have an env that allows us switch between the main and wishlist, keep it that way",
+  "merge_instruction": "just merge the branches to staging and main appropraietly for now",
+  "scope": "Approve S18 visuals, preserve existing NEXT_PUBLIC_SITE_MODE switch and merge the current website branch through staging into main. Do not create separate hosting/projects or require a new origin for this merge.",
+  "wishlist_form": "unchanged",
+  "live_mode": "waitlist; no environment edits",
+  "signing": "deferred",
+  "deployment": "deferred",
+  "push_and_merge": "authorized by the subsequent merge instruction",
+  "hosted_access_and_delivery_acceptance": "deferred; not certified by the merge"
+}

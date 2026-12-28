@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-28",
+  "source_baseline_commit": "2da535f",
+  "branch": "feat/mobile-figma-ui-remediation",
+  "visuals": "user_approved",
+  "hosting_strategy": "existing_build_time_environment_switch",
+  "separate_main_project_or_origin_required_for_this_merge": false,
+  "new_separate_hosting_tooling": "removed before commit after user clarification",
+  "existing_site_mode_contract": {
+    "default": "waitlist",
+    "main": "landing",
+    "environment_variable": "NEXT_PUBLIC_SITE_MODE",
+    "rebuild_required_to_change_rendered_homepage": true,
+    "live_mode_not_changed": true
+  },
+  "github_preflight": {
+    "repository": "pappycoder/Bonde-Web",
+    "push_permission": true,
+    "remote_main": "1f95676917ce7ddb4ab2cca786e771571a756757",
+    "remote_staging": "20dd4b1",
+    "local_merge_tree_main": "clean",
+    "local_merge_tree_staging": "clean",
+    "VERCEL_AUTO_DEPLOY": "false",
+    "production_secret_names_present": [
+      "BONDE_ENV_JSON",
+      "VERCEL_TOKEN"
+    ],
+    "secret_contents_read": false
+  },
+  "merge_sequence": [
+    "Current approved website branch to staging via pull request; wait for its required CI jobs",
+    "Staging to main via pull request; wait for CI before merge"
+  ],
+  "authoritative_merge_results": "GitHub pull-request merge events and checks linked in the execution section of checklist.md; no deployment inferred from merges",
+  "constraints": [
+    "No form or UI changes",
+    "Keep the live wishlist and existing build-mode separation",
+    "No public origin/project/env changes",
+    "No Vercel denied-read retries or credential workaround",
+    "No signing, workflow dispatch, manual deployment or enabling automatic deployment"
+  ],
+  "deferred_release_checks": [
+    "Vercel hosted settings/access verification: last S17 reads denied; no access correction confirmed",
+    "Controlled wishlist/Contact/email delivery acceptance not executed",
+    "Publishing local route/sitemap boundary fixes to live awaits later deployment authorization",
+    "Mobile signing/store/provider/native acceptance remain deferred"
+  ],
+  "all_previous_product_and_context_source_hashes_unchanged": true,
+  "product_code_changed": false,
+  "deployment": "not_performed",
+  "mobile_signing": "deferred"
+}

@@ -3,7 +3,7 @@
   "website_baseline": "f7070018e699bfa796f69aed9c9a38b78e4a1cbc",
   "branch": "feat/mobile-figma-ui-remediation",
   "mode": "implementation_local_review_no_deployment",
-  "scope": "S18 resolves the three residual visual findings together, using original Figma assets and measured geometry.59 locally resolved and4 protected form exceptions;0 open implementation findings. Final user visual acceptance and the five release gates remain separate. No signing or deployment.",
+  "scope": "S19 records explicit user approval of S18 visuals and the decision to keep the existing build-time environment switch. User authorizes website branch integration through staging into main; signing/deployment and hosted/provider delivery verification remain deferred. No application changes.",
   "authority": "checklist.md is the single live checklist; this JSON is a dated evidence snapshot.",
   "live_url": "https://www.usebonde.com/",
   "constraints": [
@@ -1705,5 +1705,6 @@
     }
   ],
   "baseline_notice": "Finding observations describe the audit baseline f7070018; remediation fields and S13 captures describe the current implementation.",
-  "latest_review": "segments/18-final-visual-fix/implementation.json"
+  "latest_review": "segments/19-hosting-readiness/readiness.json",
+  "final_visual_approval": "approvals/2026-12-28-final-visuals-and-release-strategy.json"
 }

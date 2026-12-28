@@ -259,4 +259,14 @@ for name in ['website-build.log','wishlist-build.log']:
 for name,count in [('site-boundary-tests.log',13),('app-link-tests.log',21)]:
     log = (s18 / name).read_text(); assert f'# pass {count}' in log and '# fail 0' in log
 assert hashlib.sha256((ROOT / 'public/design/hero-background-desktop.png').read_bytes()).hexdigest() == finish18['figma']['export_sha256']
-print('Verified S01–S18: all3 final visual gaps locally resolved;59 resolved findings and4 protected form exceptions;22 fresh responsive observations,34 routing tests, both production builds. Form/mobile unchanged; five release gates remain; no signing/deployment.')
+s19 = HERE / 'segments/19-hosting-readiness'
+integration = json.loads((s19 / 'readiness.json').read_text())
+assert integration['visuals'] == 'user_approved'
+assert integration['hosting_strategy'] == 'existing_build_time_environment_switch'
+assert integration['separate_main_project_or_origin_required_for_this_merge'] is False
+assert integration['product_code_changed'] is False and integration['deployment'] == 'not_performed'
+assert integration['github_preflight']['VERCEL_AUTO_DEPLOY'] == 'false'
+assert not (ROOT / 'deployment/hosting-targets.json').exists()
+approval19 = json.loads((HERE / 'approvals/2026-12-28-final-visuals-and-release-strategy.json').read_text())
+assert approval19['approved_visual_commit'].startswith('2da535f') and approval19['deployment'] == 'deferred'
+print('Verified S01–S19: visuals user-approved;59 locally resolved findings and4 form exceptions. Existing environment switch retained; application/form/mobile hashes unchanged. Branch integration authorized; signing/deployment and hosted/delivery checks deferred.')

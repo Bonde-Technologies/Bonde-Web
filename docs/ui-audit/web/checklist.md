@@ -1,3 +1,32 @@
+# Website UI audit — approved visuals and branch integration
+
+Updated **28 December 2026**. User approved the S18 visuals (`2da535f`) and then instructed: **“we already have an env that allows us switch between the main and wishlist, keep it that way”** and **“just merge the branches to staging and main appropraietly for now.”**
+
+**Current UI register:0 open implementation findings,59 resolved locally,4 approved form exceptions. Final visuals are user-approved.** The existing `NEXT_PUBLIC_SITE_MODE` build-time switch is retained: `waitlist` remains the default/live configuration and `landing` remains the main website build. No separate project/origin is required for this branch integration. The proposed separate-hosting tooling from this turn was removed before commit, following the user’s clarification.
+
+[Recorded approval and release strategy](approvals/2026-12-28-final-visuals-and-release-strategy.json) · [S19 integration preflight](segments/19-hosting-readiness/readiness.json) · [Approved before/after and Figma gallery](segments/18-final-visual-fix/index.html).
+
+## Integration and release disposition
+
+- [x] **Visual acceptance:** S18 hero, feature-panel and AI compositions approved; no additional UI changes made here. The wishlist form and all previous application/context source hashes remain unchanged.
+- [x] **Hosting strategy:** retain existing environment switch and mode-aware routing. The earlier independent main-host/origin requirement is superseded by the user’s explicit instruction; do not introduce a new public address, Vercel project or target policy.
+- [x] **Merge preflight:** GitHub reports push permission. Refreshed `main`/`staging` merge-tree checks are clean. `VERCEL_AUTO_DEPLOY=false`; repository Vercel Git deployment configuration remains disabled. No environment values or hosted settings changed.
+- **Authorized integration:** approved website branch → `staging`, then `staging` → `main`, using pull requests and successful CI before each merge. GitHub merge events/checks are the authoritative execution results; see links below when available. No mobile repository merge is included in this website task.
+- **Signing and deployment remain deferred:** merging/pushing is authorized by the latest instruction. No deploy command, workflow dispatch, mode switch, domain change, hosted configuration write or signing action is authorized or performed.
+
+## Deferred before any later deployment
+
+- [ ] **Hosted access/settings verification:** S17 Vercel project/environment reads were denied. No access correction was confirmed; user chose branch integration for now. No retry, alternate credential or new project was used. This is deferred verification, not a merge blocker under the revised scope.
+- [ ] **Delivery acceptance:** valid wishlist/duplicate/error/confirmation/team and Contact delivery remain unexecuted. Prior health responses do not certify delivery. No valid submission or email sent.
+- [ ] **Deliberate deployment authorization:** the local wishlist route/sitemap guards are ready in source but are not claimed live. Keep the current live wishlist and form; deploying either selected mode requires a later explicit release action. Store/native/provider/signing and physical-device acceptance remain separately deferred.
+
+## Historical evidence
+
+S18’s pending-visual-acceptance wording and S17/S18’s separate-main-host requirement below are historical. This user approval and explicit existing-environment-switch decision supersede those requirements. The implementation evidence remains unchanged.
+
+<details>
+<summary>Show S18 and earlier implementation/review history</summary>
+
 # Website UI audit — three visual gaps completed together
 
 Updated **28 December 2026**, on `feat/mobile-figma-ui-remediation`, baseline `370c894`. **S18 fixes all three remaining visual findings in one pass.** Current register: **0 open implementation findings,59 resolved locally,4 protected form exceptions** (63 total). Final user visual acceptance and release gates remain pending; local verification is not a deployment claim.
@@ -710,6 +739,8 @@ The browser viewport override was reset. Original Figma export and actual websit
 ## S14 — Additional confirmed flow finding
 
 - [x] **WEB-063 — Contact can submit before handlers load and lose enquiry context** (confirmed flow gap). A local early submission fell back to native GET before hydration, putting empty fields in the URL and losing the selected Careers enquiry context. Subsequent client validation did not focus the invalid field. Only disposable local inputs were used; no valid message was sent. **Fix:** Explicit POST, server-disabled submit until hydration, accessible field errors and focus, and bounded subject prefill now preserve the URL/topic. Name and Email invalid states verified; no backend message sent. [Flow evidence](segments/14-remaining-gaps/flow-checks.json).
+
+</details>
 
 </details>
 
