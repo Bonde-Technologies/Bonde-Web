@@ -28,8 +28,8 @@
     "secret_contents_read": false
   },
   "merge_sequence": [
-    "Current approved website branch to staging via pull request; wait for its required CI jobs",
-    "Staging to main via pull request; wait for CI before merge"
+    "Approved website branch to staging using verified local results under explicit user-authorized Actions exception",
+    "Staging to main using the same verified application tree under the same exception"
   ],
   "authoritative_merge_results": "GitHub pull-request merge events and checks linked in the execution section of checklist.md; no deployment inferred from merges",
   "constraints": [
@@ -49,5 +49,24 @@
   "product_code_changed": false,
   "deployment": "not_performed",
   "mobile_signing": "deferred",
-  "opened_staging_pull_request": "https://github.com/pappycoder/Bonde-Web/pull/15"
+  "opened_staging_pull_request": "https://github.com/pappycoder/Bonde-Web/pull/15",
+  "ci_exception": {
+    "user_instruction": "github actions is suspended for now, so we are bypassing it",
+    "authorized_scope": "Use verified local results for this website staging/main integration only; no deployment or workflow/protection changes.",
+    "github_run": "https://github.com/pappycoder/Bonde-Web/actions/runs/52258517814",
+    "github_status": "Jobs failed before checkout because Actions is unavailable for account billing/spending reasons. No GitHub checks passed.",
+    "local_validation": {
+      "lint": "passed",
+      "typescript": "passed",
+      "website_production_build": "passed",
+      "wishlist_production_build": "passed",
+      "environment_tests": 16,
+      "site_boundary_tests": 13,
+      "read_only_app_link_tests": 21,
+      "total_tests": 50,
+      "application_and_context_hashes_match_approved_source": true,
+      "both_disposable_builds_match_source_and_assets": true
+    },
+    "github_workflow_and_deployment_gates": "unchanged; no status spoofing or protection changes"
+  }
 }

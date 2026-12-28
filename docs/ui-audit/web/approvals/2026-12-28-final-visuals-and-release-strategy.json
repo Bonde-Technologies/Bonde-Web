@@ -10,5 +10,7 @@
   "signing": "deferred",
   "deployment": "deferred",
   "push_and_merge": "authorized by the subsequent merge instruction",
-  "hosted_access_and_delivery_acceptance": "deferred; not certified by the merge"
+  "hosted_access_and_delivery_acceptance": "deferred; not certified by the merge",
+  "ci_exception": "github actions is suspended for now, so we are bypassing it",
+  "ci_exception_scope": "This website staging/main integration may use the freshly verified local results; signing/deployment still deferred."
 }

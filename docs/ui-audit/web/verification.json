@@ -115,13 +115,13 @@
   "evidence_sha256": {
     "docs/ui-audit/web/BUILDING.md": "f21ae75b8926137a6a06db9476f1867d47bf5f90128247a86e37d335e7eb2fad",
     "docs/ui-audit/web/approvals/2026-12-27-wishlist-form.json": "8e40f02f18adf0cebb3ece96d368b271a2cb26c5a6c11a6f1b47b9b584acdd65",
-    "docs/ui-audit/web/approvals/2026-12-28-final-visuals-and-release-strategy.json": "6362535df65d2286c79b553dd5a4e90c5acf5bf411a9c530bb0727e293893828",
+    "docs/ui-audit/web/approvals/2026-12-28-final-visuals-and-release-strategy.json": "b42f8102d4762eeb06983d9df26e430d71373500be05bd73e0e5c99dbb961897",
     "docs/ui-audit/web/approvals/2026-12-28-final-website-footer.json": "9a1fa80137d086c4d53d22d211214b1c73528813b5de92d87ba5b08ceaee6669",
     "docs/ui-audit/web/approvals/2026-12-28-pre-release-content.json": "3a30b1d4b1b0e4ab6ea30fcae598251dcd9abf863bc13164ae3a31f49db91574",
     "docs/ui-audit/web/approved-form-baseline.json": "5723fbdb38ec5f2260b708174bb95e302650ab49d96018c2aa4f338d83a95f7d",
     "docs/ui-audit/web/asset-provenance.json": "54bca89d117578ad1e8343d5c8c659ea991ecbb576b3414b5c5762bd60f3d216",
-    "docs/ui-audit/web/audit.json": "78daf943a749e5c51ab59c767145f1c60cf41928285a61abea9b0a458bfcb8e0",
-    "docs/ui-audit/web/checklist.md": "282c61d5f95cf097b164d1dd25dbaecc5c1bc11fa14053568bc2a46492b8bafe",
+    "docs/ui-audit/web/audit.json": "f171ada495f4b99fcb560bbd7a4adab65adcab5d75dd7e9370d66912c501a6e7",
+    "docs/ui-audit/web/checklist.md": "4b603c21c4f0638ce3753988674ce96faffe128d00e17d3c6dc09e1bcd697165",
     "docs/ui-audit/web/segments/01-wishlist/current/desktop-1440x1038.jpg": "8019dc9aaaa168a306a32ba3623328f54f4e9495e88a2ddd1b704541375b3178",
     "docs/ui-audit/web/segments/01-wishlist/current/empty-validation-390x844.jpg": "b35f9db1f042a5abf7029b55ac58ff401ededd4578cca2bf171cefbc46c8fcdc",
     "docs/ui-audit/web/segments/01-wishlist/current/live-desktop-1440x1038.jpg": "8019dc9aaaa168a306a32ba3623328f54f4e9495e88a2ddd1b704541375b3178",
@@ -809,8 +809,15 @@
     "docs/ui-audit/web/segments/18-final-visual-fix/wishlist-844x390.jpg": "80bd4636b283e0857d1e856cc2b80147bb497126d8ce5f8cee1f030bbf3482ff",
     "docs/ui-audit/web/segments/18-final-visual-fix/wishlist-build.log": "d3e04922958fba2d56a26a19cf587f9f039f08a8ed89f8cf0b322b0a40d98a2a",
     "docs/ui-audit/web/segments/18-final-visual-fix/wishlist-metrics.json": "902a7ca839e471844bb7d2e91e88c09e8fd7ba782eb836f87a4f8acc5afb21e3",
-    "docs/ui-audit/web/segments/19-hosting-readiness/readiness.json": "247739a83a998a4f3d572edd28b17c8efbab7f9fa62b37cc80096002fa1d353f",
-    "docs/ui-audit/web/verify_audit.py": "0d6f20d0dedca2441518bd4efb39d9df00e7721837e0ec71a4f80ae571f50cc0"
+    "docs/ui-audit/web/segments/19-hosting-readiness/app-link-tests.log": "70fc658e9cb917ee5d4825acb1ab25c565b0a3b23bf90264f1b518f126e15d7c",
+    "docs/ui-audit/web/segments/19-hosting-readiness/env-tests.log": "6bc0b929b18af64de41a1da6c13d74e5a9cb5a796f31dcc89aba569573587f16",
+    "docs/ui-audit/web/segments/19-hosting-readiness/lint.log": "0429137adab2ecd6a54f1feeda0309655f7c379256439a696547aab01d748da6",
+    "docs/ui-audit/web/segments/19-hosting-readiness/readiness.json": "de57b0b4e68e837b2304b689f988ade82b329e3e83cf00cfb6249890333f6a17",
+    "docs/ui-audit/web/segments/19-hosting-readiness/site-boundary-tests.log": "8845f1c6cb64a9788516761daf80657eeb58d1f0ab799d30deed4e8fcc5a1801",
+    "docs/ui-audit/web/segments/19-hosting-readiness/typescript.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/ui-audit/web/segments/19-hosting-readiness/website-build.log": "e09b773aa48f0ac22f7be32b877c8b312e224051e534304bad54e58d18b8073f",
+    "docs/ui-audit/web/segments/19-hosting-readiness/wishlist-build.log": "2d8bf5ac547ae24623910c5ccd3c366431a24dfe99ec690736602bb40217f649",
+    "docs/ui-audit/web/verify_audit.py": "52811904a925034a3700946dc8ffef82d4f6a633d4d3caac351f6987ec6d437a"
   },
   "context_source_sha256": {
     "../Bonde-Backend/src/modules/marketing/marketing.dto.ts": "4542a5272ba01886b45f7421cad54147a78b1146d82d7fc5737f04d214fbdce4",
@@ -846,6 +853,7 @@
     "visuals": "user_approved",
     "push_and_merge": "authorized",
     "deployment": "not_performed",
-    "mobile_signing": "deferred"
+    "mobile_signing": "deferred",
+    "ci_exception": "user_authorized_local_verification_while_actions_suspended"
   }
 }

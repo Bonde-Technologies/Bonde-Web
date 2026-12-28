@@ -3,7 +3,7 @@
   "website_baseline": "f7070018e699bfa796f69aed9c9a38b78e4a1cbc",
   "branch": "feat/mobile-figma-ui-remediation",
   "mode": "implementation_local_review_no_deployment",
-  "scope": "S19 records explicit user approval of S18 visuals and the decision to keep the existing build-time environment switch. User authorizes website branch integration through staging into main; signing/deployment and hosted/provider delivery verification remain deferred. No application changes.",
+  "scope": "S19 records final visual approval, retained build-time environment switch, and user-authorized staging/main integration using fresh local verification while GitHub Actions is suspended. Both builds and50 local tests pass; no GitHub CI success claimed. Application/form/mobile unchanged. Signing/deployment and hosted/provider delivery verification remain deferred.",
   "authority": "checklist.md is the single live checklist; this JSON is a dated evidence snapshot.",
   "live_url": "https://www.usebonde.com/",
   "constraints": [

@@ -11,8 +11,12 @@ Updated **28 December 2026**. User approved the S18 visuals (`2da535f`) and then
 - [x] **Visual acceptance:** S18 hero, feature-panel and AI compositions approved; no additional UI changes made here. The wishlist form and all previous application/context source hashes remain unchanged.
 - [x] **Hosting strategy:** retain existing environment switch and mode-aware routing. The earlier independent main-host/origin requirement is superseded by the user’s explicit instruction; do not introduce a new public address, Vercel project or target policy.
 - [x] **Merge preflight:** GitHub reports push permission. Refreshed `main`/`staging` merge-tree checks are clean. `VERCEL_AUTO_DEPLOY=false`; repository Vercel Git deployment configuration remains disabled. No environment values or hosted settings changed.
-- **Authorized integration:** approved website branch → `staging`, then `staging` → `main`, using pull requests and successful CI before each merge. GitHub merge events/checks are the authoritative execution results; see links below when available. No mobile repository merge is included in this website task.
+- **Authorized integration:** approved website branch → `staging`, then `staging` → `main`, using pull requests and the verified local checks under the explicit user-approved Actions exception. GitHub merge events/checks are the authoritative execution results; see links below when available. No mobile repository merge is included in this website task.
 - **Signing and deployment remain deferred:** merging/pushing is authorized by the latest instruction. No deploy command, workflow dispatch, mode switch, domain change, hosted configuration write or signing action is authorized or performed.
+
+## Explicit GitHub Actions exception for these merges
+
+GitHub run [52258517814](https://github.com/pappycoder/Bonde-Web/actions/runs/52258517814) stopped before checkout; no code checks ran. The user confirmed **“github actions is suspended for now, so we are bypassing it.”** This authorizes staging/main source integration using the fresh local results: lint, TypeScript, both isolated production builds,16 environment-tool tests,13 website/wishlist boundary tests and21 read-only app-link tests (**50 tests passed**). Current application/context hashes still match the approved source, and both build copies match all source/assets. GitHub CI success is not claimed. No workflow, branch protection, hosted settings or deployment gates were weakened or changed.
 
 ## Deferred before any later deployment
 
