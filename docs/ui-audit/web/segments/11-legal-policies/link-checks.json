@@ -1,0 +1,27 @@
+{
+  "termsToPrivacy": {
+    "url": "http://127.0.0.1:3403/privacy",
+    "title": "Privacy Policy · Bonde",
+    "method": "footer Privacy activated with Enter"
+  },
+  "privacyContact": {
+    "url": "http://127.0.0.1:3403/contact",
+    "submitted": false
+  },
+  "contactBack": {
+    "url": "http://127.0.0.1:3403/privacy",
+    "title": "Privacy Policy · Bonde"
+  },
+  "privacyToTerms": {
+    "url": "http://127.0.0.1:3403/terms",
+    "title": "Terms of Service · Bonde"
+  },
+  "termsContact": {
+    "url": "http://127.0.0.1:3403/contact",
+    "submitted": false
+  },
+  "home": {
+    "url": "http://127.0.0.1:3403/",
+    "mode": "isolated landing preview; live wishlist unchanged"
+  }
+}

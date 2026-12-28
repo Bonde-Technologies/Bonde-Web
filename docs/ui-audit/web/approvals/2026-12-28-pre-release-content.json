@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-28",
+  "question": "Figma has no final answers for five FAQ rows, several footer destinations, or the AI policy. May I use accurate pre-release copy and real information pages in the Figma styling, keeping any unavailable Facebook link hidden until you provide its URL?",
+  "answer": "Use accurate pre-release copy and pages (Recommended)",
+  "scope": [
+    "Complete six FAQ answers with accurate pre-release language",
+    "Real pre-release information pages in the established Figma styling",
+    "Hide unavailable Facebook until its actual URL is supplied",
+    "Preserve existing Privacy/Terms wording and dates; add bounded AI policy"
+  ],
+  "limits": [
+    "Not final pixel-level visual approval",
+    "No validation of external social ownership or provider services",
+    "No signing or deployment",
+    "Wishlist form approval remains unchanged"
+  ]
+}

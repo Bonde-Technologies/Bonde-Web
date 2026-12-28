@@ -1,0 +1,100 @@
+{
+  "careers": {
+    "heading": "Careers enquiry",
+    "subject": "Careers enquiry",
+    "url": "http://127.0.0.1:3404/contact?topic=careers#contact-form"
+  },
+  "emptyName": {
+    "error": "Please tell us your name (up to 255 characters).",
+    "focused": "contact-name",
+    "invalid": "contact-name",
+    "url": "http://127.0.0.1:3404/contact?topic=careers#contact-form"
+  },
+  "emptyEmail": {
+    "error": "Enter a valid email address.",
+    "focused": "contact-email",
+    "invalid": "contact-email",
+    "url": "http://127.0.0.1:3404/contact?topic=careers#contact-form"
+  },
+  "security": {
+    "subject": "Security enquiry",
+    "url": "http://127.0.0.1:3404/contact?topic=security#contact-form"
+  },
+  "policy": {
+    "active": [
+      "AI Usage Policy"
+    ],
+    "faqCount": 6,
+    "url": "http://127.0.0.1:3404/ai-policy"
+  },
+  "carouselStart1440": {
+    "disabled": true,
+    "left": 0
+  },
+  "carouselEnd1440": {
+    "disabled": true,
+    "lastVisible": true,
+    "left": 1067
+  },
+  "faqExpanded1440": [
+    {
+      "answerLength": 216,
+      "open": true
+    },
+    {
+      "answerLength": 232,
+      "open": true
+    },
+    {
+      "answerLength": 208,
+      "open": true
+    },
+    {
+      "answerLength": 289,
+      "open": true
+    },
+    {
+      "answerLength": 231,
+      "open": true
+    },
+    {
+      "answerLength": 203,
+      "open": true
+    }
+  ],
+  "carouselStart390": {
+    "disabled": true,
+    "left": 0
+  },
+  "carouselEnd390": {
+    "disabled": true,
+    "lastVisible": true,
+    "left": 1425
+  },
+  "faqExpanded390": [
+    {
+      "answerLength": 216,
+      "open": true
+    },
+    {
+      "answerLength": 232,
+      "open": true
+    },
+    {
+      "answerLength": 208,
+      "open": true
+    },
+    {
+      "answerLength": 289,
+      "open": true
+    },
+    {
+      "answerLength": 231,
+      "open": true
+    },
+    {
+      "answerLength": 203,
+      "open": true
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "source_baseline": "../../approved-form-baseline.json",
+  "comparison": "../13-website-build/wishlist-metrics.json",
+  "source_and_shared_input_unchanged": true,
+  "matches": [
+    {
+      "width": 1440,
+      "all_captured_field_and_button_properties_equal": true
+    },
+    {
+      "width": 1024,
+      "all_captured_field_and_button_properties_equal": true
+    },
+    {
+      "width": 768,
+      "all_captured_field_and_button_properties_equal": true
+    },
+    {
+      "width": 390,
+      "all_captured_field_and_button_properties_equal": true
+    },
+    {
+      "width": 320,
+      "all_captured_field_and_button_properties_equal": true
+    }
+  ],
+  "delivery_or_provider_validation": false
+}

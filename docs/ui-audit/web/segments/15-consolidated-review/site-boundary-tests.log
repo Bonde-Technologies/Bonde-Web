@@ -1,0 +1,92 @@
+
+> bonde-web@0.1.0 test:site-boundary
+> node --test scripts/test-site-boundary.mjs
+
+TAP version 13
+# Subtest: /features resolves to its Figma owner in each build
+ok 1 - /features resolves to its Figma owner in each build
+  ---
+  duration_ms: 69.806724
+  type: 'test'
+  ...
+# Subtest: /how-it-works resolves to its Figma owner in each build
+ok 2 - /how-it-works resolves to its Figma owner in each build
+  ---
+  duration_ms: 18.227163
+  type: 'test'
+  ...
+# Subtest: wishlist excludes the main About page and marketing sitemap routes
+ok 3 - wishlist excludes the main About page and marketing sitemap routes
+  ---
+  duration_ms: 38.92261
+  type: 'test'
+  ...
+# Subtest: main landing has real section targets and honest wishlist acquisition
+ok 4 - main landing has real section targets and honest wishlist acquisition
+  ---
+  duration_ms: 16.600502
+  type: 'test'
+  ...
+# Subtest: wishlist keeps its four-field form and working signup fragment
+ok 5 - wishlist keeps its four-field form and working signup fragment
+  ---
+  duration_ms: 9.556301
+  type: 'test'
+  ...
+# Subtest: /guides is a real main page and stays outside the wishlist build
+ok 6 - /guides is a real main page and stays outside the wishlist build
+  ---
+  duration_ms: 16.854918
+  type: 'test'
+  ...
+# Subtest: /updates is a real main page and stays outside the wishlist build
+ok 7 - /updates is a real main page and stays outside the wishlist build
+  ---
+  duration_ms: 13.797804
+  type: 'test'
+  ...
+# Subtest: /careers is a real main page and stays outside the wishlist build
+ok 8 - /careers is a real main page and stays outside the wishlist build
+  ---
+  duration_ms: 16.934188
+  type: 'test'
+  ...
+# Subtest: /security remains available as information in both builds
+ok 9 - /security remains available as information in both builds
+  ---
+  duration_ms: 17.049274
+  type: 'test'
+  ...
+# Subtest: /ai-policy remains available as information in both builds
+ok 10 - /ai-policy remains available as information in both builds
+  ---
+  duration_ms: 20.505684
+  type: 'test'
+  ...
+# Subtest: footer has real destinations and no unconfigured Facebook placeholder
+ok 11 - footer has real destinations and no unconfigured Facebook placeholder
+  ---
+  duration_ms: 122.598607
+  type: 'test'
+  ...
+# Subtest: all FAQ answers contain approved pre-release information
+ok 12 - all FAQ answers contain approved pre-release information
+  ---
+  duration_ms: 6.534738
+  type: 'test'
+  ...
+# Subtest: Contact keeps bounded enquiry context and blocks pre-hydration native submission
+ok 13 - Contact keeps bounded enquiry context and blocks pre-hydration native submission
+  ---
+  duration_ms: 70.219357
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 509.185313

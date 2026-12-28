@@ -1,0 +1,425 @@
+- application [active]
+- status: Screenreader support for the board is currently disabled. To enable it via Accessibility settings, press Ctrl+K, type Accessibility Settings, and press Enter. To see available keyboard shortcuts, enter Ctrl+Shift+Question mark .
+- status
+- region "Comments on canvas":
+  - button "Create new comment"
+- region "Left sidebar":
+  - toolbar "Navigation Bar":
+    - button "Main menu":
+    - separator
+    - button "File" [expanded]:
+      - generic: File
+    - button "Agents":
+      - generic: Agents
+    - button "Review library updates":
+  - button "BONDE, file name": BONDE
+  - generic: File name
+  - button "Edit file menu":
+  - button "Minimize UI":
+  - heading "Pages Find" [level=2]:
+    - button "Pages" [expanded]:
+      - generic: Pages
+    - button "Find":
+  - grid:
+    - row "The UI Ready for dev":
+      - gridcell "The UI Ready for dev":
+        - button "The UI Ready for dev":
+          - generic: The UI
+          - img "Ready for dev"
+    - row "Design System":
+      - gridcell "Design System":
+        - button "Design System":
+          - generic: Design System
+    - row "Sandbox":
+      - gridcell "Sandbox":
+        - button "Sandbox":
+          - generic: Sandbox
+  - slider "Resize handle"
+  - heading "Layers" [level=2]:
+    - button "Layers" [expanded]:
+      - generic: Layers
+  - treegrid:
+    - row "Privacy & data":
+      - button:
+      - gridcell:
+      - gridcell "Privacy & data":
+        - generic: Privacy & data
+    - row "Your plan":
+      - button:
+      - gridcell:
+      - gridcell "Your plan":
+        - generic: Your plan
+    - row "Settings":
+      - button:
+      - gridcell:
+      - gridcell "Settings":
+        - generic: Settings
+    - row "Edit profile":
+      - button:
+      - gridcell:
+      - gridcell "Edit profile":
+        - generic: Edit profile
+    - row "Profile":
+      - button:
+      - gridcell:
+      - gridcell "Profile":
+        - generic: Profile
+    - row "Settings":
+      - button:
+      - gridcell:
+      - gridcell "Settings":
+        - generic: Settings
+    - row "menu-card":
+      - button:
+      - gridcell:
+      - gridcell "menu-card":
+        - generic: menu-card
+    - row "Desktop" [selected]:
+      - button:
+      - gridcell:
+      - gridcell "Desktop":
+        - generic: Desktop
+    - row "Hero section":
+      - button:
+      - gridcell:
+      - gridcell "Hero section":
+        - generic: Hero section
+    - row "Assistant preview":
+      - button:
+      - gridcell:
+      - gridcell "Assistant preview":
+        - generic: Assistant preview
+    - row "Alternative action":
+      - button:
+      - gridcell:
+      - gridcell "Alternative action":
+        - generic: Alternative action
+    - row "Cards empty state Dark Mode":
+      - button:
+      - gridcell:
+      - gridcell "Cards empty state":
+        - generic: Cards empty state
+      - generic: Dark Mode
+    - row "Transactions empty state Dark Mode":
+      - button:
+      - gridcell:
+      - gridcell "Transactions empty state":
+        - generic: Transactions empty state
+      - generic: Dark Mode
+    - row "Card(Empty)":
+      - button:
+      - gridcell:
+      - gridcell "Card(Empty)":
+        - generic: Card(Empty)
+    - row "Transactions(Details)":
+      - button:
+      - gridcell:
+      - gridcell "Transactions(Details)":
+        - generic: Transactions(Details)
+    - row "Transactions(Empty)":
+      - button:
+      - gridcell:
+      - gridcell "Transactions(Empty)":
+        - generic: Transactions(Empty)
+    - row "Cards empty state Dark Mode":
+      - button:
+      - gridcell:
+      - gridcell "Cards empty state":
+        - generic: Cards empty state
+      - generic: Dark Mode
+    - row "Transactions empty state Dark Mode":
+      - button:
+      - gridcell:
+      - gridcell "Transactions empty state":
+        - generic: Transactions empty state
+      - generic: Dark Mode
+    - row "Section 8":
+      - button:
+      - gridcell:
+      - gridcell "Section 8":
+        - generic: Section 8
+    - row "Section 07":
+      - button:
+      - gridcell:
+      - gridcell "Section 07":
+        - generic: Section 07
+    - row "How AgentOS works":
+      - button:
+      - gridcell:
+      - gridcell "How AgentOS works":
+        - generic: How AgentOS works
+    - row "Features":
+      - button:
+      - gridcell:
+      - gridcell "Features":
+        - generic: Features
+    - row "Section 06":
+      - button:
+      - gridcell:
+      - gridcell "Section 06":
+        - generic: Section 06
+    - row "Section 01":
+      - button:
+      - gridcell:
+      - gridcell "Section 01":
+        - generic: Section 01
+    - row "Bonde_Black 1":
+      - button:
+      - gridcell:
+      - gridcell "Bonde_Black 1":
+        - generic: Bonde_Black 1
+    - row "Bonde_Orange 1":
+      - button:
+      - gridcell:
+      - gridcell "Bonde_Orange 1":
+        - generic: Bonde_Orange 1
+    - row "Bonde_Cream 1":
+      - button:
+      - gridcell:
+      - gridcell "Bonde_Cream 1":
+        - generic: Bonde_Cream 1
+    - row "Screenshot (115) 1":
+      - gridcell:
+      - gridcell "Screenshot (115) 1":
+        - generic: Screenshot (115) 1
+    - row "Frame 1618871426":
+      - button:
+      - gridcell:
+      - gridcell "Frame 1618871426":
+        - generic: Frame 1618871426
+    - row "Footer":
+      - button:
+      - gridcell:
+      - gridcell "Footer":
+        - generic: Footer
+    - row "Connection required":
+      - button:
+      - gridcell:
+      - gridcell "Connection required":
+        - generic: Connection required
+    - row "Bonde permission review":
+      - button:
+      - gridcell:
+      - gridcell "Bonde permission review":
+        - generic: Bonde permission review
+    - row "COSMOS account confirmation":
+      - button:
+      - gridcell:
+      - gridcell "COSMOS account confirmation":
+        - generic: COSMOS account confirmation
+    - row "COSMOS grant consent":
+      - button:
+      - gridcell:
+      - gridcell "COSMOS grant consent":
+        - generic: COSMOS grant consent
+    - row "Connected purchase review":
+      - button:
+      - gridcell:
+      - gridcell "Connected purchase review":
+        - generic: Connected purchase review
+    - row "Connection denied or cancelled":
+      - button:
+      - gridcell:
+      - gridcell "Connection denied or cancelled":
+        - generic: Connection denied or cancelled
+    - row "Connection expired recovery":
+      - button:
+      - gridcell:
+      - gridcell "Connection expired recovery":
+        - generic: Connection expired recovery
+    - row "Merchant connection flow overview":
+      - button:
+      - gridcell:
+      - gridcell "Merchant connection flow overview":
+        - generic: Merchant connection flow overview
+    - row "image 2":
+      - gridcell:
+      - gridcell "image 2":
+        - generic: image 2
+    - row "image 1":
+      - gridcell:
+      - gridcell "image 1":
+        - generic: image 1
+    - row "Alldaydr App - Empty state by Sam on Dribbble 2":
+      - gridcell:
+      - gridcell "Alldaydr App - Empty state by Sam on Dribbble 2":
+        - generic: Alldaydr App - Empty state by Sam on Dribbble 2
+    - row "Alldaydr App - Empty state by Sam on Dribbble 1":
+      - gridcell:
+      - gridcell "Alldaydr App - Empty state by Sam on Dribbble 1":
+        - generic: Alldaydr App - Empty state by Sam on Dribbble 1
+    - row "Unverified profile":
+      - button:
+      - gridcell:
+      - gridcell "Unverified profile":
+        - generic: Unverified profile
+    - row "Verified profile":
+      - button:
+      - gridcell:
+      - gridcell "Verified profile":
+        - generic: Verified profile
+    - row "Dark Mode=False, Notification=True, Notification Type=Default":
+      - button:
+      - gridcell:
+      - gridcell "Dark Mode=False, Notification=True, Notification Type=Default":
+        - generic: Dark Mode=False, Notification=True, Notification Type=Default
+    - row "image 26":
+      - gridcell:
+      - gridcell "image 26":
+        - generic: image 26
+    - row "AI":
+      - button:
+      - gridcell:
+      - gridcell "AI":
+        - generic: AI
+    - row "Netflix subscription approval":
+      - button:
+      - gridcell:
+      - gridcell "Netflix subscription approval":
+        - generic: Netflix subscription approval
+    - row "Alldaydr App - Empty state by Sam on Dribbble 3":
+      - gridcell:
+      - gridcell "Alldaydr App - Empty state by Sam on Dribbble 3":
+        - generic: Alldaydr App - Empty state by Sam on Dribbble 3
+    - row "Alldaydr App - Empty state by Sam on Dribbble 4":
+      - gridcell:
+      - gridcell "Alldaydr App - Empty state by Sam on Dribbble 4":
+        - generic: Alldaydr App - Empty state by Sam on Dribbble 4
+    - row "Unable to complete":
+      - button:
+      - gridcell:
+      - gridcell "Unable to complete":
+        - generic: Unable to complete
+    - row "Preparing payment":
+      - button:
+      - gridcell:
+      - gridcell "Preparing payment":
+        - generic: Preparing payment
+    - row "Executing purchase":
+      - button:
+      - gridcell:
+      - gridcell "Executing purchase":
+        - generic: Executing purchase
+    - row "Action required":
+      - button:
+      - gridcell:
+      - gridcell "Action required":
+        - generic: Action required
+    - row "Secure merchant browser":
+      - button:
+      - gridcell:
+      - gridcell "Secure merchant browser":
+        - generic: Secure merchant browser
+    - row "Unable to complete":
+      - button:
+      - gridcell:
+      - gridcell "Unable to complete":
+        - generic: Unable to complete
+    - row "Completed purchase":
+      - button:
+      - gridcell:
+      - gridcell "Completed purchase":
+        - generic: Completed purchase
+    - row "Agent Card detail":
+      - button:
+      - gridcell:
+      - gridcell "Agent Card detail":
+        - generic: Agent Card detail
+    - row "AI Executing purchase":
+      - button:
+      - gridcell:
+      - gridcell "AI Executing purchase":
+        - generic: AI Executing purchase
+    - row "AI Preparing payment":
+      - button:
+      - gridcell:
+      - gridcell "AI Preparing payment":
+        - generic: AI Preparing payment
+    - row "AI Preparing payment":
+      - button:
+      - gridcell:
+      - gridcell "AI Preparing payment":
+        - generic: AI Preparing payment
+  - slider "Resize handle"
+- region "Right sidebar":
+  - button "Multiplayer tools":
+  - group "Prototype view":
+    - button "Present":
+    - button "Prototype view":
+  - button "Share":
+    - generic: Share
+  - tablist:
+    - tab "Comments":
+      - generic: Comments
+      - generic: Comments
+    - tab "Properties" [selected]:
+      - generic: Properties
+      - generic: Properties
+  - button "16%, zoom and view options":
+    - text: 16%
+  - generic: Get coding, faster
+  - button "Close":
+  - img "Mock box model and css code snippet"
+  - text: Dev Mode simplifies handoff, speeds up inspection, and integrates with tools like VS Code and Storybook.
+  - button "Request access":
+    - generic: Request access
+  - img "Auto layout":
+  - button "Desktop"
+  - heading "Layout" [level=3]
+  - button "Copy":
+  - 'button "Copy Flow: Vertical"':
+    - generic "Flow"
+    - generic "Vertical"
+  - 'button "Copy Width: Fixed (1,440px)"':
+    - generic "Width"
+    - generic "Fixed (1,440px)"
+  - 'button "Copy Height: Hug (4,900px)"':
+    - generic "Height"
+    - generic "Hug (4,900px)"
+  - heading "Colors" [level=3]
+  - generic: Color format
+  - combobox "Color format":
+    - generic: Hex
+  - button "Copy":
+  - button "#101113":
+    - generic: "#101113"
+  - button "Export":
+    - generic: Export
+  - button "Add export settings":
+  - radiogroup "Export type":
+    - generic: Export type
+    - radio "Static" [checked]
+    - generic: Static
+    - radio "Animated"
+    - generic: Animated
+  - slider "Resize handle"
+- region "Application toolbar":
+  - toolbar "Editor":
+    - button "Move" [pressed]:
+    - button "Hand tool":
+    - text: Ask to edit Request sent Get admin access
+    - button "Comment (6 unread)":
+    - button "Ask to edit":
+      - generic: Ask to edit
+    - text: Request sent Get admin access
+    - text: Ask to edit Request sent Get admin access
+    - radiogroup "Toolbelt Mode":
+      - generic: Toolbelt Mode
+      - radio "Draw"
+      - generic: Draw
+      - radio "Design" [checked]
+      - generic: Design
+      - radio "Motion"
+      - generic: Motion
+      - radio "Dev Mode"
+      - generic: Dev Mode
+  - toolbar "Shader playback":
+    - button "Play":
+    - button "Open Motion timeline":
+      - generic: Open Motion timeline
+- region "Help/zoom toolbar":
+  - toolbar "Help/zoom toolbar":
+    - button "Help":
+- status
+- alert: Zoom to selection
+- alert

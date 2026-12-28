@@ -1,0 +1,597 @@
+[
+  {
+    "cards": [
+      {
+        "height": 194,
+        "opacity": "1",
+        "title": "AI money insights",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 346.65625
+      },
+      {
+        "height": 194,
+        "opacity": "1",
+        "title": "Virtual cards",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 346.671875
+      },
+      {
+        "height": 194,
+        "opacity": "1",
+        "title": "Instant transfers",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 346.65625
+      },
+      {
+        "height": 194,
+        "opacity": "1",
+        "title": "Smart budgets",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 346.65625
+      },
+      {
+        "height": 194,
+        "opacity": "1",
+        "title": "Bank-grade security",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 346.671875
+      },
+      {
+        "height": 194,
+        "opacity": "1",
+        "title": "Real-time alerts",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 346.65625
+      }
+    ],
+    "documentWidth": 1425,
+    "grid": {
+      "columns": "346.656px 346.672px 346.656px",
+      "gap": "24px"
+    },
+    "hash": "#features",
+    "heading": {
+      "align": "center",
+      "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "lineHeight": "40px",
+      "size": "36px",
+      "text": "Everything your money needs, in one app",
+      "weight": "600"
+    },
+    "headingCount": 0,
+    "height": 1100,
+    "images": 0,
+    "interactiveElements": 0,
+    "nextSection": "how-it-works",
+    "padding": {
+      "bottom": "96px",
+      "top": "96px"
+    },
+    "previousSection": "hero",
+    "sectionRect": {
+      "height": 836,
+      "width": 1425,
+      "x": 0,
+      "y": 724
+    },
+    "width": 1440
+  },
+  {
+    "cards": [
+      {
+        "height": 194,
+        "opacity": "1",
+        "title": "AI money insights",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 299
+      },
+      {
+        "height": 194,
+        "opacity": "1",
+        "title": "Virtual cards",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 299
+      },
+      {
+        "height": 194,
+        "opacity": "1",
+        "title": "Instant transfers",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 299
+      },
+      {
+        "height": 194,
+        "opacity": "1",
+        "title": "Smart budgets",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 299
+      },
+      {
+        "height": 194,
+        "opacity": "1",
+        "title": "Bank-grade security",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 299
+      },
+      {
+        "height": 194,
+        "opacity": "1",
+        "title": "Real-time alerts",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 299
+      }
+    ],
+    "documentWidth": 1009,
+    "grid": {
+      "columns": "299px 299px 299px",
+      "gap": "24px"
+    },
+    "hash": "#features",
+    "heading": {
+      "align": "center",
+      "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "lineHeight": "40px",
+      "size": "36px",
+      "text": "Everything your money needs, in one app",
+      "weight": "600"
+    },
+    "headingCount": 0,
+    "height": 768,
+    "images": 0,
+    "interactiveElements": 0,
+    "nextSection": "how-it-works",
+    "padding": {
+      "bottom": "96px",
+      "top": "96px"
+    },
+    "previousSection": "hero",
+    "sectionRect": {
+      "height": 836,
+      "width": 1009,
+      "x": 0,
+      "y": 784
+    },
+    "width": 1024
+  },
+  {
+    "cards": [
+      {
+        "height": 194,
+        "opacity": "1",
+        "title": "AI money insights",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 340.5
+      },
+      {
+        "height": 194,
+        "opacity": "1",
+        "title": "Virtual cards",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 340.5
+      },
+      {
+        "height": 194,
+        "opacity": "1",
+        "title": "Instant transfers",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 340.5
+      },
+      {
+        "height": 194,
+        "opacity": "1",
+        "title": "Smart budgets",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 340.5
+      },
+      {
+        "height": 194,
+        "opacity": "1",
+        "title": "Bank-grade security",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 340.5
+      },
+      {
+        "height": 194,
+        "opacity": "1",
+        "title": "Real-time alerts",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 340.5
+      }
+    ],
+    "documentWidth": 753,
+    "grid": {
+      "columns": "340.5px 340.5px",
+      "gap": "24px"
+    },
+    "hash": "#features",
+    "heading": {
+      "align": "center",
+      "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "lineHeight": "40px",
+      "size": "36px",
+      "text": "Everything your money needs, in one app",
+      "weight": "600"
+    },
+    "headingCount": 0,
+    "height": 1024,
+    "images": 0,
+    "interactiveElements": 0,
+    "nextSection": "how-it-works",
+    "padding": {
+      "bottom": "96px",
+      "top": "96px"
+    },
+    "previousSection": "hero",
+    "sectionRect": {
+      "height": 1054,
+      "width": 753,
+      "x": 0,
+      "y": 1100
+    },
+    "width": 768
+  },
+  {
+    "cards": [
+      {
+        "height": 194,
+        "opacity": "1",
+        "title": "AI money insights",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 343
+      },
+      {
+        "height": 194,
+        "opacity": "1",
+        "title": "Virtual cards",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 343
+      },
+      {
+        "height": 174,
+        "opacity": "1",
+        "title": "Instant transfers",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 343
+      },
+      {
+        "height": 194,
+        "opacity": "1",
+        "title": "Smart budgets",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 343
+      },
+      {
+        "height": 194,
+        "opacity": "1",
+        "title": "Bank-grade security",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 343
+      },
+      {
+        "height": 194,
+        "opacity": "1",
+        "title": "Real-time alerts",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 343
+      }
+    ],
+    "documentWidth": 375,
+    "grid": {
+      "columns": "343px",
+      "gap": "24px"
+    },
+    "hash": "#features",
+    "heading": {
+      "align": "center",
+      "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "lineHeight": "36px",
+      "size": "30px",
+      "text": "Everything your money needs, in one app",
+      "weight": "600"
+    },
+    "headingCount": 0,
+    "height": 844,
+    "images": 0,
+    "interactiveElements": 0,
+    "nextSection": "how-it-works",
+    "padding": {
+      "bottom": "64px",
+      "top": "64px"
+    },
+    "previousSection": "hero",
+    "sectionRect": {
+      "height": 1640,
+      "width": 375,
+      "x": 0,
+      "y": 1160
+    },
+    "width": 390
+  },
+  {
+    "cards": [
+      {
+        "height": 214,
+        "opacity": "1",
+        "title": "AI money insights",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 273
+      },
+      {
+        "height": 214,
+        "opacity": "1",
+        "title": "Virtual cards",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 273
+      },
+      {
+        "height": 194,
+        "opacity": "1",
+        "title": "Instant transfers",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 273
+      },
+      {
+        "height": 194,
+        "opacity": "1",
+        "title": "Smart budgets",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 273
+      },
+      {
+        "height": 214,
+        "opacity": "1",
+        "title": "Bank-grade security",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 273
+      },
+      {
+        "height": 214,
+        "opacity": "1",
+        "title": "Real-time alerts",
+        "titleTag": "DIV",
+        "type": {
+          "align": "start",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "16px",
+          "size": "16px",
+          "weight": "600"
+        },
+        "width": 273
+      }
+    ],
+    "documentWidth": 305,
+    "grid": {
+      "columns": "273px",
+      "gap": "24px"
+    },
+    "hash": "#features",
+    "heading": {
+      "align": "center",
+      "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "lineHeight": "36px",
+      "size": "30px",
+      "text": "Everything your money needs, in one app",
+      "weight": "600"
+    },
+    "headingCount": 0,
+    "height": 568,
+    "images": 0,
+    "interactiveElements": 0,
+    "nextSection": "how-it-works",
+    "padding": {
+      "bottom": "64px",
+      "top": "64px"
+    },
+    "previousSection": "hero",
+    "sectionRect": {
+      "height": 1800,
+      "width": 305,
+      "x": 0,
+      "y": 1248
+    },
+    "width": 320
+  }
+]

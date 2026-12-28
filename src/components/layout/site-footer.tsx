@@ -1,61 +1,95 @@
-import { Mail } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
-
-import { legalItems } from "@/config/nav";
+import {
+  InstagramIcon,
+  XIcon,
+  FacebookIcon,
+} from "@/components/marketing/social-icons";
 import { siteConfig } from "@/config/site";
+import { isWaitlistMode } from "@/config/site-mode";
 
 export function SiteFooter() {
+  const waitlist = isWaitlistMode();
   return (
-    <footer className="border-t border-border/60 bg-muted/30">
-      <div className="mx-auto grid w-full max-w-6xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-[1.5fr_1fr] lg:px-8">
-        <div className="space-y-4">
-          <Image
-            src={siteConfig.logo}
-            alt={siteConfig.name}
-            width={200}
-            height={63}
-            className="h-7 w-auto"
-          />
-          <p className="max-w-xs text-sm text-muted-foreground text-pretty">
-            {siteConfig.description}
+    <footer className={`design-footer ${waitlist ? "support-footer" : ""}`}>
+      <div className="footer-grid">
+        <div className="footer-brand">
+          <Link href="/" aria-label="Bonde home">
+            <Image src="/bonde-logo.png" width={200} height={63} alt="Bonde" />
+          </Link>
+          <p>
+            AI-powered money management,
+            <br />
+            on your own terms
           </p>
-        </div>
-
-        <nav aria-label="Legal">
-          <h2 className="text-sm font-semibold">Legal</h2>
-          <ul className="mt-4 space-y-2">
-            {legalItems.map((item) => (
-              <li key={item.href}>
-                <Link
-                  href={item.href}
-                  className="text-sm text-muted-foreground transition-colors hover:text-foreground"
-                >
-                  {item.title}
-                </Link>
-              </li>
-            ))}
-            <li>
+          <div className="footer-socials">
+            <a
+              href={siteConfig.links.twitter}
+              aria-label="X (Twitter)"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <XIcon />
+            </a>
+            {siteConfig.links.facebook && (
               <a
-                href={`mailto:${siteConfig.supportEmail}`}
-                className="inline-flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
+                href={siteConfig.links.facebook}
+                aria-label="Facebook"
+                target="_blank"
+                rel="noopener noreferrer"
               >
-                <Mail className="size-4" />
-                {siteConfig.supportEmail}
+                <FacebookIcon />
               </a>
-            </li>
-          </ul>
+            )}
+            <a
+              href={siteConfig.links.instagram}
+              aria-label="Instagram"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <InstagramIcon />
+            </a>
+          </div>
+        </div>
+        {!waitlist && (
+          <nav aria-label="Explore">
+            <h2>Explore</h2>
+            <Link href="/#how-it-works">How it works</Link>
+            <Link href="/#features">Features</Link>
+            <Link href="/#faq">FAQs</Link>
+          </nav>
+        )}
+        <nav aria-label="Company and Support">
+          <h2>Company &amp; Support</h2>
+          {!waitlist && <Link href="/about">About BONDE</Link>}
+          <Link href="/contact">Contact / support</Link>
+          {!waitlist && (
+            <>
+              <Link className="desktop-footer-extra" href="/guides">
+                Guides
+              </Link>
+              <Link className="desktop-footer-extra" href="/updates">
+                What’s new
+              </Link>
+            </>
+          )}
+        </nav>
+        <nav aria-label="Legal">
+          <h2>Legal</h2>
+          <Link href="/privacy">Privacy Policy</Link>
+          <Link href="/terms">Terms of service</Link>
+          {!waitlist && (
+            <>
+              <Link href="/careers">Careers</Link>
+              <Link href="/security">Security</Link>
+            </>
+          )}
         </nav>
       </div>
-
-      <div className="border-t border-border/60">
-        <div className="mx-auto flex w-full max-w-6xl flex-col items-center justify-between gap-2 px-4 py-6 text-xs text-muted-foreground sm:flex-row sm:px-6 lg:px-8">
-          <p>
-            &copy; {new Date().getFullYear()} {siteConfig.legalName}. All rights reserved.
-          </p>
-          <p>Built in Lagos, for everyone.</p>
-        </div>
-      </div>
+      <p className="footer-copyright">
+        © {new Date().getFullYear()} {siteConfig.legalName}. All rights
+        reserved.
+      </p>
     </footer>
   );
 }

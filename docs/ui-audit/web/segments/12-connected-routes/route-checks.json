@@ -1,0 +1,218 @@
+[
+  {
+    "documentWidth": 1425,
+    "forms": 0,
+    "headings": [
+      "A smarter way to spend, save and send",
+      "An AI that explains your money",
+      "Money that moves at your speed",
+      "Security you never have to think about",
+      "Ready to make your money make sense?"
+    ],
+    "links": [
+      {
+        "href": "/contact",
+        "text": "Get started"
+      }
+    ],
+    "title": "Features · Bonde",
+    "url": "http://127.0.0.1:3403/features",
+    "width": 1440
+  },
+  {
+    "documentWidth": 375,
+    "forms": 0,
+    "headings": [
+      "A smarter way to spend, save and send",
+      "An AI that explains your money",
+      "Money that moves at your speed",
+      "Security you never have to think about",
+      "Ready to make your money make sense?"
+    ],
+    "links": [
+      {
+        "href": "/contact",
+        "text": "Get started"
+      }
+    ],
+    "title": "Features · Bonde",
+    "url": "http://127.0.0.1:3403/features",
+    "width": 390
+  },
+  {
+    "documentWidth": 1425,
+    "forms": 0,
+    "headings": [
+      "From sign-up to first transfer in minutes",
+      "Everything provisioned for you",
+      "Your deposit details, in one place",
+      "Insight with every transaction",
+      "Ready to make your money make sense?"
+    ],
+    "links": [
+      {
+        "href": "/contact",
+        "text": "Get started"
+      },
+      {
+        "href": "/contact",
+        "text": "Get started"
+      }
+    ],
+    "title": "How it works · Bonde",
+    "url": "http://127.0.0.1:3403/how-it-works",
+    "width": 1440
+  },
+  {
+    "documentWidth": 375,
+    "forms": 0,
+    "headings": [
+      "From sign-up to first transfer in minutes",
+      "Everything provisioned for you",
+      "Your deposit details, in one place",
+      "Insight with every transaction",
+      "Ready to make your money make sense?"
+    ],
+    "links": [
+      {
+        "href": "/contact",
+        "text": "Get started"
+      },
+      {
+        "href": "/contact",
+        "text": "Get started"
+      }
+    ],
+    "title": "How it works · Bonde",
+    "url": "http://127.0.0.1:3403/how-it-works",
+    "width": 390
+  },
+  {
+    "documentWidth": 1425,
+    "forms": 0,
+    "headings": [
+      "We're making money make sense",
+      "Ready to make your money make sense?"
+    ],
+    "links": [
+      {
+        "href": "/contact",
+        "text": "Get started"
+      }
+    ],
+    "title": "About · Bonde",
+    "url": "http://127.0.0.1:3403/about",
+    "width": 1440
+  },
+  {
+    "documentWidth": 375,
+    "forms": 0,
+    "headings": [
+      "We're making money make sense",
+      "Ready to make your money make sense?"
+    ],
+    "links": [
+      {
+        "href": "/contact",
+        "text": "Get started"
+      }
+    ],
+    "title": "About · Bonde",
+    "url": "http://127.0.0.1:3403/about",
+    "width": 390
+  },
+  {
+    "documentWidth": 1425,
+    "forms": 1,
+    "headings": [
+      "Let's talk",
+      "Email us",
+      "What to expect",
+      "Follow along"
+    ],
+    "links": [
+      {
+        "href": "mailto:usebonde@gmail.com",
+        "text": "usebonde@gmail.com"
+      },
+      {
+        "href": "https://x.com/usebonde?s=11",
+        "text": ""
+      },
+      {
+        "href": "https://www.instagram.com/use_bonde?vrfl=dWs3cnZyOTM2M3hz&utm_source=qr",
+        "text": ""
+      },
+      {
+        "href": "https://www.linkedin.com/company/usebonde/",
+        "text": ""
+      }
+    ],
+    "title": "Contact · Bonde",
+    "url": "http://127.0.0.1:3403/contact",
+    "width": 1440
+  },
+  {
+    "documentWidth": 375,
+    "forms": 1,
+    "headings": [
+      "Let's talk",
+      "Email us",
+      "What to expect",
+      "Follow along"
+    ],
+    "links": [
+      {
+        "href": "mailto:usebonde@gmail.com",
+        "text": "usebonde@gmail.com"
+      },
+      {
+        "href": "https://x.com/usebonde?s=11",
+        "text": ""
+      },
+      {
+        "href": "https://www.instagram.com/use_bonde?vrfl=dWs3cnZyOTM2M3hz&utm_source=qr",
+        "text": ""
+      },
+      {
+        "href": "https://www.linkedin.com/company/usebonde/",
+        "text": ""
+      }
+    ],
+    "title": "Contact · Bonde",
+    "url": "http://127.0.0.1:3403/contact",
+    "width": 390
+  },
+  {
+    "documentWidth": 1440,
+    "forms": 0,
+    "headings": [
+      "Page not found"
+    ],
+    "links": [
+      {
+        "href": "/",
+        "text": "Back to home"
+      }
+    ],
+    "title": "Bonde — Your money, with an AI that actually gets you.",
+    "url": "http://127.0.0.1:3403/audit-page-not-found",
+    "width": 1440
+  },
+  {
+    "documentWidth": 375,
+    "forms": 0,
+    "headings": [
+      "Page not found"
+    ],
+    "links": [
+      {
+        "href": "/",
+        "text": "Back to home"
+      }
+    ],
+    "title": "Bonde — Your money, with an AI that actually gets you.",
+    "url": "http://127.0.0.1:3403/audit-page-not-found",
+    "width": 390
+  }
+]

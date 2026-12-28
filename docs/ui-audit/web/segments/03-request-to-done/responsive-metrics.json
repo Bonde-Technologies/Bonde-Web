@@ -1,0 +1,527 @@
+[
+  {
+    "allSectionOrder": [
+      "hero",
+      "features",
+      "how-it-works",
+      "why-bonde",
+      "hero"
+    ],
+    "documentWidth": 1425,
+    "grid": {
+      "columns": "254px 254px 254px 254px",
+      "gap": "24px"
+    },
+    "hash": "#how-it-works",
+    "heading": {
+      "align": "center",
+      "color": "oklch(0.985 0 0)",
+      "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "lineHeight": "40px",
+      "size": "36px",
+      "text": "Up and running in four simple steps",
+      "weight": "600"
+    },
+    "height": 1100,
+    "interactiveElements": 0,
+    "previousSection": "features",
+    "sectionRect": {
+      "height": 514,
+      "width": 1425,
+      "x": 0,
+      "y": 1560
+    },
+    "sectionStyle": {
+      "background": "oklab(0.269 0.00165715 -0.00576662 / 0.2)",
+      "paddingBottom": "96px",
+      "paddingTop": "96px"
+    },
+    "steps": [
+      {
+        "description": "Sign up with your email in under a minute. No paperwork, no branch visits, no waiting.",
+        "opacity": "1",
+        "title": "Create your account",
+        "type": {
+          "align": "start",
+          "color": "oklch(0.985 0 0)",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "28px",
+          "size": "18px",
+          "weight": "600"
+        },
+        "width": 254,
+        "x": 168.5,
+        "y": 1881
+      },
+      {
+        "description": "A quick, secure check unlocks your account, wallet and virtual card — all provisioned instantly.",
+        "opacity": "1",
+        "title": "Verify your identity",
+        "type": {
+          "align": "start",
+          "color": "oklch(0.985 0 0)",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "28px",
+          "size": "18px",
+          "weight": "600"
+        },
+        "width": 254,
+        "x": 446.5,
+        "y": 1881
+      },
+      {
+        "description": "Fund your wallet from your bank or a card. Your balance and deposit details stay in one place.",
+        "opacity": "1",
+        "title": "Add money",
+        "type": {
+          "align": "start",
+          "color": "oklch(0.985 0 0)",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "28px",
+          "size": "18px",
+          "weight": "600"
+        },
+        "width": 254,
+        "x": 724.5,
+        "y": 1881
+      },
+      {
+        "description": "Pay, send and save as usual while Bonde explains your money and keeps you on budget.",
+        "opacity": "1",
+        "title": "Spend and track with AI",
+        "type": {
+          "align": "start",
+          "color": "oklch(0.985 0 0)",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "28px",
+          "size": "18px",
+          "weight": "600"
+        },
+        "width": 254,
+        "x": 1002.5,
+        "y": 1881
+      }
+    ],
+    "width": 1440
+  },
+  {
+    "allSectionOrder": [
+      "hero",
+      "features",
+      "how-it-works",
+      "why-bonde",
+      "hero"
+    ],
+    "documentWidth": 1009,
+    "grid": {
+      "columns": "218.25px 218.25px 218.25px 218.25px",
+      "gap": "24px"
+    },
+    "hash": "#how-it-works",
+    "heading": {
+      "align": "center",
+      "color": "oklch(0.985 0 0)",
+      "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "lineHeight": "40px",
+      "size": "36px",
+      "text": "Up and running in four simple steps",
+      "weight": "600"
+    },
+    "height": 768,
+    "interactiveElements": 0,
+    "previousSection": "features",
+    "sectionRect": {
+      "height": 534,
+      "width": 1009,
+      "x": 0,
+      "y": 1620
+    },
+    "sectionStyle": {
+      "background": "oklab(0.269 0.00165715 -0.00576662 / 0.2)",
+      "paddingBottom": "96px",
+      "paddingTop": "96px"
+    },
+    "steps": [
+      {
+        "description": "Sign up with your email in under a minute. No paperwork, no branch visits, no waiting.",
+        "opacity": "1",
+        "title": "Create your account",
+        "type": {
+          "align": "start",
+          "color": "oklch(0.985 0 0)",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "28px",
+          "size": "18px",
+          "weight": "600"
+        },
+        "width": 218.25,
+        "x": 32,
+        "y": 1941
+      },
+      {
+        "description": "A quick, secure check unlocks your account, wallet and virtual card — all provisioned instantly.",
+        "opacity": "1",
+        "title": "Verify your identity",
+        "type": {
+          "align": "start",
+          "color": "oklch(0.985 0 0)",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "28px",
+          "size": "18px",
+          "weight": "600"
+        },
+        "width": 218.25,
+        "x": 274.25,
+        "y": 1941
+      },
+      {
+        "description": "Fund your wallet from your bank or a card. Your balance and deposit details stay in one place.",
+        "opacity": "1",
+        "title": "Add money",
+        "type": {
+          "align": "start",
+          "color": "oklch(0.985 0 0)",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "28px",
+          "size": "18px",
+          "weight": "600"
+        },
+        "width": 218.25,
+        "x": 516.5,
+        "y": 1941
+      },
+      {
+        "description": "Pay, send and save as usual while Bonde explains your money and keeps you on budget.",
+        "opacity": "1",
+        "title": "Spend and track with AI",
+        "type": {
+          "align": "start",
+          "color": "oklch(0.985 0 0)",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "28px",
+          "size": "18px",
+          "weight": "600"
+        },
+        "width": 218.25,
+        "x": 758.75,
+        "y": 1941
+      }
+    ],
+    "width": 1024
+  },
+  {
+    "allSectionOrder": [
+      "hero",
+      "features",
+      "how-it-works",
+      "why-bonde",
+      "hero"
+    ],
+    "documentWidth": 753,
+    "grid": {
+      "columns": "340.5px 340.5px",
+      "gap": "24px"
+    },
+    "hash": "#how-it-works",
+    "heading": {
+      "align": "center",
+      "color": "oklch(0.985 0 0)",
+      "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "lineHeight": "40px",
+      "size": "36px",
+      "text": "Up and running in four simple steps",
+      "weight": "600"
+    },
+    "height": 1024,
+    "interactiveElements": 0,
+    "previousSection": "features",
+    "sectionRect": {
+      "height": 650,
+      "width": 753,
+      "x": 0,
+      "y": 2154
+    },
+    "sectionStyle": {
+      "background": "oklab(0.269 0.00165715 -0.00576662 / 0.2)",
+      "paddingBottom": "96px",
+      "paddingTop": "96px"
+    },
+    "steps": [
+      {
+        "description": "Sign up with your email in under a minute. No paperwork, no branch visits, no waiting.",
+        "opacity": "1",
+        "title": "Create your account",
+        "type": {
+          "align": "start",
+          "color": "oklch(0.985 0 0)",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "28px",
+          "size": "18px",
+          "weight": "600"
+        },
+        "width": 340.5,
+        "x": 24,
+        "y": 2475
+      },
+      {
+        "description": "A quick, secure check unlocks your account, wallet and virtual card — all provisioned instantly.",
+        "opacity": "1",
+        "title": "Verify your identity",
+        "type": {
+          "align": "start",
+          "color": "oklch(0.985 0 0)",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "28px",
+          "size": "18px",
+          "weight": "600"
+        },
+        "width": 340.5,
+        "x": 388.5,
+        "y": 2475
+      },
+      {
+        "description": "Fund your wallet from your bank or a card. Your balance and deposit details stay in one place.",
+        "opacity": "1",
+        "title": "Add money",
+        "type": {
+          "align": "start",
+          "color": "oklch(0.985 0 0)",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "28px",
+          "size": "18px",
+          "weight": "600"
+        },
+        "width": 340.5,
+        "x": 24,
+        "y": 2631
+      },
+      {
+        "description": "Pay, send and save as usual while Bonde explains your money and keeps you on budget.",
+        "opacity": "1",
+        "title": "Spend and track with AI",
+        "type": {
+          "align": "start",
+          "color": "oklch(0.985 0 0)",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "28px",
+          "size": "18px",
+          "weight": "600"
+        },
+        "width": 340.5,
+        "x": 388.5,
+        "y": 2631
+      }
+    ],
+    "width": 768
+  },
+  {
+    "allSectionOrder": [
+      "hero",
+      "features",
+      "how-it-works",
+      "why-bonde",
+      "hero"
+    ],
+    "documentWidth": 375,
+    "grid": {
+      "columns": "343px",
+      "gap": "24px"
+    },
+    "hash": "#how-it-works",
+    "heading": {
+      "align": "center",
+      "color": "oklch(0.985 0 0)",
+      "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "lineHeight": "36px",
+      "size": "30px",
+      "text": "Up and running in four simple steps",
+      "weight": "600"
+    },
+    "height": 844,
+    "interactiveElements": 0,
+    "previousSection": "features",
+    "sectionRect": {
+      "height": 954,
+      "width": 375,
+      "x": 0,
+      "y": 2800
+    },
+    "sectionStyle": {
+      "background": "oklab(0.269 0.00165715 -0.00576662 / 0.2)",
+      "paddingBottom": "64px",
+      "paddingTop": "64px"
+    },
+    "steps": [
+      {
+        "description": "Sign up with your email in under a minute. No paperwork, no branch visits, no waiting.",
+        "opacity": "1",
+        "title": "Create your account",
+        "type": {
+          "align": "start",
+          "color": "oklch(0.985 0 0)",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "28px",
+          "size": "18px",
+          "weight": "600"
+        },
+        "width": 343,
+        "x": 16,
+        "y": 3145
+      },
+      {
+        "description": "A quick, secure check unlocks your account, wallet and virtual card — all provisioned instantly.",
+        "opacity": "1",
+        "title": "Verify your identity",
+        "type": {
+          "align": "start",
+          "color": "oklch(0.985 0 0)",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "28px",
+          "size": "18px",
+          "weight": "600"
+        },
+        "width": 343,
+        "x": 16,
+        "y": 3301
+      },
+      {
+        "description": "Fund your wallet from your bank or a card. Your balance and deposit details stay in one place.",
+        "opacity": "1",
+        "title": "Add money",
+        "type": {
+          "align": "start",
+          "color": "oklch(0.985 0 0)",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "28px",
+          "size": "18px",
+          "weight": "600"
+        },
+        "width": 343,
+        "x": 16,
+        "y": 3457
+      },
+      {
+        "description": "Pay, send and save as usual while Bonde explains your money and keeps you on budget.",
+        "opacity": "1",
+        "title": "Spend and track with AI",
+        "type": {
+          "align": "start",
+          "color": "oklch(0.985 0 0)",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "28px",
+          "size": "18px",
+          "weight": "600"
+        },
+        "width": 343,
+        "x": 16,
+        "y": 3613
+      }
+    ],
+    "width": 390
+  },
+  {
+    "allSectionOrder": [
+      "hero",
+      "features",
+      "how-it-works",
+      "why-bonde",
+      "hero"
+    ],
+    "documentWidth": 305,
+    "grid": {
+      "columns": "273px",
+      "gap": "24px"
+    },
+    "hash": "#how-it-works",
+    "heading": {
+      "align": "center",
+      "color": "oklch(0.985 0 0)",
+      "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "lineHeight": "36px",
+      "size": "30px",
+      "text": "Up and running in four simple steps",
+      "weight": "600"
+    },
+    "height": 568,
+    "interactiveElements": 0,
+    "previousSection": "features",
+    "sectionRect": {
+      "height": 1058,
+      "width": 305,
+      "x": 0,
+      "y": 3048
+    },
+    "sectionStyle": {
+      "background": "oklab(0.269 0.00165715 -0.00576662 / 0.2)",
+      "paddingBottom": "64px",
+      "paddingTop": "64px"
+    },
+    "steps": [
+      {
+        "description": "Sign up with your email in under a minute. No paperwork, no branch visits, no waiting.",
+        "opacity": "1",
+        "title": "Create your account",
+        "type": {
+          "align": "start",
+          "color": "oklch(0.985 0 0)",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "28px",
+          "size": "18px",
+          "weight": "600"
+        },
+        "width": 273,
+        "x": 16,
+        "y": 3417
+      },
+      {
+        "description": "A quick, secure check unlocks your account, wallet and virtual card — all provisioned instantly.",
+        "opacity": "1",
+        "title": "Verify your identity",
+        "type": {
+          "align": "start",
+          "color": "oklch(0.985 0 0)",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "28px",
+          "size": "18px",
+          "weight": "600"
+        },
+        "width": 273,
+        "x": 16,
+        "y": 3593
+      },
+      {
+        "description": "Fund your wallet from your bank or a card. Your balance and deposit details stay in one place.",
+        "opacity": "1",
+        "title": "Add money",
+        "type": {
+          "align": "start",
+          "color": "oklch(0.985 0 0)",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "28px",
+          "size": "18px",
+          "weight": "600"
+        },
+        "width": 273,
+        "x": 16,
+        "y": 3769
+      },
+      {
+        "description": "Pay, send and save as usual while Bonde explains your money and keeps you on budget.",
+        "opacity": "1",
+        "title": "Spend and track with AI",
+        "type": {
+          "align": "start",
+          "color": "oklch(0.985 0 0)",
+          "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "lineHeight": "28px",
+          "size": "18px",
+          "weight": "600"
+        },
+        "width": 273,
+        "x": 16,
+        "y": 3945
+      }
+    ],
+    "width": 320
+  }
+]

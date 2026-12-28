@@ -30,3 +30,11 @@ export function LinkedInIcon(props: IconProps) {
     </svg>
   );
 }
+
+export function FacebookIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...props}>
+      <path d="M14.5 8H17V4h-3c-4 0-5 2.2-5 5.4V12H6v4h3v8h4v-8h3.2l.8-4h-4V9.5c0-1 .5-1.5 1.5-1.5Z" />
+    </svg>
+  );
+}

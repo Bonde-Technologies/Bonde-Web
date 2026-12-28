@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-28",
+  "branch": "feat/mobile-figma-ui-remediation",
+  "baseline_commit": "277adaa",
+  "scope": "One segment: remaining exact card artwork, FAQ, footer, adapted pages and confirmed Contact flow fix",
+  "resolved_ids": [
+    "WEB-041",
+    "WEB-042",
+    "WEB-044",
+    "WEB-047",
+    "WEB-048",
+    "WEB-049",
+    "WEB-052",
+    "WEB-053",
+    "WEB-054",
+    "WEB-055",
+    "WEB-056",
+    "WEB-058",
+    "WEB-059",
+    "WEB-060",
+    "WEB-061",
+    "WEB-062",
+    "WEB-063"
+  ],
+  "approval": "../../approvals/2026-12-28-pre-release-content.json",
+  "validation": {
+    "lint": "passed",
+    "typescript": "passed",
+    "website_production_build": "passed: isolated no-secret copy, webpack",
+    "wishlist_production_build": "passed: isolated no-secret copy, webpack",
+    "site_boundary_http_tests": 13,
+    "read_only_app_link_http_tests": 21,
+    "main_homepage_viewports": 5,
+    "connected_page_viewports": 50,
+    "wishlist_viewports": 5,
+    "widths": [
+      320,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "no_document_overflow": true,
+    "keyboard_and_context": "flow-checks.json",
+    "protected_form": "form-preservation.json"
+  },
+  "limits": [
+    "Final user visual sign-off remains pending",
+    "Adapted information pages have no dedicated verified Figma owner frame",
+    "Figma Budget-Lockrd title retained verbatim",
+    "Existing Privacy/Terms content and dates retained; AI policy is approved-direction pre-release content",
+    "No valid contact/signup/email sent; provider acceptance deferred",
+    "Existing public social URLs retained, ownership not verified",
+    "No signing, push, publication or deployment; live wishlist unchanged"
+  ]
+}

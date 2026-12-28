@@ -1,0 +1,393 @@
+- application [active]
+- status: Screenreader support for the board is currently disabled. To enable it via Accessibility settings, press Ctrl+K, type Accessibility Settings, and press Enter. To see available keyboard shortcuts, enter Ctrl+Shift+Question mark .
+- status
+- region "Comments on canvas":
+  - button "Create new comment"
+- region "Left sidebar":
+  - toolbar "Navigation Bar":
+    - button "Main menu":
+    - separator
+    - button "File" [expanded]:
+      - generic: File
+    - button "Agents":
+      - generic: Agents
+    - button "Review library updates":
+  - button "BONDE, file name": BONDE
+  - generic: File name
+  - button "Edit file menu":
+  - button "Minimize UI":
+  - heading "Pages Find" [level=2]:
+    - button "Pages" [expanded]:
+      - generic: Pages
+    - button "Find":
+  - grid:
+    - row "The UI Ready for dev":
+      - gridcell "The UI Ready for dev":
+        - button "The UI Ready for dev":
+          - generic: The UI
+          - img "Ready for dev"
+    - row "Design System":
+      - gridcell "Design System":
+        - button "Design System":
+          - generic: Design System
+    - row "Sandbox":
+      - gridcell "Sandbox":
+        - button "Sandbox":
+          - generic: Sandbox
+  - slider "Resize handle"
+  - heading "Layers Collapse layers" [level=2]:
+    - button "Layers" [expanded]:
+      - generic: Layers
+    - button "Collapse layers":
+  - treegrid:
+    - row "Login&Signup":
+      - button:
+      - gridcell:
+      - gridcell "Login&Signup":
+        - generic: Login&Signup
+    - row "KYC":
+      - button:
+      - gridcell:
+      - gridcell "KYC":
+        - generic: KYC
+    - row "Passcode":
+      - button:
+      - gridcell:
+      - gridcell "Passcode":
+        - generic: Passcode
+    - row "Biometrics":
+      - button:
+      - gridcell:
+      - gridcell "Biometrics":
+        - generic: Biometrics
+    - row "Onboarding":
+      - button:
+      - gridcell:
+      - gridcell "Onboarding":
+        - generic: Onboarding
+    - row "Brand mark":
+      - gridcell:
+      - gridcell "Brand mark":
+        - generic: Brand mark
+    - row "Landing page(Mobile)" [expanded]:
+      - button:
+      - gridcell:
+      - gridcell "Landing page(Mobile)":
+        - generic: Landing page(Mobile)
+    - row "Landing Page" [expanded] [level=1]:
+      - button:
+      - gridcell:
+      - gridcell "Landing Page":
+        - generic: Landing Page
+    - row "Hero section" [expanded] [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "Hero section":
+        - generic: Hero section
+    - row "Nav bar" [level=3]:
+      - button:
+      - gridcell:
+      - gridcell "Nav bar":
+        - generic: Nav bar
+    - row "Text+butt0n+Image" [expanded] [level=3]:
+      - button:
+      - gridcell:
+      - gridcell "Text+butt0n+Image":
+        - generic: Text+butt0n+Image
+    - row "Frame 5" [level=4]:
+      - button:
+      - gridcell:
+      - gridcell "Frame 5":
+        - generic: Frame 5
+    - row "Background" [level=3]:
+      - button:
+      - gridcell:
+      - gridcell "Background":
+        - generic: Background
+    - row "How it works" [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "How it works":
+        - generic: How it works
+    - row "Frequently asked questions" [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "Frequently asked questions":
+        - generic: Frequently asked questions
+    - row "Footer" [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "Footer":
+        - generic: Footer
+    - row "Landing Page" [expanded] [level=1]:
+      - button:
+      - gridcell:
+      - gridcell "Landing Page":
+        - generic: Landing Page
+    - row "Hero section" [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "Hero section":
+        - generic: Hero section
+    - row "How it works" [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "How it works":
+        - generic: How it works
+    - row "Features" [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "Features":
+        - generic: Features
+    - row "Cards" [expanded] [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "Cards":
+        - generic: Cards
+    - row "Section introduction" [level=3]:
+      - button:
+      - gridcell:
+      - gridcell "Section introduction":
+        - generic: Section introduction
+    - row "Card collection" [expanded] [level=3]:
+      - button:
+      - gridcell:
+      - gridcell "Card collection":
+        - generic: Card collection
+    - row "Card offering" [level=4]:
+      - button:
+      - gridcell:
+      - gridcell "Card offering":
+        - generic: Card offering
+    - row "Card offering" [level=4]:
+      - button:
+      - gridcell:
+      - gridcell "Card offering":
+        - generic: Card offering
+    - row "Card offering" [level=4]:
+      - button:
+      - gridcell:
+      - gridcell "Card offering":
+        - generic: Card offering
+    - row "Card offering" [level=4]:
+      - button:
+      - gridcell:
+      - gridcell "Card offering":
+        - generic: Card offering
+    - row "Card offering" [level=4]:
+      - button:
+      - gridcell:
+      - gridcell "Card offering":
+        - generic: Card offering
+    - row "Card offering" [expanded] [level=4]:
+      - button:
+      - gridcell:
+      - gridcell "Card offering":
+        - generic: Card offering
+    - row "Virtual card" [level=5]:
+      - button:
+      - gridcell:
+      - gridcell "Virtual card":
+        - generic: Virtual card
+    - row "Card description" [expanded] [level=5]:
+      - button:
+      - gridcell:
+      - gridcell "Card description":
+        - generic: Card description
+    - row "Card title" [level=6] [selected]:
+      - gridcell:
+      - gridcell "Card title":
+        - generic: Card title
+    - row "Description" [level=6]:
+      - gridcell:
+      - gridcell "Description":
+        - generic: Description
+    - row "AI wallet" [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "AI wallet":
+        - generic: AI wallet
+    - row "Frequently asked questions" [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "Frequently asked questions":
+        - generic: Frequently asked questions
+    - row "Final invitation" [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "Final invitation":
+        - generic: Final invitation
+    - row "Footer" [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "Footer":
+        - generic: Footer
+    - row "Website (Desktop)" [expanded]:
+      - button:
+      - gridcell:
+      - gridcell "Website (Desktop)":
+        - generic: Website (Desktop)
+    - row "Legal" [expanded] [level=1]:
+      - button:
+      - gridcell:
+      - gridcell "Legal":
+        - generic: Legal
+    - row "Hero section" [expanded] [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "Hero section":
+        - generic: Hero section
+    - row "Nav bar" [level=3]:
+      - button:
+      - gridcell:
+      - gridcell "Nav bar":
+        - generic: Nav bar
+    - row "Frame 5" [level=3]:
+      - button:
+      - gridcell:
+      - gridcell "Frame 5":
+        - generic: Frame 5
+    - row "Background" [level=3]:
+      - button:
+      - gridcell:
+      - gridcell "Background":
+        - generic: Background
+    - row "Problem and positioning" [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "Problem and positioning":
+        - generic: Problem and positioning
+    - row "How it works" [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "How it works":
+        - generic: How it works
+    - row "Prcing" [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "Prcing":
+        - generic: Prcing
+    - row "Frequently asked questions" [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "Frequently asked questions":
+        - generic: Frequently asked questions
+    - row "Footer" [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "Footer":
+        - generic: Footer
+    - row "Landing page" [level=1]:
+      - button:
+      - gridcell:
+      - gridcell "Landing page":
+        - generic: Landing page
+    - row "Splash screen":
+      - button:
+      - gridcell:
+      - gridcell "Splash screen":
+        - generic: Splash screen
+    - row "Transaction detail · In progress":
+      - button:
+      - gridcell:
+      - gridcell "Transaction detail · In progress":
+        - generic: Transaction detail · In progress
+  - slider "Resize handle"
+- region "Right sidebar":
+  - button "Multiplayer tools":
+  - group "Prototype view":
+    - button "Present":
+    - button "Prototype view":
+  - button "Share":
+    - generic: Share
+  - tablist:
+    - tab "Comments":
+      - generic: Comments
+      - generic: Comments
+    - tab "Properties" [selected]:
+      - generic: Properties
+      - generic: Properties
+  - button "100%, zoom and view options":
+    - text: 100%
+  - generic: Get coding, faster
+  - button "Close":
+  - img "Mock box model and css code snippet"
+  - text: Dev Mode simplifies handoff, speeds up inspection, and integrates with tools like VS Code and Storybook.
+  - button "Request access":
+    - generic: Request access
+  - img "Text":
+  - generic: Text
+  - button "Card title"
+  - heading "Layout" [level=3]
+  - button "Copy":
+  - 'button "Copy Width: 253.76px"':
+    - generic "Width"
+    - generic "253.76px"
+  - 'button "Copy Height: 21px"':
+    - generic "Height"
+    - generic "21px"
+  - heading "Content" [level=3]
+  - button "Copy":
+  - button "Budget-Lockrd Card":
+    - generic: Budget-Lockrd Card
+  - heading "Typography" [level=3]
+  - button "Copy":
+  - 'button "Copy Font: Geist"':
+    - generic "Font"
+    - generic "Geist"
+  - 'button "Copy Weight: 600"':
+    - generic "Weight"
+    - generic "600"
+  - 'button "Copy Style: SemiBold"':
+    - generic "Style"
+    - generic "SemiBold"
+  - 'button "Copy Size: 16.37px"':
+    - generic "Size"
+    - generic "16.37px"
+  - 'button "Copy Line height: 130%"':
+    - generic "Line height"
+    - generic "130%"
+  - 'button "Copy Letter spacing: 0%"':
+    - generic "Letter spacing"
+    - generic "0%"
+  - heading "Colors" [level=3]
+  - generic: Color format
+  - combobox "Color format":
+    - generic: Hex
+  - button "Copy":
+  - button "Neturals/Slate/White Neturals/Slate/White":
+    - img "Neturals/Slate/White":
+    - button "Neturals/Slate/White":
+      - generic "Neturals/Slate/White"
+  - button "#FFFFFF":
+    - generic: "#FFFFFF"
+  - button "Export":
+    - generic: Export
+  - button "Add export settings":
+  - slider "Resize handle"
+- region "Application toolbar":
+  - toolbar "Editor":
+    - button "Move" [pressed]:
+    - button "Hand tool":
+    - text: Ask to edit Request sent Get admin access
+    - button "Comment (6 unread)":
+    - button "Ask to edit":
+      - generic: Ask to edit
+    - text: Request sent Get admin access
+    - text: Ask to edit Request sent Get admin access
+    - radiogroup "Toolbelt Mode":
+      - generic: Toolbelt Mode
+      - radio "Draw"
+      - generic: Draw
+      - radio "Design" [checked]
+      - generic: Design
+      - radio "Motion"
+      - generic: Motion
+      - radio "Dev Mode"
+      - generic: Dev Mode
+- region "Help/zoom toolbar":
+  - toolbar "Help/zoom toolbar":
+    - button "Help":
+- status
+- alert
+- alert

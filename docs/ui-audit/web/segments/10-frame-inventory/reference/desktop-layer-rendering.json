@@ -1,0 +1,62 @@
+[
+  {
+    "color": "rgb(255, 255, 255)",
+    "name": "Hero section",
+    "pos": "1",
+    "total": "10"
+  },
+  {
+    "color": "rgba(255, 255, 255, 0.4)",
+    "name": "Problem and positioning",
+    "pos": "2",
+    "total": "10"
+  },
+  {
+    "color": "rgb(255, 255, 255)",
+    "name": "How it works",
+    "pos": "3",
+    "total": "10"
+  },
+  {
+    "color": "rgb(255, 255, 255)",
+    "name": "Features",
+    "pos": "4",
+    "total": "10"
+  },
+  {
+    "color": "rgb(255, 255, 255)",
+    "name": "Cards",
+    "pos": "5",
+    "total": "10"
+  },
+  {
+    "color": "rgb(255, 255, 255)",
+    "name": "AI",
+    "pos": "6",
+    "total": "10"
+  },
+  {
+    "color": "rgba(255, 255, 255, 0.4)",
+    "name": "Prcing",
+    "pos": "7",
+    "total": "10"
+  },
+  {
+    "color": "rgb(255, 255, 255)",
+    "name": "Frequently asked questions",
+    "pos": "8",
+    "total": "10"
+  },
+  {
+    "color": "rgb(255, 255, 255)",
+    "name": "Final invitation",
+    "pos": "9",
+    "total": "10"
+  },
+  {
+    "color": "rgb(255, 255, 255)",
+    "name": "Footer",
+    "pos": "10",
+    "total": "10"
+  }
+]

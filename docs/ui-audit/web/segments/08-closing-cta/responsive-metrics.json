@@ -1,0 +1,197 @@
+[
+  {
+    "description": "Create your Bonde account in minutes and let AI take the guesswork out of your money.",
+    "documentWidth": 1425,
+    "heading": {
+      "align": "center",
+      "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "lineHeight": "40px",
+      "size": "36px",
+      "text": "Ready to make your money make sense?",
+      "weight": "600"
+    },
+    "height": 1100,
+    "images": 0,
+    "links": [
+      {
+        "href": "/contact",
+        "text": "Get started"
+      }
+    ],
+    "opacity": "1",
+    "panel": {
+      "background": "oklch(0.21 0.006 285.885)",
+      "padding": "56px 48px",
+      "radius": "24px"
+    },
+    "panelRect": {
+      "height": 290,
+      "width": 1088,
+      "x": 168.5,
+      "y": 2354
+    },
+    "sectionRect": {
+      "height": 386,
+      "width": 1425,
+      "x": 0,
+      "y": 2354
+    },
+    "width": 1440
+  },
+  {
+    "description": "Create your Bonde account in minutes and let AI take the guesswork out of your money.",
+    "documentWidth": 1009,
+    "heading": {
+      "align": "center",
+      "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "lineHeight": "40px",
+      "size": "36px",
+      "text": "Ready to make your money make sense?",
+      "weight": "600"
+    },
+    "height": 768,
+    "images": 0,
+    "links": [
+      {
+        "href": "/contact",
+        "text": "Get started"
+      }
+    ],
+    "opacity": "1",
+    "panel": {
+      "background": "oklch(0.21 0.006 285.885)",
+      "padding": "56px 48px",
+      "radius": "24px"
+    },
+    "panelRect": {
+      "height": 290,
+      "width": 945,
+      "x": 32,
+      "y": 2434
+    },
+    "sectionRect": {
+      "height": 386,
+      "width": 1009,
+      "x": 0,
+      "y": 2434
+    },
+    "width": 1024
+  },
+  {
+    "description": "Create your Bonde account in minutes and let AI take the guesswork out of your money.",
+    "documentWidth": 753,
+    "heading": {
+      "align": "center",
+      "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "lineHeight": "40px",
+      "size": "36px",
+      "text": "Ready to make your money make sense?",
+      "weight": "600"
+    },
+    "height": 1024,
+    "images": 0,
+    "links": [
+      {
+        "href": "/contact",
+        "text": "Get started"
+      }
+    ],
+    "opacity": "1",
+    "panel": {
+      "background": "oklch(0.21 0.006 285.885)",
+      "padding": "56px 48px",
+      "radius": "24px"
+    },
+    "panelRect": {
+      "height": 330,
+      "width": 705,
+      "x": 24,
+      "y": 3164
+    },
+    "sectionRect": {
+      "height": 426,
+      "width": 753,
+      "x": 0,
+      "y": 3164
+    },
+    "width": 768
+  },
+  {
+    "description": "Create your Bonde account in minutes and let AI take the guesswork out of your money.",
+    "documentWidth": 375,
+    "heading": {
+      "align": "center",
+      "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "lineHeight": "36px",
+      "size": "30px",
+      "text": "Ready to make your money make sense?",
+      "weight": "600"
+    },
+    "height": 844,
+    "images": 0,
+    "links": [
+      {
+        "href": "/contact",
+        "text": "Get started"
+      }
+    ],
+    "opacity": "1",
+    "panel": {
+      "background": "oklch(0.21 0.006 285.885)",
+      "padding": "56px 24px",
+      "radius": "24px"
+    },
+    "panelRect": {
+      "height": 346,
+      "width": 343,
+      "x": 16,
+      "y": 4250
+    },
+    "sectionRect": {
+      "height": 410,
+      "width": 375,
+      "x": 0,
+      "y": 4250
+    },
+    "width": 390
+  },
+  {
+    "description": "Create your Bonde account in minutes and let AI take the guesswork out of your money.",
+    "documentWidth": 305,
+    "heading": {
+      "align": "center",
+      "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "lineHeight": "36px",
+      "size": "30px",
+      "text": "Ready to make your money make sense?",
+      "weight": "600"
+    },
+    "height": 568,
+    "images": 0,
+    "links": [
+      {
+        "href": "/contact",
+        "text": "Get started"
+      }
+    ],
+    "opacity": "1",
+    "panel": {
+      "background": "oklch(0.21 0.006 285.885)",
+      "padding": "56px 24px",
+      "radius": "24px"
+    },
+    "panelRect": {
+      "height": 406,
+      "width": 273,
+      "x": 16,
+      "y": 4622
+    },
+    "sectionRect": {
+      "height": 470,
+      "width": 305,
+      "x": 0,
+      "y": 4622
+    },
+    "width": 320
+  }
+]

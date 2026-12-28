@@ -1,0 +1,393 @@
+- application [active]
+- status: Screenreader support for the board is currently disabled. To enable it via Accessibility settings, press Ctrl+K, type Accessibility Settings, and press Enter. To see available keyboard shortcuts, enter Ctrl+Shift+Question mark .
+- status
+- region "Comments on canvas":
+  - button "Create new comment"
+- region "Left sidebar":
+  - toolbar "Navigation Bar":
+    - button "Main menu":
+    - separator
+    - button "File" [expanded]:
+      - generic: File
+    - button "Agents":
+      - generic: Agents
+    - button "Review library updates":
+  - button "BONDE, file name": BONDE
+  - generic: File name
+  - button "Edit file menu":
+  - button "Minimize UI":
+  - heading "Pages Find" [level=2]:
+    - button "Pages" [expanded]:
+      - generic: Pages
+    - button "Find":
+  - grid:
+    - row "The UI Ready for dev":
+      - gridcell "The UI Ready for dev":
+        - button "The UI Ready for dev":
+          - generic: The UI
+          - img "Ready for dev"
+    - row "Design System":
+      - gridcell "Design System":
+        - button "Design System":
+          - generic: Design System
+    - row "Sandbox":
+      - gridcell "Sandbox":
+        - button "Sandbox":
+          - generic: Sandbox
+  - slider "Resize handle"
+  - heading "Layers Collapse layers" [level=2]:
+    - button "Layers" [expanded]:
+      - generic: Layers
+    - button "Collapse layers":
+  - treegrid:
+    - row "Expand" [level=5]:
+      - gridcell:
+      - gridcell "Expand":
+        - generic: Expand
+    - row "Final invitation" [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "Final invitation":
+        - generic: Final invitation
+    - row "Footer" [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "Footer":
+        - generic: Footer
+    - row "Website (Desktop)" [expanded]:
+      - button:
+      - gridcell:
+      - gridcell "Website (Desktop)":
+        - generic: Website (Desktop)
+    - row "Legal" [level=1]:
+      - button:
+      - gridcell:
+      - gridcell "Legal":
+        - generic: Legal
+    - row "Landing page" [expanded] [level=1]:
+      - button:
+      - gridcell:
+      - gridcell "Landing page":
+        - generic: Landing page
+    - row "Hero section" [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "Hero section":
+        - generic: Hero section
+    - row "Problem and positioning" [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "Problem and positioning":
+        - generic: Problem and positioning
+    - row "How it works" [expanded] [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "How it works":
+        - generic: How it works
+    - row "Introduction" [expanded] [level=3]:
+      - button:
+      - gridcell:
+      - gridcell "Introduction":
+        - generic: Introduction
+    - row "Security heading" [level=4]:
+      - button:
+      - gridcell:
+      - gridcell "Security heading":
+        - generic: Security heading
+    - row "Description" [level=4]:
+      - gridcell:
+      - gridcell "Description":
+        - generic: Description
+    - row "Setup steps" [level=3]:
+      - button:
+      - gridcell:
+      - gridcell "Setup steps":
+        - generic: Setup steps
+    - row "Features" [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "Features":
+        - generic: Features
+    - row "Cards" [expanded] [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "Cards":
+        - generic: Cards
+    - row "Frame 1618872638" [expanded] [level=3]:
+      - button:
+      - gridcell:
+      - gridcell "Frame 1618872638":
+        - generic: Frame 1618872638
+    - row "Security heading" [level=4]:
+      - button:
+      - gridcell:
+      - gridcell "Security heading":
+        - generic: Security heading
+    - row "Carosel" [level=4]:
+      - button:
+      - gridcell:
+      - gridcell "Carosel":
+        - generic: Carosel
+    - row "Frame 1618872641" [level=3]:
+      - button:
+      - gridcell:
+      - gridcell "Frame 1618872641":
+        - generic: Frame 1618872641
+    - row "AI" [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "AI":
+        - generic: AI
+    - row "Prcing" [expanded] [level=2]:
+      - button:
+      - gridcell:
+      - gridcell "Prcing":
+        - generic: Prcing
+    - row "Frame 1618872638" [expanded] [level=3]:
+      - button:
+      - gridcell:
+      - gridcell "Frame 1618872638":
+        - generic: Frame 1618872638
+    - row "Section introduction" [expanded] [level=4]:
+      - button:
+      - gridcell:
+      - gridcell "Section introduction":
+        - generic: Section introduction
+    - row "Section label" [expanded] [level=5]:
+      - button:
+      - gridcell:
+      - gridcell "Section label":
+        - generic: Section label
+    - row "Accent mark" [level=6] [selected]:
+      - gridcell:
+      - gridcell "Accent mark":
+        - generic: Accent mark
+    - row "Eyebrow" [level=6] [selected]:
+      - gridcell:
+      - gridcell "Eyebrow":
+        - generic: Eyebrow
+    - row "Introduction" [expanded] [level=5]:
+      - button:
+      - gridcell:
+      - gridcell "Introduction":
+        - generic: Introduction
+    - row "Heading" [level=6] [selected]:
+      - gridcell:
+      - gridcell "Heading":
+        - generic: Heading
+    - row "Frame 1618871662" [expanded] [level=4]:
+      - button:
+      - gridcell:
+      - gridcell "Frame 1618871662":
+        - generic: Frame 1618871662
+    - row "Monthly" [level=5] [selected]:
+      - gridcell:
+      - gridcell "Monthly":
+        - generic: Monthly
+    - row "Frame 1618871660" [expanded] [level=5]:
+      - button:
+      - gridcell:
+      - gridcell "Frame 1618871660":
+        - generic: Frame 1618871660
+    - row "Yearly" [level=6] [selected]:
+      - gridcell:
+      - gridcell "Yearly":
+        - generic: Yearly
+    - row "Frame 1618872641" [expanded] [level=3]:
+      - button:
+      - gridcell:
+      - gridcell "Frame 1618872641":
+        - generic: Frame 1618872641
+    - row "Frame 1618872644" [expanded] [level=4]:
+      - button:
+      - gridcell:
+      - gridcell "Frame 1618872644":
+        - generic: Frame 1618872644
+    - row "Frame 1618871678" [expanded] [level=5]:
+      - button:
+      - gridcell:
+      - gridcell "Frame 1618871678":
+        - generic: Frame 1618871678
+    - row "Frame 1618871692" [expanded] [level=6]:
+      - button:
+      - gridcell:
+      - gridcell "Frame 1618871692":
+        - generic: Frame 1618871692
+    - row "Select Plan" [level=7] [selected]:
+      - gridcell:
+      - gridcell "Select Plan":
+        - generic: Select Plan
+    - row "div" [expanded] [level=6]:
+      - button:
+      - gridcell:
+      - gridcell "div":
+        - generic: div
+    - row "Frame 1618871753" [level=7] [selected]:
+      - button:
+      - gridcell:
+      - gridcell "Frame 1618871753":
+        - generic: Frame 1618871753
+    - row "span" [level=7] [selected]:
+      - button:
+      - gridcell:
+      - gridcell "span":
+        - generic: span
+    - row "/ month" [level=7] [selected]:
+      - gridcell:
+      - gridcell "/ month":
+        - generic: / month
+    - row "Strong → $8" [level=6] [selected]:
+      - gridcell:
+      - gridcell "Strong → $8":
+        - generic: Strong → $8
+    - row "List → Item → More Coming Soon" [level=6] [selected]:
+      - gridcell:
+      - gridcell "List → Item → More Coming Soon":
+        - generic: List → Item → More Coming Soon
+    - row "List → Item → SVG" [expanded] [level=6]:
+      - button:
+      - gridcell:
+      - gridcell "List → Item → SVG":
+        - generic: List → Item → SVG
+    - row "Vector" [level=7] [selected]:
+      - gridcell:
+      - gridcell "Vector":
+        - generic: Vector
+    - row "Vector" [level=7] [selected]:
+      - gridcell:
+      - gridcell "Vector":
+        - generic: Vector
+    - row "List → Item → Unlimited Clipboard History" [level=6] [selected]:
+      - gridcell:
+      - gridcell "List → Item → Unlimited Clipboard History":
+        - generic: List → Item → Unlimited Clipboard History
+    - row "List → Item → SVG" [expanded] [level=6]:
+      - button:
+      - gridcell:
+      - gridcell "List → Item → SVG":
+        - generic: List → Item → SVG
+    - row "Vector" [level=7] [selected]:
+      - gridcell:
+      - gridcell "Vector":
+        - generic: Vector
+    - row "List → Item → Custom Themes" [level=6] [selected]:
+      - gridcell:
+      - gridcell "List → Item → Custom Themes":
+        - generic: List → Item → Custom Themes
+    - row "List → Item → SVG" [expanded] [level=6]:
+      - button:
+      - gridcell:
+      - gridcell "List → Item → SVG":
+        - generic: List → Item → SVG
+    - row "Vector" [level=7] [selected]:
+      - gridcell:
+      - gridcell "Vector":
+        - generic: Vector
+    - row "List → Item → Cloud Sync" [level=6] [selected]:
+      - gridcell:
+      - gridcell "List → Item → Cloud Sync":
+        - generic: List → Item → Cloud Sync
+    - row "List → Item → SVG" [expanded] [level=6]:
+      - button:
+      - gridcell:
+      - gridcell "List → Item → SVG":
+        - generic: List → Item → SVG
+    - row "Vector" [level=7] [selected]:
+      - gridcell:
+      - gridcell "Vector":
+        - generic: Vector
+    - row "List → Item → Link → SVG" [expanded] [level=6]:
+      - button:
+      - gridcell:
+      - gridcell "List → Item → Link → SVG":
+        - generic: List → Item → Link → SVG
+    - row "Vector" [level=7] [selected]:
+      - gridcell:
+      - gridcell "Vector":
+        - generic: Vector
+    - row "Vector" [level=7] [selected]:
+      - gridcell:
+      - gridcell "Vector":
+        - generic: Vector
+    - row "Vector" [level=7] [selected]:
+      - gridcell:
+      - gridcell "Vector":
+        - generic: Vector
+    - row "List → Item → Raycast AI" [level=6] [selected]:
+      - gridcell:
+      - gridcell "List → Item → Raycast AI":
+        - generic: List → Item → Raycast AI
+    - row "List → Item → SVG" [expanded] [level=6]:
+      - button:
+      - gridcell:
+      - gridcell "List → Item → SVG":
+        - generic: List → Item → SVG
+    - row "Splash screen":
+      - button:
+      - gridcell:
+      - gridcell "Splash screen":
+        - generic: Splash screen
+  - slider "Resize handle"
+- region "Right sidebar":
+  - button "Multiplayer tools":
+  - group "Prototype view":
+    - button "Present":
+    - button "Prototype view":
+  - button "Share":
+    - generic: Share
+  - tablist:
+    - tab "Comments":
+      - generic: Comments
+      - generic: Comments
+    - tab "Properties" [selected]:
+      - generic: Properties
+      - generic: Properties
+  - button "100%, zoom and view options":
+    - text: 100%
+  - generic: Get coding, faster
+  - button "Close":
+  - img "Mock box model and css code snippet"
+  - text: Dev Mode simplifies handoff, speeds up inspection, and integrates with tools like VS Code and Storybook.
+  - button "Request access":
+    - generic: Request access
+  - generic: 64 Selected
+  - heading "Typography" [level=3]
+  - button "Copy":
+  - heading "Span (Monthly)" [level=3]
+  - button "Copy":
+  - button "12 more":
+    - generic: 12 more
+  - button "Export":
+    - generic: Export
+  - button "Add export settings":
+  - slider "Resize handle"
+- region "Application toolbar":
+  - toolbar "Editor":
+    - button "Move" [pressed]:
+    - button "Hand tool":
+    - text: Ask to edit Request sent Get admin access
+    - button "Comment (6 unread)":
+    - button "Ask to edit":
+      - generic: Ask to edit
+    - text: Request sent Get admin access
+    - text: Ask to edit Request sent Get admin access
+    - radiogroup "Toolbelt Mode":
+      - generic: Toolbelt Mode
+      - radio "Draw"
+      - generic: Draw
+      - radio "Design" [checked]
+      - generic: Design
+      - radio "Motion"
+      - generic: Motion
+      - radio "Dev Mode"
+      - generic: Dev Mode
+  - toolbar "Shader playback":
+    - button "Play":
+    - button "Open Motion timeline":
+      - generic: Open Motion timeline
+- region "Help/zoom toolbar":
+  - toolbar "Help/zoom toolbar":
+    - button "Help":
+- status
+- alert
+- alert

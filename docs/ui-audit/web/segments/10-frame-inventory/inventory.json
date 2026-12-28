@@ -1,0 +1,312 @@
+{
+  "date": "2026-12-28",
+  "mode": "read_only_inventory",
+  "primary_owners": [
+    {
+      "name": "Main landing desktop",
+      "node": "1381:20472",
+      "width": 1440,
+      "height": 6605,
+      "review": "S02–S09"
+    },
+    {
+      "name": "Main landing mobile",
+      "node": "1654:56281",
+      "width": 390,
+      "height": 8282.53,
+      "review": "S02–S09"
+    },
+    {
+      "name": "Legal & Policies desktop",
+      "node": "1891:63349",
+      "width": 1440,
+      "height": 3342,
+      "review": "next"
+    },
+    {
+      "name": "Legal & Policies mobile (also named Landing Page)",
+      "node": "1891:63660",
+      "width": 390,
+      "height": 4453,
+      "review": "next"
+    }
+  ],
+  "desktop_children": [
+    {
+      "color": "rgb(255, 255, 255)",
+      "name": "Hero section",
+      "pos": "1",
+      "total": "10"
+    },
+    {
+      "color": "rgba(255, 255, 255, 0.4)",
+      "name": "Problem and positioning",
+      "pos": "2",
+      "total": "10"
+    },
+    {
+      "color": "rgb(255, 255, 255)",
+      "name": "How it works",
+      "pos": "3",
+      "total": "10"
+    },
+    {
+      "color": "rgb(255, 255, 255)",
+      "name": "Features",
+      "pos": "4",
+      "total": "10"
+    },
+    {
+      "color": "rgb(255, 255, 255)",
+      "name": "Cards",
+      "pos": "5",
+      "total": "10"
+    },
+    {
+      "color": "rgb(255, 255, 255)",
+      "name": "AI",
+      "pos": "6",
+      "total": "10"
+    },
+    {
+      "color": "rgba(255, 255, 255, 0.4)",
+      "name": "Prcing",
+      "pos": "7",
+      "total": "10"
+    },
+    {
+      "color": "rgb(255, 255, 255)",
+      "name": "Frequently asked questions",
+      "pos": "8",
+      "total": "10"
+    },
+    {
+      "color": "rgb(255, 255, 255)",
+      "name": "Final invitation",
+      "pos": "9",
+      "total": "10"
+    },
+    {
+      "color": "rgb(255, 255, 255)",
+      "name": "Footer",
+      "pos": "10",
+      "total": "10"
+    }
+  ],
+  "rendered_sections": 8,
+  "muted_nonrendering_layers": [
+    "Problem and positioning",
+    "Prcing"
+  ],
+  "pricing": {
+    "node": "1537:16547",
+    "width": 1440,
+    "height": 1236,
+    "observed_content": [
+      "Monthly",
+      "Yearly",
+      "Select Plan",
+      "Free",
+      "Team",
+      "$8",
+      "$0",
+      "Raycast AI",
+      "Unlimited Clipboard History",
+      "Custom Themes",
+      "Cloud Sync",
+      "Unlimited Shared Quicklinks",
+      "Shared Commands",
+      "Everything in Pro"
+    ],
+    "interpretation": "Productivity/Raycast template content inferred from explicit text; no approved Bonde pricing requirement established. Prices are observed labels, not certified plan-price mapping.",
+    "status": "WEB-057 scope decision"
+  },
+  "positioning": {
+    "node": "1509:15154",
+    "width": 1440,
+    "height": 550,
+    "heading": "The Future of Your Finances",
+    "status": "WEB-057 scope decision"
+  },
+  "assets": [
+    {
+      "slug": "background-blur",
+      "classification": "Texture/background asset",
+      "image": "assets/background-blur.jpg",
+      "inspector": "assets/background-blur.txt"
+    },
+    {
+      "slug": "card-1",
+      "classification": "Decorative card artwork",
+      "image": "assets/card-1.jpg",
+      "inspector": "assets/card-1.txt"
+    },
+    {
+      "slug": "component",
+      "classification": "Mobile component reference board",
+      "image": "assets/component.jpg",
+      "inspector": "assets/component.txt"
+    },
+    {
+      "slug": "email-template",
+      "classification": "Email reference; not a website success modal",
+      "image": "assets/email-template.jpg",
+      "inspector": "assets/email-template.txt"
+    },
+    {
+      "slug": "favvvvvvv",
+      "classification": "Favicon/logo asset",
+      "image": "assets/favvvvvvv.jpg",
+      "inspector": "assets/favvvvvvv.txt"
+    },
+    {
+      "slug": "frame-1618871305",
+      "classification": "Favicon/logo asset",
+      "image": "assets/frame-1618871305.jpg",
+      "inspector": "assets/frame-1618871305.txt"
+    },
+    {
+      "slug": "frame-1618871350",
+      "classification": "Favicon/logo asset",
+      "image": "assets/frame-1618871350.jpg",
+      "inspector": "assets/frame-1618871350.txt"
+    },
+    {
+      "slug": "frame-1618871351",
+      "classification": "Favicon/logo asset",
+      "image": "assets/frame-1618871351.jpg",
+      "inspector": "assets/frame-1618871351.txt"
+    },
+    {
+      "slug": "frame-1618872776",
+      "classification": "Texture/background asset",
+      "image": "assets/frame-1618872776.jpg",
+      "inspector": "assets/frame-1618872776.txt"
+    },
+    {
+      "slug": "frame-1618872778",
+      "classification": "Promotional/wishlist artwork; not a website owner",
+      "image": "assets/frame-1618872778.jpg",
+      "inspector": "assets/frame-1618872778.txt"
+    },
+    {
+      "slug": "frame-1618872779",
+      "classification": "Promotional/wishlist artwork; not a website owner",
+      "image": "assets/frame-1618872779.jpg",
+      "inspector": "assets/frame-1618872779.txt"
+    },
+    {
+      "slug": "minimal-3",
+      "classification": "Texture/background asset",
+      "image": "assets/minimal-3.jpg",
+      "inspector": "assets/minimal-3.txt"
+    },
+    {
+      "slug": "note",
+      "classification": "Product notes; not a website route",
+      "image": "assets/note.jpg",
+      "inspector": "assets/note.txt"
+    },
+    {
+      "slug": "shot-1",
+      "classification": "Promotional/wishlist artwork; not a website owner",
+      "image": "assets/shot-1.jpg",
+      "inspector": "assets/shot-1.txt"
+    },
+    {
+      "slug": "shot-2",
+      "classification": "Promotional/wishlist artwork; not a website owner",
+      "image": "assets/shot-2.jpg",
+      "inspector": "assets/shot-2.txt"
+    },
+    {
+      "slug": "wishlist-hero-1",
+      "classification": "Wishlist desktop variant; S01 form exception applies",
+      "image": "assets/wishlist-hero-1.jpg",
+      "inspector": "assets/wishlist-hero-1.txt"
+    },
+    {
+      "slug": "wishlist-hero-2",
+      "classification": "Wishlist desktop variant; S01 form exception applies",
+      "image": "assets/wishlist-hero-2.jpg",
+      "inspector": "assets/wishlist-hero-2.txt"
+    }
+  ],
+  "sandbox": [
+    {
+      "name": "Desktop",
+      "slug": "desktop",
+      "url": "https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1435-14117&t=2WVmLsB0K7GiWIrx-0",
+      "classification": "Sandbox alternative/template/reference; no canonical replacement established"
+    },
+    {
+      "name": "Hero section",
+      "slug": "hero-section",
+      "url": "https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1436-15839&t=2WVmLsB0K7GiWIrx-0",
+      "classification": "Sandbox alternative/template/reference; no canonical replacement established"
+    },
+    {
+      "name": "Section 8",
+      "slug": "section-8",
+      "url": "https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1630-22292&t=2WVmLsB0K7GiWIrx-0",
+      "classification": "Sandbox alternative/template/reference; no canonical replacement established"
+    },
+    {
+      "name": "Section 07",
+      "slug": "section-07",
+      "url": "https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1630-22219&t=2WVmLsB0K7GiWIrx-0",
+      "classification": "Non-Bonde template copy (Stacks/Bitcoin/DeFi or Givingli); not product requirements"
+    },
+    {
+      "name": "How AgentOS works",
+      "slug": "how-agentos-works",
+      "url": "https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1548-23234&t=2WVmLsB0K7GiWIrx-0",
+      "classification": "Non-Bonde template copy (Stacks/Bitcoin/DeFi or Givingli); not product requirements"
+    },
+    {
+      "name": "Features",
+      "slug": "features",
+      "url": "https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1548-23230&t=2WVmLsB0K7GiWIrx-0",
+      "classification": "Non-Bonde template copy (Stacks/Bitcoin/DeFi or Givingli); not product requirements"
+    },
+    {
+      "name": "Section 06",
+      "slug": "section-06",
+      "url": "https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1548-23201&t=2WVmLsB0K7GiWIrx-0",
+      "classification": "Sandbox alternative/template/reference; no canonical replacement established"
+    },
+    {
+      "name": "Section 01",
+      "slug": "section-01",
+      "url": "https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1548-23155&t=2WVmLsB0K7GiWIrx-0",
+      "classification": "Sandbox alternative/template/reference; no canonical replacement established"
+    },
+    {
+      "name": "Frame 1618871426",
+      "slug": "frame-1618871426",
+      "url": "https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1548-23140&t=2WVmLsB0K7GiWIrx-0",
+      "classification": "Sandbox alternative/template/reference; no canonical replacement established"
+    },
+    {
+      "name": "Footer",
+      "slug": "footer",
+      "url": "https://www.figma.com/design/w7wZnCbK6WARyEf8tmW3mI/BONDE?node-id=1548-23108&t=2WVmLsB0K7GiWIrx-0",
+      "classification": "Sandbox alternative/template/reference; no canonical replacement established"
+    }
+  ],
+  "sixth_card_title": {
+    "verbatim": "Budget-Lockrd Card",
+    "status": "Identity resolved; typo, complete artwork/copy and capability reconciliation remain WEB-044"
+  },
+  "route_mapping": {
+    "/privacy and /terms": "Compare current separate pages to combined Legal & Policies references next; mapping needs confirmation",
+    "/features, /how-it-works, /about, /contact": "Source routes exist; dedicated authoritative web owner not located in inspected website groups/root outlines; WEB-058"
+  },
+  "limits": [
+    "Muted layer styling and absent artwork establish non-rendering in current reference; explicit visibility boolean not exposed or changed.",
+    "Inventory covers The UI website groups/root assets, Design System root and Sandbox website-like candidates; not an exhaustive nested mobile/component audit.",
+    "Legal desktop outline also contains a Prcing-named child; duplicate content not independently certified.",
+    "No new responsive runtime checks, source changes, provider actions, signing or deployment. Previous responsive evidence remains valid for unchanged source.",
+    "Sandbox alternatives are not automatically obsolete or approved; confirm intended scope before reuse."
+  ]
+}

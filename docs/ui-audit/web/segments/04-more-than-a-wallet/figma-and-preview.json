@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-27",
+  "desktop": {
+    "node": "1390:23177",
+    "width": 1440,
+    "height": 1190,
+    "padding": {
+      "top": 104,
+      "bottom": 104,
+      "left": 100,
+      "right": 100
+    },
+    "gap": 48,
+    "heading": {
+      "font": "Geist",
+      "weight": 500,
+      "size": 48,
+      "line_height": "108%",
+      "tracking_inspector": "-200%; suspect, reconcile visually"
+    }
+  },
+  "mobile": {
+    "node": "1654:56462",
+    "width": 390,
+    "height": 1926.8,
+    "padding": {
+      "top": "spacing-7xl",
+      "bottom": "spacing-7xl",
+      "left": 16,
+      "right": 16
+    },
+    "gap": 32,
+    "heading": {
+      "font": "Geist",
+      "weight": 500,
+      "size": 34,
+      "line_height": "108%",
+      "tracking_inspector": "-100%; suspect, reconcile visually"
+    }
+  },
+  "figma_copy": {
+    "eyebrow": "DESIGNED TO DO MORE",
+    "heading": "More Than a Wallet",
+    "panels": [
+      {
+        "category": "01 / CARDS",
+        "title": "Cards that follows your rules",
+        "description": "Create virtual cards with specific spending rules, limits, and restrictions for different purpose"
+      },
+      {
+        "category": "02 / AI ASSISTANT",
+        "title": "AI that gets things done",
+        "description": "Tell BONDE what you need and let it handle purchases and payments, with your approval"
+      },
+      {
+        "category": "03 / BUDGETING",
+        "title": "Every naira, accounted for",
+        "description": "Set a monthly spending limit, allocate budgets to your cards, and keep track of what you’ve spent and what remains"
+      },
+      {
+        "category": "04 / CONTROL",
+        "title": "You’re always in control",
+        "description": "Set your rules, approve transactions and pause or manage your cards whenever you need it"
+      }
+    ]
+  },
+  "reference_provenance": {
+    "desktop": "Original landing export S02; crop y1832..3022,1440px width",
+    "mobile": "Figma canvas clip x643,y40,width210,height1060 at55% zoom; complete section, scaled only in comparison board; no export preset added"
+  },
+  "preview": {
+    "directory": "/tmp/bonde-main-header-audit",
+    "mode": "landing",
+    "source_byte_identical": true,
+    "backend": "http://127.0.0.1:1",
+    "env_files_copied": false,
+    "mutating_requests": false,
+    "app_changes": false,
+    "deployment": false
+  }
+}

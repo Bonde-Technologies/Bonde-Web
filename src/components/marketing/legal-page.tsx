@@ -1,26 +1,51 @@
 import type { ReactNode } from "react";
+import Link from "next/link";
+import { FaqSection } from "./figma-sections";
+import { isWaitlistMode } from "@/config/site-mode";
 
-import { PageHero } from "./page-hero";
-
-type LegalPageProps = {
+export function LegalPage({
+  title,
+  updated,
+  children,
+}: {
   title: string;
   updated: string;
   children: ReactNode;
-};
-
-/**
- * Shared shell for legal documents. Applies a readable, prose-like rhythm to
- * the raw markup each page provides (headings, paragraphs, lists, links).
- */
-export function LegalPage({ title, updated, children }: LegalPageProps) {
+}) {
   return (
     <>
-      <PageHero eyebrow="Legal" title={title} description={`Last updated ${updated}`} />
-      <article className="mx-auto w-full max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
-        <div className="space-y-6 [&_a]:text-primary [&_a]:underline-offset-4 [&_a:hover]:underline [&_h2]:pt-4 [&_h2]:text-xl [&_h2]:font-semibold [&_h2]:tracking-tight [&_li]:mt-1 [&_li]:text-muted-foreground [&_p]:text-muted-foreground [&_p]:text-pretty [&_ul]:list-disc [&_ul]:pl-6">
-          {children}
-        </div>
-      </article>
+      <section className="legal-design-hero">
+        <h1>Legal &amp; Policies</h1>
+        <p>Information about your rights, privacy, and use of BONDE</p>
+      </section>
+      <div className="legal-columns">
+        <nav className="policy-nav" aria-label="Policies">
+          <Link
+            href="/privacy"
+            aria-current={title === "Privacy Policy" ? "page" : undefined}
+          >
+            Privacy Policy
+          </Link>
+          <Link
+            href="/terms"
+            aria-current={title === "Terms of Service" ? "page" : undefined}
+          >
+            Terms of Service
+          </Link>
+          <Link
+            href="/ai-policy"
+            aria-current={title === "AI Usage Policy" ? "page" : undefined}
+          >
+            AI Usage Policy
+          </Link>
+        </nav>
+        <article className="legal-article" aria-labelledby="policy-title">
+          <h2 id="policy-title">{title}</h2>
+          <p className="legal-updated">Last updated: {updated}</p>
+          <div className="legal-prose">{children}</div>
+        </article>
+      </div>
+      {!isWaitlistMode() && <FaqSection />}
     </>
   );
 }

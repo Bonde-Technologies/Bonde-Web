@@ -1,0 +1,9 @@
+{
+  "menuOpened": "true",
+  "escape": {
+    "expanded": "false",
+    "focus": "Open menu"
+  },
+  "faqOpenCountAfterEnter": 2,
+  "validSubmissionPerformed": false
+}

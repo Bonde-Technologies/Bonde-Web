@@ -1,0 +1,134 @@
+- application
+- status: Screenreader support for the board is currently disabled. To enable it via Accessibility settings, press Ctrl+K, type Accessibility Settings, and press Enter. To see available keyboard shortcuts, enter Ctrl+Shift+Question mark .
+- status
+- region "Comments on canvas":
+  - button "Create new comment"
+- region "Left sidebar":
+  - toolbar "Navigation Bar":
+    - button "Main menu":
+    - separator
+    - button "File" [expanded]:
+      - generic: File
+    - button "Agents":
+      - generic: Agents
+    - button "Review library updates":
+  - button "BONDE, file name": BONDE
+  - generic: File name
+  - button "Edit file menu":
+  - button "Minimize UI":
+  - heading "Pages Find" [level=2]:
+    - button "Pages" [expanded]:
+      - generic: Pages
+    - button "Find":
+  - grid:
+    - row "The UI Ready for dev":
+      - gridcell "The UI Ready for dev":
+        - button "The UI Ready for dev":
+          - generic: The UI
+          - img "Ready for dev"
+    - row "Design System":
+      - gridcell "Design System":
+        - button "Design System":
+          - generic: Design System
+    - row "Sandbox":
+      - gridcell "Sandbox":
+        - button "Sandbox":
+          - generic: Sandbox
+  - slider "Resize handle"
+  - heading "Layers" [level=2]:
+    - button "Layers" [active]:
+      - generic: Layers
+  - slider "Resize handle"
+- region "Right sidebar":
+  - button "Multiplayer tools":
+  - group "Prototype view":
+    - button "Present":
+    - button "Prototype view":
+  - button "Share":
+    - generic: Share
+  - tablist:
+    - tab "Comments":
+      - generic: Comments
+      - generic: Comments
+    - tab "Properties" [selected]:
+      - generic: Properties
+      - generic: Properties
+  - button "29%, zoom and view options":
+    - text: 29%
+  - generic: Get coding, faster
+  - button "Close":
+  - img "Mock box model and css code snippet"
+  - text: Dev Mode simplifies handoff, speeds up inspection, and integrates with tools like VS Code and Storybook.
+  - button "Request access":
+    - generic: Request access
+  - img "Frame":
+  - button "Hero section"
+  - heading "Layout" [level=3]
+  - button "Copy":
+  - 'button "Copy Width: 1,420px"':
+    - generic "Width"
+    - generic "1,420px"
+  - 'button "Copy Height: 594px"':
+    - generic "Height"
+    - generic "594px"
+  - 'button "Copy Radius: 33px"':
+    - generic "Radius"
+    - generic "33px"
+  - heading "Colors" [level=3]
+  - generic: Color format
+  - combobox "Color format":
+    - generic: Hex
+  - button "Copy":
+  - button "#131315":
+    - generic: "#131315"
+  - heading "Export" [level=2]
+  - button "Add export settings":
+  - grid:
+    - row "Export constraints for content scale or width/height dimensions Export file type Advanced export settings Remove":
+      - gridcell "Export constraints for content scale or width/height dimensions":
+        - group "Export constraints for content scale or width/height dimensions":
+          - spinbutton "Export constraints for content scale or width/height dimensions": 2x
+          - button "Select an option":
+      - gridcell "Export file type":
+        - generic: Export file type
+        - combobox "Export file type":
+          - generic: PNG
+      - gridcell "Advanced export settings":
+        - button "Advanced export settings":
+      - gridcell "Remove":
+        - button "Remove":
+  - button "Export Hero section":
+    - generic: Export Hero section
+  - button "Preview":
+    - generic: Preview
+  - slider "Resize handle"
+- region "Application toolbar":
+  - toolbar "Editor":
+    - button "Move" [pressed]:
+    - button "Hand tool":
+    - text: Ask to edit Request sent Get admin access
+    - button "Comment (6 unread)":
+    - button "Ask to edit":
+      - generic: Ask to edit
+    - text: Request sent Get admin access
+    - text: Ask to edit Request sent Get admin access
+    - radiogroup "Toolbelt Mode":
+      - generic: Toolbelt Mode
+      - radio "Draw"
+      - generic: Draw
+      - radio "Design" [checked]
+      - generic: Design
+      - radio "Motion"
+      - generic: Motion
+      - radio "Dev Mode"
+      - generic: Dev Mode
+  - toolbar "Shader playback":
+    - button "Play":
+    - button "Open Motion timeline":
+      - generic: Open Motion timeline
+- region "Help/zoom toolbar":
+  - toolbar "Help/zoom toolbar":
+    - button "Help":
+- status
+- alert: Zoom to selection
+- alert

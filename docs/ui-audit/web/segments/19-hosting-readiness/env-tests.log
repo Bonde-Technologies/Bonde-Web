@@ -1,0 +1,110 @@
+
+> bonde-web@0.1.0 test:env
+> node --test scripts/env-vercel.test.mjs
+
+TAP version 13
+# Subtest: empty values never enter create/update plans and valid false/zero values survive
+ok 1 - empty values never enter create/update plans and valid false/zero values survive
+  ---
+  duration_ms: 5.6422
+  type: 'test'
+  ...
+# Subtest: environment overrides shared values without leaking preview-only keys to production
+ok 2 - environment overrides shared values without leaking preview-only keys to production
+  ---
+  duration_ms: 0.646247
+  type: 'test'
+  ...
+# Subtest: database, banking, auth and encryption variables cannot be shared
+ok 3 - database, banking, auth and encryption variables cannot be shared
+  ---
+  duration_ms: 1.289069
+  type: 'test'
+  ...
+# Subtest: pulling protected secrets preserves local values and records unreadable names
+ok 4 - pulling protected secrets preserves local values and records unreadable names
+  ---
+  duration_ms: 3.083894
+  type: 'test'
+  ...
+# Subtest: placeholder secrets cannot be pushed as credential values
+ok 5 - placeholder secrets cannot be pushed as credential values
+  ---
+  duration_ms: 0.773364
+  type: 'test'
+  ...
+# Subtest: production deployment fails before mutation if required configuration is empty
+ok 6 - production deployment fails before mutation if required configuration is empty
+  ---
+  duration_ms: 0.669826
+  type: 'test'
+  ...
+# Subtest: identifies the same Supabase database through pooled/direct connections and ignores password changes
+ok 7 - identifies the same Supabase database through pooled/direct connections and ignores password changes
+  ---
+  duration_ms: 2.093256
+  type: 'test'
+  ...
+# Subtest: production cannot use staging database with different credentials
+ok 8 - production cannot use staging database with different credentials
+  ---
+  duration_ms: 0.764114
+  type: 'test'
+  ...
+# Subtest: migration and runtime URLs cannot point at different databases
+ok 9 - migration and runtime URLs cannot point at different databases
+  ---
+  duration_ms: 0.965582
+  type: 'test'
+  ...
+# Subtest: mobile manifests cannot carry server credentials
+ok 10 - mobile manifests cannot carry server credentials
+  ---
+  duration_ms: 0.893873
+  type: 'test'
+  ...
+# Subtest: manifest ignores legacy secret overrides and explicit prepared files remain authoritative
+ok 11 - manifest ignores legacy secret overrides and explicit prepared files remain authoritative
+  ---
+  duration_ms: 210.326525
+  type: 'test'
+  ...
+# Subtest: public frontend prefixes reject server database credentials
+ok 12 - public frontend prefixes reject server database credentials
+  ---
+  duration_ms: 0.668579
+  type: 'test'
+  ...
+# Subtest: environment exports preserve JSON, multiline secrets, quotes, comments and literal escapes
+ok 13 - environment exports preserve JSON, multiline secrets, quotes, comments and literal escapes
+  ---
+  duration_ms: 0.852312
+  type: 'test'
+  ...
+# Subtest: retired payment variables cannot re-enter a manifest
+ok 14 - retired payment variables cannot re-enter a manifest
+  ---
+  duration_ms: 2.728749
+  type: 'test'
+  ...
+# Subtest: renamed job and issuer credentials cannot enter a public build
+ok 15 - renamed job and issuer credentials cannot enter a public build
+  ---
+  duration_ms: 0.496757
+  type: 'test'
+  ...
+# Subtest: rejects all retired provider variables, including Safe Haven variants
+ok 16 - rejects all retired provider variables, including Safe Haven variants
+  ---
+  duration_ms: 0.375447
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 423.135078

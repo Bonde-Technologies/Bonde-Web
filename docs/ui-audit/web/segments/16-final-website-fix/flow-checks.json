@@ -1,0 +1,18 @@
+{
+  "menuOpened": "true",
+  "escape": {
+    "expanded": "false",
+    "focus": "Open menu"
+  },
+  "faq": {
+    "expanded": 2,
+    "hash": "#faq",
+    "menuOpen": false
+  },
+  "cardEnd": {
+    "lastLoaded": true,
+    "left": 1585,
+    "max": 1585
+  },
+  "cardHome": 0
+}

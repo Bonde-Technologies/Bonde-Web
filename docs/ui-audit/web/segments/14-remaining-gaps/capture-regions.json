@@ -1,0 +1,178 @@
+[
+  {
+    "name": "before-cards-start-1440",
+    "selector": "section[aria-labelledby=\"cards-title\"]",
+    "rect": {
+      "height": 800.640625,
+      "width": 1425,
+      "x": 0,
+      "y": 3150.65625
+    },
+    "file": "before-cards-start-1440-source.jpg"
+  },
+  {
+    "name": "before-cards-end-1440",
+    "selector": "section[aria-labelledby=\"cards-title\"]",
+    "rect": {
+      "height": 800.640625,
+      "width": 1440,
+      "x": 0,
+      "y": 3156.953125
+    },
+    "file": "before-cards-end-1440-source.jpg"
+  },
+  {
+    "name": "before-faq-expanded-1440",
+    "selector": "#faq",
+    "rect": {
+      "height": 1039.5625,
+      "width": 1425,
+      "x": 0,
+      "y": 5124.296875
+    },
+    "file": "before-faq-expanded-1440-source.jpg"
+  },
+  {
+    "name": "before-footer-1440",
+    "selector": "footer",
+    "rect": {
+      "height": 376.375,
+      "width": 1440,
+      "x": 0,
+      "y": 6821.765625
+    },
+    "file": "before-footer-1440-source.jpg"
+  },
+  {
+    "name": "before-cards-start-390",
+    "selector": "section[aria-labelledby=\"cards-title\"]",
+    "rect": {
+      "height": 651.5,
+      "width": 375,
+      "x": 0,
+      "y": 3762.078125
+    },
+    "file": "before-cards-start-390-source.jpg"
+  },
+  {
+    "name": "before-cards-end-390",
+    "selector": "section[aria-labelledby=\"cards-title\"]",
+    "rect": {
+      "height": 643.015625,
+      "width": 390,
+      "x": 0,
+      "y": 3767.703125
+    },
+    "file": "before-cards-end-390-source.jpg"
+  },
+  {
+    "name": "before-faq-expanded-390",
+    "selector": "#faq",
+    "rect": {
+      "height": 1264.34375,
+      "width": 375,
+      "x": 0,
+      "y": 5769.8125
+    },
+    "file": "before-faq-expanded-390-source.jpg"
+  },
+  {
+    "name": "before-footer-390",
+    "selector": "footer",
+    "rect": {
+      "height": 812.0625,
+      "width": 390,
+      "x": 0,
+      "y": 7786.765625
+    },
+    "file": "before-footer-390-source.jpg"
+  },
+  {
+    "name": "after-cards-start-1440",
+    "selector": "section[aria-labelledby=\"cards-title\"]",
+    "rect": {
+      "height": 773.453125,
+      "width": 1425,
+      "x": 0,
+      "y": 3150.65625
+    },
+    "file": "after-cards-start-1440-source.jpg"
+  },
+  {
+    "name": "after-footer-1440",
+    "selector": "footer",
+    "rect": {
+      "height": 376.375,
+      "width": 1440,
+      "x": 0,
+      "y": 7058.578125
+    },
+    "file": "after-footer-1440-source.jpg"
+  },
+  {
+    "name": "after-cards-start-390",
+    "selector": "section[aria-labelledby=\"cards-title\"]",
+    "rect": {
+      "height": 624.015625,
+      "width": 375,
+      "x": 0,
+      "y": 3762.078125
+    },
+    "file": "after-cards-start-390-source.jpg"
+  },
+  {
+    "name": "after-footer-390",
+    "selector": "footer",
+    "rect": {
+      "height": 771.0625,
+      "width": 390,
+      "x": 0,
+      "y": 8240.796875
+    },
+    "file": "after-footer-390-source.jpg"
+  },
+  {
+    "name": "after-cards-end-1440",
+    "selector": "section[aria-labelledby=\"cards-title\"]",
+    "rect": {
+      "height": 773.453125,
+      "width": 1425,
+      "x": 0,
+      "y": 3150.65625
+    },
+    "file": "after-cards-end-1440-source.jpg"
+  },
+  {
+    "name": "after-faq-expanded-1440",
+    "selector": "#faq",
+    "rect": {
+      "height": 1303.5625,
+      "width": 1425,
+      "x": 0,
+      "y": 5097.109375
+    },
+    "file": "after-faq-expanded-1440-source.jpg"
+  },
+  {
+    "name": "after-cards-end-390",
+    "selector": "section[aria-labelledby=\"cards-title\"]",
+    "rect": {
+      "height": 624.015625,
+      "width": 375,
+      "x": 0,
+      "y": 3762.078125
+    },
+    "file": "after-cards-end-390-source.jpg"
+  },
+  {
+    "name": "after-faq-expanded-390",
+    "selector": "#faq",
+    "rect": {
+      "height": 1747.34375,
+      "width": 375,
+      "x": 0,
+      "y": 5742.328125
+    },
+    "file": "after-faq-expanded-390-source.jpg"
+  }
+]

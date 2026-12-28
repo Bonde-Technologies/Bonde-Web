@@ -1,0 +1,16 @@
+{
+  "matches": [
+    {
+      "width": 1440,
+      "all_captured_field_and_button_properties_equal": true
+    },
+    {
+      "width": 390,
+      "all_captured_field_and_button_properties_equal": true
+    }
+  ],
+  "baseline": "Unchanged source snapshot at localhost3403",
+  "after": "Separate updated wishlist build at localhost3405",
+  "form_source_unchanged": true,
+  "valid_submission_performed": false
+}

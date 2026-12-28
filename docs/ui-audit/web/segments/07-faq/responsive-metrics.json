@@ -1,0 +1,87 @@
+[
+  {
+    "accordionControls": 0,
+    "contactLinks": 2,
+    "documentWidth": 1425,
+    "faqAnchor": false,
+    "faqPresent": false,
+    "height": 1100,
+    "helpLinks": [],
+    "sectionIds": [
+      "",
+      "features",
+      "how-it-works",
+      "why-bonde",
+      ""
+    ],
+    "width": 1440
+  },
+  {
+    "accordionControls": 0,
+    "contactLinks": 2,
+    "documentWidth": 1009,
+    "faqAnchor": false,
+    "faqPresent": false,
+    "height": 768,
+    "helpLinks": [],
+    "sectionIds": [
+      "",
+      "features",
+      "how-it-works",
+      "why-bonde",
+      ""
+    ],
+    "width": 1024
+  },
+  {
+    "accordionControls": 0,
+    "contactLinks": 2,
+    "documentWidth": 753,
+    "faqAnchor": false,
+    "faqPresent": false,
+    "height": 1024,
+    "helpLinks": [],
+    "sectionIds": [
+      "",
+      "features",
+      "how-it-works",
+      "why-bonde",
+      ""
+    ],
+    "width": 768
+  },
+  {
+    "accordionControls": 0,
+    "contactLinks": 2,
+    "documentWidth": 375,
+    "faqAnchor": false,
+    "faqPresent": false,
+    "height": 844,
+    "helpLinks": [],
+    "sectionIds": [
+      "",
+      "features",
+      "how-it-works",
+      "why-bonde",
+      ""
+    ],
+    "width": 390
+  },
+  {
+    "accordionControls": 0,
+    "contactLinks": 2,
+    "documentWidth": 305,
+    "faqAnchor": false,
+    "faqPresent": false,
+    "height": 568,
+    "helpLinks": [],
+    "sectionIds": [
+      "",
+      "features",
+      "how-it-works",
+      "why-bonde",
+      ""
+    ],
+    "width": 320
+  }
+]

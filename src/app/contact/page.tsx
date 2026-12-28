@@ -1,91 +1,108 @@
 import type { Metadata } from "next";
-import { Mail, MessageSquare, Sparkles } from "lucide-react";
-
+import Link from "next/link";
 import { ContactForm } from "@/components/contact/contact-form";
-import { FadeIn } from "@/components/motion";
-import { InstagramIcon, LinkedInIcon, XIcon } from "@/components/marketing/social-icons";
-import { PageHero } from "@/components/marketing/page-hero";
+import { InformationHero } from "@/components/marketing/information-page";
+import {
+  InstagramIcon,
+  LinkedInIcon,
+  XIcon,
+} from "@/components/marketing/social-icons";
 import { siteConfig } from "@/config/site";
+import { contactTopics } from "@/config/pre-release-content";
+import { isWaitlistMode } from "@/config/site-mode";
 
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Questions, partnerships or feedback? Get in touch with the Bonde team — we usually reply within one business day.",
+    "Contact the Bonde team about support, the pre-release experience or working together.",
+  alternates: { canonical: "/contact" },
 };
-
-const socials = [
-  { title: "X (Twitter)", href: siteConfig.links.twitter, icon: XIcon },
-  { title: "Instagram", href: siteConfig.links.instagram, icon: InstagramIcon },
-  { title: "LinkedIn", href: siteConfig.links.linkedin, icon: LinkedInIcon },
-].filter((social) => social.href);
-
-export default function ContactPage() {
+export default async function ContactPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ topic?: string | string[] }>;
+}) {
+  const params = await searchParams;
+  const topic =
+    typeof params.topic === "string" &&
+    Object.hasOwn(contactTopics, params.topic)
+      ? (params.topic as keyof typeof contactTopics)
+      : undefined;
+  const subject = topic ? contactTopics[topic] : "";
   return (
     <>
-      <PageHero
-        eyebrow="Contact"
-        title="Let's talk"
-        description="Whether it's a question, a partnership or feedback, we'd love to hear from you."
+      <InformationHero
+        eyebrow="CONTACT / SUPPORT"
+        title="Let’s talk."
+        description="Questions, feedback or an introduction? Get in touch with the Bonde team."
       />
-
-      <section className="mx-auto grid w-full max-w-6xl gap-12 px-4 py-16 sm:px-6 lg:grid-cols-[1.4fr_1fr] lg:px-8">
-        <FadeIn>
-          <ContactForm />
-        </FadeIn>
-
-        <FadeIn delay={0.1} className="space-y-8">
-          <div>
-            <h2 className="flex items-center gap-2 font-semibold">
-              <Mail className="size-4 text-primary" />
-              Email us
-            </h2>
-            <p className="mt-2 text-sm text-muted-foreground">
-              Prefer email? Reach the team directly at{" "}
-              <a
-                href={`mailto:${siteConfig.supportEmail}`}
-                className="text-primary underline-offset-4 hover:underline"
-              >
+      <section className="information-content contact-layout">
+        <div id="contact-form" className="contact-surface">
+          <h2>{subject || "Send us a message"}</h2>
+          <p>
+            Leave your contact details and a message so the team can respond.
+          </p>
+          <ContactForm key={subject} initialSubject={subject} />
+        </div>
+        <aside className="contact-aside">
+          <div className="information-card">
+            <h2>Prefer email?</h2>
+            <p>
+              <a href={`mailto:${siteConfig.supportEmail}`}>
                 {siteConfig.supportEmail}
               </a>
-              .
             </p>
           </div>
-
-          <div>
-            <h2 className="flex items-center gap-2 font-semibold">
-              <MessageSquare className="size-4 text-primary" />
-              What to expect
-            </h2>
-            <ul className="mt-2 space-y-2 text-sm text-muted-foreground">
-              <li>A real person reads every message.</li>
-              <li>We usually reply within one business day.</li>
-              <li>We never share your details with third parties.</li>
-            </ul>
+          <div className="information-card">
+            <h2>A helpful starting point</h2>
+            <p>
+              {!isWaitlistMode() && (
+                <>
+                  <Link href="/guides">Read the guides</Link> or{" "}
+                </>
+              )}
+              <Link href="/security">learn about security and control</Link>.
+              For AI assistance,{" "}
+              <Link href="/ai-policy">read the AI Usage Policy</Link>.
+            </p>
+            <p>
+              For account issues, describe what happened without including
+              passcodes or verification codes.
+            </p>
           </div>
-
-          {socials.length > 0 ? (
-            <div>
-              <h2 className="flex items-center gap-2 font-semibold">
-                <Sparkles className="size-4 text-primary" />
-                Follow along
-              </h2>
-              <div className="mt-3 flex items-center gap-3">
-                {socials.map((social) => (
-                  <a
-                    key={social.title}
-                    href={social.href}
-                    target="_blank"
-                    rel="noreferrer noopener"
-                    aria-label={social.title}
-                    className="flex size-10 items-center justify-center rounded-md border border-border/60 text-muted-foreground transition-colors hover:text-foreground"
-                  >
-                    <social.icon className="size-4" />
-                  </a>
-                ))}
-              </div>
+          <div className="information-card">
+            <h2>Follow along</h2>
+            <div className="footer-socials">
+              {[
+                {
+                  name: "X (Twitter)",
+                  href: siteConfig.links.twitter,
+                  Icon: XIcon,
+                },
+                {
+                  name: "Instagram",
+                  href: siteConfig.links.instagram,
+                  Icon: InstagramIcon,
+                },
+                {
+                  name: "LinkedIn",
+                  href: siteConfig.links.linkedin,
+                  Icon: LinkedInIcon,
+                },
+              ].map(({ name, href, Icon }) => (
+                <a
+                  key={name}
+                  href={href}
+                  aria-label={name}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <Icon />
+                </a>
+              ))}
             </div>
-          ) : null}
-        </FadeIn>
+          </div>
+        </aside>
       </section>
     </>
   );

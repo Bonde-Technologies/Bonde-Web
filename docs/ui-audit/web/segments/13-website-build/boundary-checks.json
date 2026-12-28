@@ -1,0 +1,54 @@
+[
+  {
+    "h1": "Be the First to Experience the Future of AI-Powered Payments",
+    "mainLinks": [],
+    "requested": "/",
+    "url": "http://127.0.0.1:3405/#waitlist"
+  },
+  {
+    "h1": "Be the First to Experience the Future of AI-Powered Payments",
+    "mainLinks": [],
+    "requested": "/",
+    "url": "http://127.0.0.1:3405/#waitlist"
+  },
+  {
+    "h1": "Be the First to Experience the Future of AI-Powered Payments",
+    "mainLinks": [],
+    "requested": "/",
+    "url": "http://127.0.0.1:3405/#waitlist"
+  },
+  {
+    "h1": "Legal & Policies",
+    "mainLinks": [
+      "/privacy",
+      "/terms",
+      "/contact",
+      "/privacy",
+      "/terms"
+    ],
+    "requested": "/privacy",
+    "url": "http://127.0.0.1:3405/privacy"
+  },
+  {
+    "h1": "Legal & Policies",
+    "mainLinks": [
+      "/privacy",
+      "/terms",
+      "/contact",
+      "/privacy",
+      "/terms"
+    ],
+    "requested": "/terms",
+    "url": "http://127.0.0.1:3405/terms"
+  },
+  {
+    "h1": "Continue with Bonde",
+    "mainLinks": [
+      "/contact",
+      "/privacy",
+      "/terms"
+    ],
+    "requested": "/app/wallet",
+    "url": "http://127.0.0.1:3405/app/wallet"
+  }
+]

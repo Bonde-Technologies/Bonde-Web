@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-28",
+  "segment": "S17",
+  "branch": "feat/mobile-figma-ui-remediation",
+  "source_baseline_commit": "364a680",
+  "product_code_changed": false,
+  "deployment": "not_performed",
+  "mobile_signing": "deferred",
+  "strict_visual_signoff": "not_passed_three_residuals",
+  "scope": "Fresh full main desktop/mobile owners and local landing/wishlist; prior unchanged-source connected-page and responsive evidence retained. This is not a new mobile-app audit or native/provider run.",
+  "fresh_references_pixel_identical_to_retained": true,
+  "capture_limit": "Browser has a 15px vertical scrollbar:1440 viewport yields1425 content;390 yields375. Side-by-side crops normalize widths for viewing and are not pixel-diff claims. Do not classify the resulting ~4% mobile enlargement alone as a defect. Longer approved copy/captions/Coming soon controls require natural height.",
+  "reviewed_sections": [
+    {
+      "area": "Header/navigation/hero",
+      "evidence": [
+        "hero-title-figma-final-1440.jpg",
+        "hero-title-figma-final-390.jpg"
+      ],
+      "disposition": "Residual backdrop: WEB-021. Coming soon labels explain additional flow height."
+    },
+    {
+      "area": "From Request to Done",
+      "evidence": [
+        "how-it-works-figma-final-1440.jpg",
+        "how-it-works-figma-final-390.jpg"
+      ],
+      "disposition": "Restored cards/numerals; longer availability and approval copy is an approved accurate adaptation."
+    },
+    {
+      "area": "More Than a Wallet",
+      "evidence": [
+        "features-figma-final-1440.jpg",
+        "features-figma-final-390.jpg"
+      ],
+      "disposition": "Residual desktop internal composition: WEB-035. Concept/currency caption and corrected grammar retained."
+    },
+    {
+      "area": "One Wallet. Cards With Purpose",
+      "evidence": [
+        "cards-title-figma-final-1440.jpg",
+        "cards-title-figma-final-390.jpg"
+      ],
+      "disposition": "Original cards, phone peek and manual browsing retained; no new residual isolated."
+    },
+    {
+      "area": "Beyond Manual Payment",
+      "evidence": [
+        "ai-figma-final-1440.jpg",
+        "ai-figma-final-390.jpg"
+      ],
+      "disposition": "Residual desktop scale/alignment: WEB-045. Supported assistance copy and concept caption retained."
+    },
+    {
+      "area": "FAQ",
+      "evidence": [
+        "faq-figma-final-1440.jpg",
+        "faq-figma-final-390.jpg"
+      ],
+      "disposition": "Approved pre-release answers and contact handoff retained; variable answer height is expected."
+    },
+    {
+      "area": "Closing CTA",
+      "evidence": [
+        "closing-title-figma-final-1440.jpg",
+        "closing-title-figma-final-390.jpg"
+      ],
+      "disposition": "Original grain and proportional phone retained. Coming soon labels plus wishlist action intentionally add height."
+    },
+    {
+      "area": "Footer",
+      "evidence": [
+        "footer-figma-final-1440.jpg",
+        "footer-figma-final-390.jpg"
+      ],
+      "disposition": "Approved destinations, unavailable Facebook omission, current year and company name retained."
+    }
+  ],
+  "residuals": [
+    {
+      "id": "WEB-021",
+      "area": "Hero backdrop",
+      "remaining": "Desktop still uses the wishlist backdrop asset. The upper-right gray glow and texture placement visibly differ from the desktop hero owner. Match the owning hero background composition rather than treating a seamless blend as final fidelity.",
+      "evidence": "hero-title-figma-final-1440.jpg"
+    },
+    {
+      "id": "WEB-035",
+      "area": "Feature-panel composition",
+      "remaining": "The four-panel structure is restored, but desktop AI-panel text sits higher relative to the phone than in the owner. Reconcile internal text/phone position and scale together; retain mobile stacking, truthful copy and natural height.",
+      "evidence": "features-figma-final-1440.jpg"
+    },
+    {
+      "id": "WEB-045",
+      "area": "AI section composition",
+      "remaining": "The desktop phone is larger and the left introduction/list sits lower than the reference. The 525px intrinsic artwork currently expands to the approximately 572.5px grid column; its caption participates in centered layout. Match artwork scale and independent column alignment while preserving the required concept caption and longer truthful copy.",
+      "evidence": "ai-figma-final-1440.jpg"
+    }
+  ],
+  "consolidated_fix_group": "One remaining visual finish group: hero backdrop, feature-panel alignment and desktop AI scale/alignment. No new integration or typography redesign requested.",
+  "approved_adaptations": [
+    "Four-field wishlist form and its feedback/API contract unchanged",
+    "Wishlist footer legal/support extension explicitly approved",
+    "Accurate pre-release FAQ/info/assisted-flow copy",
+    "Concept/sample-currency captions and Coming soon controls",
+    "Manual card browsing; no automatic movement",
+    "Natural-height reflow, current company/year, real social destinations; unavailable Facebook hidden"
+  ],
+  "validation_limitations": [
+    "Fresh final desktop/mobile captures and measurements plus same-source S16 66 responsive observations and34 routing tests; no fresh rebuild needed for unchanged product source",
+    "Native OS text enlargement, physical devices and native/provider delivery remain unexecuted/deferred",
+    "Final gallery is not an inferred user approval"
+  ],
+  "no_live_form_submission": true
+}
