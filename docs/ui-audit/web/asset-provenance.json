@@ -295,5 +295,54 @@
     }
   ],
   "card_export_record": "segments/14-remaining-gaps/reference/card-exports.json",
-  "card_export_note": "2x PNG exports with Include bounding box enabled recover carousel-clipped artwork; temporary export settings removed after each export. No Figma geometry/text changed. Historical crops describe the S13 baseline commit 277adaa."
+  "card_export_note": "2x PNG exports with Include bounding box enabled recover carousel-clipped artwork; temporary export settings removed after each export. No Figma geometry/text changed. Historical crops describe the S13 baseline commit 277adaa.",
+  "s16_finishing_assets": {
+    "step_numbers": "Original transparent Figma exports, metadata in segments/16-final-website-fix/reference/numeral-exports.json",
+    "hero-background-mobile.png": "Original mobile Background node1654:56283 PNG, clipped to parent bounds; composed with existing artwork. Original reference retained in S16.",
+    "panel-grain.webp": {
+      "source": "segments/15-consolidated-review/figma-mobile-landing.png",
+      "crop": [
+        250,
+        1050,
+        314,
+        1114
+      ],
+      "encoding": "lossless",
+      "purpose": "Blank textured card background; no text or controls"
+    },
+    "orange-grain.webp": {
+      "source": "segments/08-closing-cta/reference/cta-desktop-figma-crop.png",
+      "crop": [
+        600,
+        480,
+        664,
+        544
+      ],
+      "encoding": "lossless",
+      "purpose": "Blank orange texture; no badge/text pixels"
+    },
+    "cta-phone-cutout.webp": {
+      "source": "public/design/cta-phone.webp",
+      "crop": [
+        20,
+        18,
+        570,
+        465
+      ],
+      "encoding": "lossless",
+      "display_clip": "CSS rounded inset; no raster reconstruction"
+    },
+    "cta-phone-mobile.webp": {
+      "source": "segments/15-consolidated-review/figma-mobile-landing.png",
+      "crop": [
+        24,
+        7254,
+        368,
+        7520
+      ],
+      "encoding": "lossless",
+      "display_clip": "CSS rounded inset; complete visible phone width"
+    },
+    "assistant_phone": "Existing original ai-phone.webp reused at the measured panel scale; embedded unsupported features labeled as concepts."
+  }
 }

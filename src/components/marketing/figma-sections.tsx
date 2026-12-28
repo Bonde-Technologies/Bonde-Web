@@ -8,6 +8,7 @@ import {
   ArrowRight,
   Bell,
   Bookmark,
+  ShieldCheck,
   ShoppingCart,
 } from "lucide-react";
 import { siteConfig } from "@/config/site";
@@ -119,11 +120,11 @@ const steps = [
   ],
   [
     "Choose how to pay",
-    "Bonde instantly makes a dedicated virtual card or you choose from an existing card",
+    "Choose an eligible virtual card or create one when available, then review the payment details",
   ],
   [
     "Purchase made safely",
-    "Complete the transaction knowing your actual bank credentials remain protected",
+    "Review the amount and merchant, approve the supported payment and check its status in the app",
   ],
 ];
 export function RequestToDone() {
@@ -147,7 +148,13 @@ export function RequestToDone() {
         {steps.map(([title, description], i) => (
           <li key={title}>
             <span className="step-number" aria-hidden="true">
-              {i + 1}
+              <Image
+                src={`/design/step-${i + 1}.png`}
+                width={109}
+                height={128}
+                alt=""
+                unoptimized
+              />
             </span>
             <h3>{title}</h3>
             <p>{description}</p>
@@ -169,10 +176,10 @@ export function WalletFeatures() {
       <div className="feature-panels">
         <article className="feature-panel rules-panel">
           <span className="feature-label">01 / CARDS</span>
-          <h3>Cards that follows your rules</h3>
+          <h3>Cards that follow your rules</h3>
           <p>
             Create virtual cards with specific spending rules, limits, and
-            restrictions for different purpose
+            restrictions for different purposes, where supported
           </p>
           <Image
             className="rule-art"
@@ -182,7 +189,8 @@ export function WalletFeatures() {
             alt="Illustrative time-locked virtual card"
           />
           <p className="feature-note">
-            ♧ &nbsp; Monthly limit $2,500 · Online payments only
+            <ShieldCheck size={14} aria-hidden="true" />
+            Monthly limit $2,500 · Online payments only
           </p>
         </article>
         <article className="feature-panel assistant-panel">
@@ -190,15 +198,15 @@ export function WalletFeatures() {
             <span className="feature-label">02 / AI ASSISTANT</span>
             <h3>AI that gets things done</h3>
             <p>
-              Tell BONDE what you need and let it handle purchases and payments,
-              with your approval
+              Describe what you need, review supported options and approve the
+              next step
             </p>
           </div>
           <Image
-            src="/design/assistant-feature.webp"
-            width={340}
-            height={483}
-            alt="Bonde AI assistant app preview"
+            src="/design/ai-phone.webp"
+            width={525}
+            height={965}
+            alt="Illustrative Bonde AI concept preview"
           />
         </article>
         <article className="feature-panel">
@@ -232,6 +240,11 @@ export function WalletFeatures() {
           />
         </article>
       </div>
+      <p className="illustration-note">
+        Illustrative app concepts and sample dollar amounts. Card controls depend
+        on availability. Pictured automated-transfer tools are concepts, not
+        available services.
+      </p>
     </section>
   );
 }
@@ -267,7 +280,7 @@ const offerings = [
     label: "Category-Locked",
   },
   {
-    title: "Budget-Lockrd Card",
+    title: "Budget-Locked Card",
     text: "Set a spending limit for each card and keep purchases within budget, with a clear view of what remains",
     art: "budget-locked",
     label: "Budget-Locked",
@@ -371,6 +384,7 @@ export function PurposeCards() {
               src={`/design/${card.art}.webp`}
               width={629}
               height={360}
+              unoptimized
               alt={`${card.label} card illustration`}
             />
             <h3>{card.title}</h3>
@@ -385,18 +399,18 @@ export function AiSection() {
   const rows = [
     {
       icon: Bookmark,
-      title: "Your subscription, taken care of",
-      text: "Let BONDE manage recurring subscription payments so you spend less time keeping track of what’s due",
+      title: "Your subscription, with assistance",
+      text: "Explore supported subscription and bill-payment options, review the details and choose whether to continue",
     },
     {
       icon: Bell,
-      title: "Never miss a renewal",
-      text: "Get notified before subscriptions renew, giving you time to review upcoming charges and decide what happens next",
+      title: "Review what happens next",
+      text: "Review available service orders and payment details before deciding what to do next. Stay in control of supported actions",
     },
     {
       icon: ShoppingCart,
       title: "Tell Bonde what to buy",
-      text: "Describe what you need, review the details, and approve the purchase. BONDE’s AI handles the checkout for you",
+      text: "Describe what you need, compare supported merchant options and review the details before approving the next step",
     },
   ];
   return (
@@ -426,12 +440,19 @@ export function AiSection() {
           ))}
         </ul>
       </div>
-      <Image
-        src="/design/ai-phone.webp"
-        width={525}
-        height={965}
-        alt="Bonde AI app preview with scheduled payments, spending insights and purchase assistance"
-      />
+      <figure className="ai-illustration">
+        <Image
+          src="/design/ai-phone.webp"
+          width={525}
+          height={965}
+          alt="Illustrative Bonde AI concept, with some planned features"
+        />
+        <figcaption className="illustration-note">
+          Concept preview: automated transfers, flight booking and price watching
+          are illustrative ideas, not available services. Supported assistance is
+          shown in the app.
+        </figcaption>
+      </figure>
     </section>
   );
 }
@@ -494,12 +515,18 @@ export function ClosingCta() {
           <StoreActions />
           <Acquisition />
         </div>
-        <Image
-          src="/design/cta-phone.webp"
-          width={580}
-          height={500}
-          alt="Bonde Home app preview"
-        />
+        <picture className="closing-art">
+          <source
+            media="(max-width: 767px)"
+            srcSet="/design/cta-phone-mobile.webp"
+          />
+          <img
+            src="/design/cta-phone-cutout.webp"
+            width={550}
+            height={447}
+            alt="Bonde Home app preview"
+          />
+        </picture>
       </div>
     </section>
   );

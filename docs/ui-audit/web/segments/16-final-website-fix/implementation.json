@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-28",
+  "branch": "feat/mobile-figma-ui-remediation",
+  "baseline_commit": "5acc340",
+  "mode": "implementation_local_review_no_deployment",
+  "groups": [
+    {
+      "id": "FIX-01",
+      "title": "Wishlist surroundings only",
+      "ids": [
+        "WEB-010",
+        "WEB-011"
+      ],
+      "status": "implemented_verified_locally",
+      "note": "Aligned desktop logo/badge/heading rhythm and scoped the remaining badge accent to #FF4B00. Preserved natural expanded-form height and the approved footer extension. All captured form styles match at five widths."
+    },
+    {
+      "id": "FIX-02",
+      "title": "Header and hero finish",
+      "ids": [
+        "WEB-015",
+        "WEB-018",
+        "WEB-019",
+        "WEB-021"
+      ],
+      "status": "implemented_verified_locally",
+      "note": "Matched the dark header/logo/pill treatment, desktop heading tracking/color and phone title spacing. Carried original textured background treatment through the hero and blended the artwork edge instead of a visible rectangular join. Kept truthful Coming soon actions."
+    },
+    {
+      "id": "FIX-03",
+      "title": "From Request to Done cards and density",
+      "ids": [
+        "WEB-029",
+        "WEB-030",
+        "WEB-031",
+        "WEB-032"
+      ],
+      "status": "implemented_verified_locally",
+      "note": "Restored enclosed24px-radius mobile cards, measured24px padding/20px internal gaps,34px mobile titles and16px body copy. Replaced blurred text numerals with original transparent Figma texture exports. Desktop retains three outlined cards; tablet/compact layouts reflow intrinsically."
+    },
+    {
+      "id": "FIX-04",
+      "title": "More Than a Wallet panels and artwork",
+      "ids": [
+        "WEB-035",
+        "WEB-036",
+        "WEB-037",
+        "WEB-038"
+      ],
+      "status": "implemented_verified_locally",
+      "note": "Rebalanced asymmetric feature panels, centered text beside the phone, corrected phone scale/crop and panel surfaces, used the actual shield icon, and restored mobile title/body/label sizes. Images remain noninteractive; sample dollar amounts are explicitly illustrative."
+    },
+    {
+      "id": "FIX-05",
+      "title": "Mobile cards presentation and browsing",
+      "ids": [
+        "WEB-043"
+      ],
+      "status": "implemented_verified_locally",
+      "note": "Matched mobile card width/type/gaps/next-card peek and hid desktop arrows at phone widths. Retained manual horizontal browsing, Home/End/arrow keyboard handling, stable ends and resize observation. No automatic advance; original WebP art is delivered without extra lossy optimization."
+    },
+    {
+      "id": "FIX-06",
+      "title": "AI section density and row treatment",
+      "ids": [
+        "WEB-045"
+      ],
+      "status": "implemented_verified_locally",
+      "note": "Restored AI row typography/icon gaps, headline spacing, final divider and proportional phone illustration. Preserved natural height for the reconciled copy and explicit concept caption."
+    },
+    {
+      "id": "FIX-07",
+      "title": "Closing CTA artwork, texture and pre-release reflow",
+      "ids": [
+        "WEB-051"
+      ],
+      "status": "implemented_verified_locally",
+      "note": "Restored the original orange grain and a proportional phone crop for each owner size. Used the complete mobile phone width and code-native rounded clipping to remove the rectangular background seam. Coming soon labels and the wishlist action stay in natural flow."
+    },
+    {
+      "id": "FIX-08",
+      "title": "One truthful marketing copy and illustration pass",
+      "ids": [
+        "WEB-033",
+        "WEB-040",
+        "WEB-046"
+      ],
+      "status": "implemented_verified_locally",
+      "note": "Qualified card eligibility/creation and the approval-based purchase story, replaced automatic-checkout/renewal promises with supported assistance/review copy, corrected feature grammar and Budget-Locked typo, and removed instant-transfer metadata. Original concept artwork has explicit unavailable-feature/sample-currency labels; no new integration was invented."
+    },
+    {
+      "id": "FIX-09",
+      "title": "One final responsive and accessibility verification",
+      "ids": [
+        "WEB-014"
+      ],
+      "status": "implemented_verified_locally",
+      "note": "Verified both homepages at five standard widths plus720×550 zoom-equivalent reflow,320×280 short screen and844×390 landscape;50 connected-page measurements also pass. Production menu Escape/focus, FAQ keyboard expansion and first/last-card access pass. Reduced-motion implementation remains in place with no autoplay. Native OS/browser enlargement and physical-device/provider acceptance remain deferred, not falsely claimed as executed."
+    },
+    {
+      "id": "APPROVAL-01",
+      "title": "Retain the wishlist legal/support footer extension",
+      "ids": [
+        "WEB-012"
+      ],
+      "status": "user_approved",
+      "note": "User explicitly approved the wishlist legal/support footer extension. Privacy, Terms and Contact remain in place and are visible across all checked widths."
+    }
+  ],
+  "closed_ids": [
+    "WEB-010",
+    "WEB-011",
+    "WEB-012",
+    "WEB-014",
+    "WEB-015",
+    "WEB-018",
+    "WEB-019",
+    "WEB-021",
+    "WEB-029",
+    "WEB-030",
+    "WEB-031",
+    "WEB-032",
+    "WEB-033",
+    "WEB-035",
+    "WEB-036",
+    "WEB-037",
+    "WEB-038",
+    "WEB-040",
+    "WEB-043",
+    "WEB-045",
+    "WEB-046",
+    "WEB-051"
+  ],
+  "validation": {
+    "lint": "passed",
+    "typescript": "passed",
+    "website_production_build": "passed",
+    "wishlist_production_build": "passed",
+    "site_boundary_tests": 13,
+    "read_only_app_link_tests": 21,
+    "homepage_viewports": 16,
+    "connected_page_viewports": 50,
+    "standard_widths": [
+      320,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "additional_sizes": [
+      [
+        720,
+        550
+      ],
+      [
+        320,
+        280
+      ],
+      [
+        844,
+        390
+      ]
+    ],
+    "zoom_equivalent": "720×550 is the CSS reflow size of1440×1100 at200% zoom. Native Ctrl+plus did not alter the in-app viewport; this is not claimed as native text enlargement.",
+    "physical_device_input": "not executed; existing native/provider release acceptance remains deferred",
+    "reduced_motion": "Existing CSS disables smooth scrolling/transitions and JS carousel uses instant motion when prefers-reduced-motion matches. No auto-advance added; native OS preference not toggled.",
+    "flow_record": "flow-checks.json",
+    "form_record": "form-preservation.json"
+  },
+  "content_decisions": [
+    "Budget-Lockrd source typo corrected to Budget-Locked during the authorized copy pass",
+    "Card creation qualified by eligibility/availability; assistance requires review/approval",
+    "Automatic checkout and guaranteed renewal/reminder wording removed",
+    "Original Figma concept illustrations retained with explicit concept/unavailable-feature labels",
+    "Dollar-denominated sample art remains illustrative, not a real naira balance",
+    "Current pre-release Coming soon and wishlist actions retained",
+    "Original Privacy/Terms substantive copy and dates unchanged"
+  ],
+  "limits": [
+    "Local browser visual verification, not a pixel-identical or legal/provider certification",
+    "Final user review of before/after images remains pending",
+    "No valid form message, signup, email or financial action sent",
+    "Production origins/API delivery configuration and acceptance remain before deployment",
+    "No signing, push, publication, domain switch or deployment; live wishlist unchanged"
+  ]
+}

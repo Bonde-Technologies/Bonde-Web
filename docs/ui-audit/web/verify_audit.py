@@ -17,11 +17,11 @@ assert not subprocess.check_output(['git', '-C', '../Bonde-Mobile', 'status', '-
 audit = json.loads((HERE / 'audit.json').read_text())
 assert len(audit['findings']) == 63
 assert [x['id'] for x in audit['findings']] == [f'WEB-{i:03}' for i in range(1, 64)]
-assert sum(x['status'] == 'open' and x['kind'].startswith('confirmed_') for x in audit['findings']) == 16
+assert not any(x['status'] == 'open' for x in audit['findings'])
 assert {x['id'] for x in audit['findings'] if x['status'] == 'approved_exception'} == {'WEB-007', 'WEB-008', 'WEB-009', 'WEB-013'}
 checklist = (HERE / 'checklist.md').read_text()
-assert len(re.findall(r'^- \[ \] \*\*WEB-', checklist, re.M)) == 22
-assert len(re.findall(r'^- \[x\] \*\*WEB-', checklist, re.M)) == 41
+assert len(re.findall(r'^- \[ \] \*\*WEB-', checklist, re.M)) == 0
+assert len(re.findall(r'^- \[x\] \*\*WEB-', checklist, re.M)) == 63
 for f in audit['findings']:
     checked = 'x' if f['status'] in ['approved_exception','resolved_locally'] else ' '
     assert f"- [{checked}] **{f['id']} — {f['title']}**" in checklist
@@ -113,7 +113,7 @@ assert ui['menu'] == {'expanded':'false','focus':'Open menu'}
 assert ui['carouselEnd']['endDisabled'] and ui['carouselEnd']['lastRight'] <= ui['carouselEnd']['trackRight']
 assert ui['faqKeyboard'] and ui['sectionNavigation'] == {'hash':'#features','menuOpen':False,'target':True}
 assert {x['id'] for x in audit['findings'] if x['status'] == 'resolved_locally'} == {
-    f'WEB-{n:03}' for n in [1,2,3,4,5,6,16,17,20,22,23,24,25,26,27,28,34,39,41,42,44,47,48,49,50,52,53,54,55,56,57,58,59,60,61,62,63]
+    f'WEB-{n:03}' for n in range(1,64) if n not in [7,8,9,13]
 }
 s14 = HERE / 'segments/14-remaining-gaps'
 main = json.loads((s14 / 'main-metrics.json').read_text())
@@ -156,7 +156,8 @@ assert len({x['id'] for x in review['matrix']}) == 37
 assert sum(x['disposition'] == 'already_satisfied' for x in review['matrix']) == 15
 remaining = {x['id'] for x in review['matrix'] if x['disposition'] != 'already_satisfied'}
 assert len(remaining) == 22
-assert remaining == {x['id'] for x in audit['findings'] if x['status'] == 'open'}
+# S15 is the unchanged historical review; S16 closes its residual work.
+assert remaining == set(json.loads((HERE / 'segments/16-final-website-fix/implementation.json').read_text())['closed_ids'])
 groups = review['groups']
 assert len(groups) == 10 and sum(g['kind'] == 'approval' for g in groups) == 1
 assert {f'WEB-{n:03}' for g in groups for n in g['ids']} == remaining
@@ -181,6 +182,40 @@ for file, count in [('site-boundary-tests.log',13),('app-link-tests.log',21)]:
     assert f'# pass {count}' in log and '# fail 0' in log
 assert all(x['source_and_assets_identical'] for x in json.loads((s15 / 'preview-source-check.json').read_text()))
 assert len(review['release_gates']) == 4
+s16 = HERE / 'segments/16-final-website-fix'
+finish = json.loads((s16 / 'implementation.json').read_text())
+assert finish['baseline_commit'] == '5acc340'
+assert len(finish['groups']) == 10 and len(finish['closed_ids']) == 22
+assert sum(g['status'] == 'implemented_verified_locally' for g in finish['groups']) == 9
+assert sum(g['status'] == 'user_approved' for g in finish['groups']) == 1
+for g in finish['groups']:
+    assert f"- [x] **{g['id']} — {g['title']}**" in checklist
+for name in ['main-metrics.json','wishlist-metrics.json']:
+    rows = json.loads((s16 / name).read_text())
+    assert len(rows) == 8
+    assert all(r['documentWidth'] <= r['width'] and not r['offscreen'] for r in rows)
+    if name == 'main-metrics.json':
+        assert all(all(i['loaded'] for i in r['images']) for r in rows)
+        assert all(r['arrowsVisible'] == (r['width'] >= 768) for r in rows)
+        assert all(r['lastAiDivider'] == '1px' for r in rows)
+pages16 = json.loads((s16 / 'page-metrics.json').read_text())
+assert len(pages16) == 50 and all(r['documentWidth'] <= r['width'] and not r['offscreen'] for r in pages16)
+form16 = json.loads((s16 / 'form-preservation.json').read_text())
+assert form16['source_and_shared_input_unchanged'] and not form16['api_contract_changed']
+assert all(r['all_captured_field_and_button_properties_equal'] for r in form16['matches'])
+flows16 = json.loads((s16 / 'flow-checks.json').read_text())
+assert flows16['menuOpened'] == 'true'
+assert flows16['escape'] == {'expanded':'false','focus':'Open menu'}
+assert flows16['faq'] == {'expanded':2,'hash':'#faq','menuOpen':False}
+assert flows16['cardHome'] == 0
+assert flows16['cardEnd']['left'] == flows16['cardEnd']['max'] and flows16['cardEnd']['lastLoaded']
+footer_approval = json.loads((HERE / 'approvals/2026-12-28-final-website-footer.json').read_text())
+assert footer_approval['approved_ids'] == ['WEB-012']
+for name in ['website-build.log','wishlist-build.log']:
+    assert 'Compiled successfully' in (s16 / name).read_text()
+for file, count in [('site-boundary-tests.log',13),('app-link-tests.log',21)]:
+    log = (s16 / file).read_text()
+    assert f'# pass {count}' in log and '# fail 0' in log
 for doc in [HERE / 'checklist.md', *HERE.glob('segments/*/index.html')]:
     text = doc.read_text()
     links = re.findall(r'\]\(([^)]+)\)', text) if doc.suffix == '.md' else re.findall(r'(?:src|href)="([^"]+)"', text)
@@ -188,4 +223,4 @@ for doc in [HERE / 'checklist.md', *HERE.glob('segments/*/index.html')]:
         if link.startswith(('https:', 'http:', '#')):
             continue
         assert (doc.parent / link.split('#')[0]).is_file(), (doc, link)
-print('Verified S01–S15: all37 prior open findings reconciled;15 already satisfied;22 residual findings have one owner across9 fix/verification groups and1 approval; protected form at five widths;34 production-preview route tests; product/mobile source unchanged; no signing/deployment.')
+print('Verified S01–S16: all9 finishing groups locally implemented; footer approved;59 locally resolved findings and4 protected form exceptions;66 responsive observations;34 routing tests; both builds; protected form and mobile unchanged; no signing/deployment.')
