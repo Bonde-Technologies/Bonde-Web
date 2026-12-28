@@ -1,0 +1,5 @@
+{
+  "focus": "waitlist-firstName",
+  "invalid": "waitlist-firstName",
+  "text": "First name\nLast name\nEmail address\nPhone number\nJoin the waitlist\n\nPlease enter your first name (up to 255 characters)"
+}

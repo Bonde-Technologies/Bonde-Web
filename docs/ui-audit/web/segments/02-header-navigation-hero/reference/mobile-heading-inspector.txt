@@ -1,0 +1,140 @@
+- application
+- status: Screenreader support for the board is currently disabled. To enable it via Accessibility settings, press Ctrl+K, type Accessibility Settings, and press Enter. To see available keyboard shortcuts, enter Ctrl+Shift+Question mark .
+- status
+- region "Comments on canvas":
+  - button "Create new comment"
+- region "Left sidebar":
+  - toolbar "Navigation Bar":
+    - button "Main menu":
+    - separator
+    - button "File" [expanded]:
+      - generic: File
+    - button "Agents":
+      - generic: Agents
+    - button "Review library updates":
+  - button "BONDE, file name": BONDE
+  - generic: File name
+  - button "Edit file menu":
+  - button "Minimize UI":
+  - generic: Find
+  - textbox "Find":
+    - /placeholder: Find…
+    - text: The AI Wallet
+  - button "Settings":
+  - button "Close":
+  - status: 2 results
+  - alert: Title, result 2 of 2
+  - generic: ·
+  - button "Search scope set to This page":
+    - text: This page
+  - button "Previous result":
+  - button "Next result":
+  - listbox "Search results" [active]:
+    - option "Text The AI Wallet":
+      - img "Text":
+      - generic: The AI Wallet
+    - option "Text The AI Wallet" [selected]:
+      - img "Text":
+      - generic: The AI Wallet
+  - slider "Resize handle"
+- region "Right sidebar":
+  - button "Multiplayer tools":
+  - group "Prototype view":
+    - button "Present":
+    - button "Prototype view":
+  - button "Share":
+    - generic: Share
+  - tablist:
+    - tab "Comments":
+      - generic: Comments
+      - generic: Comments
+    - tab "Properties" [selected]:
+      - generic: Properties
+      - generic: Properties
+  - button "95%, zoom and view options":
+    - text: 95%
+  - generic: Get coding, faster
+  - button "Close":
+  - img "Mock box model and css code snippet"
+  - text: Dev Mode simplifies handoff, speeds up inspection, and integrates with tools like VS Code and Storybook.
+  - button "Request access":
+    - generic: Request access
+  - img "Text":
+  - generic: Text
+  - button "Title"
+  - heading "Layout" [level=3]
+  - button "Copy":
+  - 'button "Copy Width: 342px"':
+    - generic "Width"
+    - generic "342px"
+  - 'button "Copy Height: 46px"':
+    - generic "Height"
+    - generic "46px"
+  - heading "Content" [level=3]
+  - button "Copy":
+  - button "The AI Wallet":
+    - generic: The AI Wallet
+  - heading "Typography" [level=3]
+  - button "Copy":
+  - 'button "Copy Font: Geist"':
+    - generic "Font"
+    - generic "Geist"
+  - 'button "Copy Weight: 400"':
+    - generic "Weight"
+    - generic "400"
+  - 'button "Copy Style: Regular"':
+    - generic "Style"
+    - generic "Regular"
+  - 'button "Copy Size: 42px"':
+    - generic "Size"
+    - generic "42px"
+  - 'button "Copy Line height: 110.00000000000001%"':
+    - generic "Line height"
+    - generic "110.00000000000001%"
+  - 'button "Copy Letter spacing: -130%"':
+    - generic "Letter spacing"
+    - generic "-130%"
+  - 'button "Copy Horizontal alignment: Center"':
+    - generic "Horizontal alignment"
+    - generic "Center"
+  - heading "Colors" [level=3]
+  - generic: Color format
+  - combobox "Color format":
+    - generic: Hex
+  - button "Copy":
+  - button "Neturals/Slate/White Neturals/Slate/White":
+    - img "Neturals/Slate/White":
+    - button "Neturals/Slate/White":
+      - generic "Neturals/Slate/White"
+  - button "#FFFFFF":
+    - generic: "#FFFFFF"
+  - button "Export":
+    - generic: Export
+  - button "Add export settings":
+  - slider "Resize handle"
+- region "Application toolbar":
+  - toolbar "Editor":
+    - button "Move" [pressed]:
+    - button "Hand tool":
+    - text: Ask to edit Request sent Get admin access
+    - button "Comment (6 unread)":
+    - button "Ask to edit":
+      - generic: Ask to edit
+    - text: Request sent Get admin access
+    - text: Ask to edit Request sent Get admin access
+    - radiogroup "Toolbelt Mode":
+      - generic: Toolbelt Mode
+      - radio "Draw"
+      - generic: Draw
+      - radio "Design" [checked]
+      - generic: Design
+      - radio "Motion"
+      - generic: Motion
+      - radio "Dev Mode"
+      - generic: Dev Mode
+- region "Help/zoom toolbar":
+  - toolbar "Help/zoom toolbar":
+    - button "Help":
+- status
+- alert
+- alert

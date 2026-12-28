@@ -1,0 +1,140 @@
+
+> bonde-web@0.1.0 test:app-links
+> node --test scripts/test-app-links.mjs
+
+TAP version 13
+# Subtest: read fallback /app/home has no app data or install loop
+ok 1 - read fallback /app/home has no app data or install loop
+  ---
+  duration_ms: 245.922288
+  type: 'test'
+  ...
+# Subtest: read fallback /app/wallet has no app data or install loop
+ok 2 - read fallback /app/wallet has no app data or install loop
+  ---
+  duration_ms: 28.671477
+  type: 'test'
+  ...
+# Subtest: read fallback /app/cards has no app data or install loop
+ok 3 - read fallback /app/cards has no app data or install loop
+  ---
+  duration_ms: 40.824252
+  type: 'test'
+  ...
+# Subtest: read fallback /app/transactions has no app data or install loop
+ok 4 - read fallback /app/transactions has no app data or install loop
+  ---
+  duration_ms: 53.470255
+  type: 'test'
+  ...
+# Subtest: read fallback /app/notifications has no app data or install loop
+ok 5 - read fallback /app/notifications has no app data or install loop
+  ---
+  duration_ms: 34.021286
+  type: 'test'
+  ...
+# Subtest: read fallback /app/approvals has no app data or install loop
+ok 6 - read fallback /app/approvals has no app data or install loop
+  ---
+  duration_ms: 37.165917
+  type: 'test'
+  ...
+# Subtest: read fallback /app/profile has no app data or install loop
+ok 7 - read fallback /app/profile has no app data or install loop
+  ---
+  duration_ms: 38.907191
+  type: 'test'
+  ...
+# Subtest: read fallback /app/settings has no app data or install loop
+ok 8 - read fallback /app/settings has no app data or install loop
+  ---
+  duration_ms: 42.816604
+  type: 'test'
+  ...
+# Subtest: query data is discarded before rendering, with same-origin clean redirect
+ok 9 - query data is discarded before rendering, with same-origin clean redirect
+  ---
+  duration_ms: 65.924025
+  type: 'test'
+  ...
+# Subtest: unclaimed path remains unavailable: /app/fund-wallet
+ok 10 - unclaimed path remains unavailable: /app/fund-wallet
+  ---
+  duration_ms: 45.404275
+  type: 'test'
+  ...
+# Subtest: unclaimed path remains unavailable: /app/withdraw
+ok 11 - unclaimed path remains unavailable: /app/withdraw
+  ---
+  duration_ms: 23.718107
+  type: 'test'
+  ...
+# Subtest: unclaimed path remains unavailable: /app/create-card
+ok 12 - unclaimed path remains unavailable: /app/create-card
+  ---
+  duration_ms: 15.389895
+  type: 'test'
+  ...
+# Subtest: unclaimed path remains unavailable: /app/kyc
+ok 13 - unclaimed path remains unavailable: /app/kyc
+  ---
+  duration_ms: 17.436025
+  type: 'test'
+  ...
+# Subtest: unclaimed path remains unavailable: /app/cards/example/edit-rules
+ok 14 - unclaimed path remains unavailable: /app/cards/example/edit-rules
+  ---
+  duration_ms: 14.49246
+  type: 'test'
+  ...
+# Subtest: unclaimed path remains unavailable: /app/transactions/example/receipt
+ok 15 - unclaimed path remains unavailable: /app/transactions/example/receipt
+  ---
+  duration_ms: 14.169765
+  type: 'test'
+  ...
+# Subtest: unclaimed path remains unavailable: /app/unknown
+ok 16 - unclaimed path remains unavailable: /app/unknown
+  ---
+  duration_ms: 20.197218
+  type: 'test'
+  ...
+# Subtest: website route stays a website page: /terms
+ok 17 - website route stays a website page: /terms
+  ---
+  duration_ms: 34.098262
+  type: 'test'
+  ...
+# Subtest: website route stays a website page: /privacy
+ok 18 - website route stays a website page: /privacy
+  ---
+  duration_ms: 19.163936
+  type: 'test'
+  ...
+# Subtest: deferred identities are not served as placeholders: /.well-known/assetlinks.json
+ok 19 - deferred identities are not served as placeholders: /.well-known/assetlinks.json
+  ---
+  duration_ms: 17.811821
+  type: 'test'
+  ...
+# Subtest: deferred identities are not served as placeholders: /.well-known/apple-app-site-association
+ok 20 - deferred identities are not served as placeholders: /.well-known/apple-app-site-association
+  ---
+  duration_ms: 7.055127
+  type: 'test'
+  ...
+# Subtest: HEAD supports the read fallback
+ok 21 - HEAD supports the read fallback
+  ---
+  duration_ms: 35.219006
+  type: 'test'
+  ...
+1..21
+# tests 21
+# suites 0
+# pass 21
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 971.346409

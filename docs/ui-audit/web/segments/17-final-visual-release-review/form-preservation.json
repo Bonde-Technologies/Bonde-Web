@@ -1,0 +1,15 @@
+{
+  "source_and_shared_input_unchanged": true,
+  "matches": [
+    {
+      "width": 1440,
+      "all_captured_field_and_button_properties_equal_to_live": true
+    },
+    {
+      "width": 390,
+      "all_captured_field_and_button_properties_equal_to_live": true
+    }
+  ],
+  "valid_submission_performed": false,
+  "prior_five_width_proof": "../16-final-website-fix/form-preservation.json"
+}

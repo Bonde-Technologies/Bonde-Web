@@ -1,0 +1,165 @@
+- application
+- status: Screenreader support for the board is currently disabled. To enable it via Accessibility settings, press Ctrl+K, type Accessibility Settings, and press Enter. To see available keyboard shortcuts, enter Ctrl+Shift+Question mark .
+- status
+- region "Comments on canvas":
+  - button "Create new comment"
+- region "Left sidebar":
+  - toolbar "Navigation Bar":
+    - button "Main menu":
+    - separator
+    - button "File" [expanded]:
+      - generic: File
+    - button "Agents":
+      - generic: Agents
+    - button "Review library updates":
+  - button "BONDE, file name": BONDE
+  - generic: File name
+  - button "Edit file menu":
+  - button "Minimize UI":
+  - generic: Find
+  - textbox "Find" [active]:
+    - /placeholder: Find…
+    - text: Your finances
+  - button "Settings":
+  - button "Close":
+  - status: 10 results
+  - alert: Heading, result 10 of 10
+  - generic: ·
+  - button "Search scope set to This page":
+    - text: This page
+  - button "Previous result":
+  - button "Next result":
+  - listbox "Search results":
+    - option "Text Hey there, ready to manage your finances?":
+      - img "Text":
+      - generic: Hey there, ready to manage your finances?
+    - option "Text Hey there, ready to manage your finances?":
+      - img "Text":
+      - generic: Hey there, ready to manage your finances?
+    - option "Text … AI handle your finances, make secure payments, and manage your spending, while you stay in control of every decision":
+      - img "Text":
+      - generic: … AI handle your finances, make secure payments, and manage your spending, while you stay in control of every decision
+    - option "Text Hey there, ready to manage your finances?":
+      - img "Text":
+      - generic: Hey there, ready to manage your finances?
+    - option "Text Hey there, ready to manage your finances?":
+      - img "Text":
+      - generic: Hey there, ready to manage your finances?
+    - option "Text Your finances, in your hand. Your future, on your terms.":
+      - img "Text":
+      - generic: Your finances, in your hand. Your future, on your terms.
+    - option "Text … AI handle your finances, make secure payments, and manage your spending, while you stay in control of every decision":
+      - img "Text":
+      - generic: … AI handle your finances, make secure payments, and manage your spending, while you stay in control of every decision
+    - option "Text Hey there, ready to manage your finances?":
+      - img "Text":
+      - generic: Hey there, ready to manage your finances?
+    - option "Text Hey there, ready to manage your finances?":
+      - img "Text":
+      - generic: Hey there, ready to manage your finances?
+    - option "Text Your finances, in your hand. Your future, on your terms." [selected]:
+      - img "Text":
+      - generic: Your finances, in your hand. Your future, on your terms.
+  - slider "Resize handle"
+- region "Right sidebar":
+  - button "Multiplayer tools":
+  - group "Prototype view":
+    - button "Present":
+    - button "Prototype view":
+  - button "Share":
+    - generic: Share
+  - tablist:
+    - tab "Comments":
+      - generic: Comments
+      - generic: Comments
+    - tab "Properties" [selected]:
+      - generic: Properties
+      - generic: Properties
+  - button "100%, zoom and view options":
+    - text: 100%
+  - generic: Get coding, faster
+  - button "Close":
+  - img "Mock box model and css code snippet"
+  - text: Dev Mode simplifies handoff, speeds up inspection, and integrates with tools like VS Code and Storybook.
+  - button "Request access":
+    - generic: Request access
+  - img "Text":
+  - generic: Text
+  - button "Heading"
+  - heading "Layout" [level=3]
+  - button "Copy":
+  - 'button "Copy Width: 342px"':
+    - generic "Width"
+    - generic "342px"
+  - 'button "Copy Height: 148px"':
+    - generic "Height"
+    - generic "148px"
+  - heading "Content" [level=3]
+  - button "Copy":
+  - button "Your finances, in your hand. Your future, on your terms.":
+    - generic: Your finances, in your hand. Your future, on your terms.
+  - heading "Typography" [level=3]
+  - button "Copy":
+  - 'button "Copy Font: Geist"':
+    - generic "Font"
+    - generic "Geist"
+  - 'button "Copy Weight: 500"':
+    - generic "Weight"
+    - generic "500"
+  - 'button "Copy Style: Medium"':
+    - generic "Style"
+    - generic "Medium"
+  - 'button "Copy Size: 34px"':
+    - generic "Size"
+    - generic "34px"
+  - 'button "Copy Line height: 108%"':
+    - generic "Line height"
+    - generic "108%"
+  - 'button "Copy Letter spacing: -100%"':
+    - generic "Letter spacing"
+    - generic "-100%"
+  - 'button "Copy Horizontal alignment: Center"':
+    - generic "Horizontal alignment"
+    - generic "Center"
+  - heading "Colors" [level=3]
+  - generic: Color format
+  - combobox "Color format":
+    - generic: Hex
+  - button "Copy":
+  - button "Neturals/Slate/White Neturals/Slate/White":
+    - img "Neturals/Slate/White":
+    - button "Neturals/Slate/White":
+      - generic "Neturals/Slate/White"
+  - button "#FFFFFF":
+    - generic: "#FFFFFF"
+  - button "Export":
+    - generic: Export
+  - button "Add export settings":
+  - slider "Resize handle"
+- region "Application toolbar":
+  - toolbar "Editor":
+    - button "Move" [pressed]:
+    - button "Hand tool":
+    - text: Ask to edit Request sent Get admin access
+    - button "Comment (6 unread)":
+    - button "Ask to edit":
+      - generic: Ask to edit
+    - text: Request sent Get admin access
+    - text: Ask to edit Request sent Get admin access
+    - radiogroup "Toolbelt Mode":
+      - generic: Toolbelt Mode
+      - radio "Draw"
+      - generic: Draw
+      - radio "Design" [checked]
+      - generic: Design
+      - radio "Motion"
+      - generic: Motion
+      - radio "Dev Mode"
+      - generic: Dev Mode
+- region "Help/zoom toolbar":
+  - toolbar "Help/zoom toolbar":
+    - button "Help":
+- status
+- alert
+- alert
+- paragraph: Close

@@ -1,0 +1,30 @@
+{
+  "nodes": [
+    "1654:56451",
+    "1654:56455",
+    "1654:56459"
+  ],
+  "files": {
+    "step-1.png": [
+      81,
+      124
+    ],
+    "step-2.png": [
+      106,
+      126
+    ],
+    "step-3.png": [
+      109,
+      128
+    ]
+  },
+  "nominal_mobile_type": {
+    "font": "Geist",
+    "size": 112,
+    "weight": 800,
+    "fill_opacity_percent": 18.04,
+    "texture_size": 2,
+    "texture_radius": 22
+  },
+  "note": "Original PNG export pixels retained without upscaling. Effective output dimensions, including texture bounds, are recorded above rather than claiming a2x result. Alpha already includes the source opacity. Temporary export settings removed; geometry/text unchanged."
+}

@@ -1,0 +1,20 @@
+{
+  "escape": {
+    "expanded": "false",
+    "focused": "Open menu"
+  },
+  "faqNav": {
+    "activeTag": "BODY",
+    "hash": "#faq",
+    "menuOpen": false,
+    "targetTop": 4032.328125,
+    "url": "http://127.0.0.1:3404/#faq",
+    "note": "Immediate targetTop sampled during smooth scroll; not a final scroll-position assertion. Focus fell to BODY when mobile menu unmounted."
+  },
+  "mobileCarousel": {
+    "arrowsDisplay": "flex",
+    "nextDisabled": true,
+    "remaining": 0,
+    "scrollLeft": 1425
+  }
+}

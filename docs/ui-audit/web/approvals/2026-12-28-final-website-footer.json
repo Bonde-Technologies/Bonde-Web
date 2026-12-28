@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-28",
+  "instruction": "Let’s fix all nine groups in one pass on the same branch. I approve the footer. Match Figma, keep the wishlist form unchanged, update the checklist and show before/after images. Keep signing and deployment deferred.",
+  "approved_ids": [
+    "WEB-012"
+  ],
+  "scope": "Retain the wishlist Privacy, Terms and Contact footer extension; implement FIX-01–09 together while retaining the approved form.",
+  "deployment": "deferred",
+  "signing": "deferred"
+}

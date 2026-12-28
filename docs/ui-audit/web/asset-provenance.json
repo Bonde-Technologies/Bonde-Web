@@ -1,0 +1,348 @@
+{
+  "source": "Retained user Figma exports from S02–S08; supplied local mobile font/pattern",
+  "crops": [
+    {
+      "asset": "hero-art.webp",
+      "source_size": [
+        1440,
+        6605
+      ],
+      "crop": [
+        10,
+        574,
+        1430,
+        1022
+      ],
+      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
+    },
+    {
+      "asset": "rules-card.webp",
+      "source_size": [
+        1440,
+        1190
+      ],
+      "crop": [
+        130,
+        420,
+        505,
+        649
+      ],
+      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
+    },
+    {
+      "asset": "assistant-feature.webp",
+      "source_size": [
+        1440,
+        1190
+      ],
+      "crop": [
+        975,
+        271,
+        1315,
+        754
+      ],
+      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
+    },
+    {
+      "asset": "budget.webp",
+      "source_size": [
+        1440,
+        1190
+      ],
+      "crop": [
+        132,
+        950,
+        678,
+        1041
+      ],
+      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
+    },
+    {
+      "asset": "approval.webp",
+      "source_size": [
+        1440,
+        1190
+      ],
+      "crop": [
+        760,
+        950,
+        1310,
+        1065
+      ],
+      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
+    },
+    {
+      "asset": "ai-phone.webp",
+      "source_size": [
+        1440,
+        1081
+      ],
+      "crop": [
+        775,
+        65,
+        1300,
+        1030
+      ],
+      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
+    },
+    {
+      "asset": "cta-phone.webp",
+      "source_size": [
+        1440,
+        650
+      ],
+      "crop": [
+        800,
+        85,
+        1370,
+        550
+      ],
+      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
+    },
+    {
+      "asset": "hero-art-mobile.webp",
+      "source": "S02 dedicated mobile hero export",
+      "crop": [
+        0,
+        950,
+        760,
+        1478
+      ]
+    },
+    {
+      "asset": "google-play.webp",
+      "source": "S02 desktop landing export",
+      "crop": [
+        523,
+        519,
+        710,
+        573
+      ]
+    },
+    {
+      "asset": "app-store.webp",
+      "source": "S02 desktop landing export",
+      "crop": [
+        730,
+        519,
+        918,
+        573
+      ]
+    },
+    {
+      "asset": "standard.webp",
+      "source": "segments/14-remaining-gaps/reference/standard-offering.png",
+      "source_size": [
+        724,
+        714
+      ],
+      "crop": [
+        44,
+        49,
+        673,
+        409
+      ],
+      "output_size": [
+        629,
+        360
+      ],
+      "encoding": "lossless WebP",
+      "purpose": "Original complete Figma card artwork; title and body remain HTML"
+    },
+    {
+      "asset": "self-destruct.webp",
+      "source": "segments/14-remaining-gaps/reference/self-destruct-offering.png",
+      "source_size": [
+        724,
+        714
+      ],
+      "crop": [
+        44,
+        49,
+        673,
+        409
+      ],
+      "output_size": [
+        629,
+        360
+      ],
+      "encoding": "lossless WebP",
+      "purpose": "Original complete Figma card artwork; title and body remain HTML"
+    },
+    {
+      "asset": "merchant-locked.webp",
+      "source": "segments/14-remaining-gaps/reference/merchant-locked-offering.png",
+      "source_size": [
+        724,
+        714
+      ],
+      "crop": [
+        44,
+        49,
+        673,
+        409
+      ],
+      "output_size": [
+        629,
+        360
+      ],
+      "encoding": "lossless WebP",
+      "purpose": "Original complete Figma card artwork; title and body remain HTML"
+    },
+    {
+      "asset": "time-locked.webp",
+      "source": "segments/14-remaining-gaps/reference/time-locked-offering.png",
+      "source_size": [
+        724,
+        714
+      ],
+      "crop": [
+        44,
+        49,
+        673,
+        409
+      ],
+      "output_size": [
+        629,
+        360
+      ],
+      "encoding": "lossless WebP",
+      "purpose": "Original complete Figma card artwork; title and body remain HTML"
+    },
+    {
+      "asset": "category-locked.webp",
+      "source": "segments/14-remaining-gaps/reference/category-locked-offering.png",
+      "source_size": [
+        724,
+        714
+      ],
+      "crop": [
+        44,
+        49,
+        673,
+        409
+      ],
+      "output_size": [
+        629,
+        360
+      ],
+      "encoding": "lossless WebP",
+      "purpose": "Original complete Figma card artwork; title and body remain HTML"
+    },
+    {
+      "asset": "budget-locked.webp",
+      "source": "segments/14-remaining-gaps/reference/budget-locked-offering.png",
+      "source_size": [
+        724,
+        714
+      ],
+      "crop": [
+        44,
+        49,
+        673,
+        409
+      ],
+      "output_size": [
+        629,
+        360
+      ],
+      "encoding": "lossless WebP",
+      "purpose": "Original complete Figma card artwork; title and body remain HTML"
+    }
+  ],
+  "historical_asset_crops": [
+    {
+      "asset": "standard.webp",
+      "source_size": [
+        1440,
+        753
+      ],
+      "crop": [
+        122,
+        288,
+        438,
+        504
+      ],
+      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
+    },
+    {
+      "asset": "self-destruct.webp",
+      "source_size": [
+        1440,
+        753
+      ],
+      "crop": [
+        506,
+        288,
+        822,
+        504
+      ],
+      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
+    },
+    {
+      "asset": "merchant-locked.webp",
+      "source_size": [
+        1440,
+        753
+      ],
+      "crop": [
+        890,
+        288,
+        1206,
+        504
+      ],
+      "purpose": "Decorative Figma artwork; text/controls implemented as HTML"
+    }
+  ],
+  "card_export_record": "segments/14-remaining-gaps/reference/card-exports.json",
+  "card_export_note": "2x PNG exports with Include bounding box enabled recover carousel-clipped artwork; temporary export settings removed after each export. No Figma geometry/text changed. Historical crops describe the S13 baseline commit 277adaa.",
+  "s16_finishing_assets": {
+    "step_numbers": "Original transparent Figma exports, metadata in segments/16-final-website-fix/reference/numeral-exports.json",
+    "hero-background-mobile.png": "Original mobile Background node1654:56283 PNG, clipped to parent bounds; composed with existing artwork. Original reference retained in S16.",
+    "panel-grain.webp": {
+      "source": "segments/15-consolidated-review/figma-mobile-landing.png",
+      "crop": [
+        250,
+        1050,
+        314,
+        1114
+      ],
+      "encoding": "lossless",
+      "purpose": "Blank textured card background; no text or controls"
+    },
+    "orange-grain.webp": {
+      "source": "segments/08-closing-cta/reference/cta-desktop-figma-crop.png",
+      "crop": [
+        600,
+        480,
+        664,
+        544
+      ],
+      "encoding": "lossless",
+      "purpose": "Blank orange texture; no badge/text pixels"
+    },
+    "cta-phone-cutout.webp": {
+      "source": "public/design/cta-phone.webp",
+      "crop": [
+        20,
+        18,
+        570,
+        465
+      ],
+      "encoding": "lossless",
+      "display_clip": "CSS rounded inset; no raster reconstruction"
+    },
+    "cta-phone-mobile.webp": {
+      "source": "segments/15-consolidated-review/figma-mobile-landing.png",
+      "crop": [
+        24,
+        7254,
+        368,
+        7520
+      ],
+      "encoding": "lossless",
+      "display_clip": "CSS rounded inset; complete visible phone width"
+    },
+    "assistant_phone": "Existing original ai-phone.webp reused at the measured panel scale; embedded unsupported features labeled as concepts."
+  }
+}

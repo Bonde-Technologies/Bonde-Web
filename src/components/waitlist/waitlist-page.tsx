@@ -25,7 +25,7 @@ const socials = [
  */
 export function WaitlistPage() {
   return (
-    <div className="relative flex min-h-dvh w-full flex-col items-center overflow-hidden bg-waitlist-bg px-4 py-8 text-white sm:px-6 lg:px-8">
+    <div className="wishlist-design relative flex min-h-dvh w-full flex-col items-center overflow-hidden bg-waitlist-bg px-4 py-8 text-white sm:px-6 lg:px-8">
       {/* Backdrop: supplied art, anchored to the top of the page. */}
       <div className="pointer-events-none absolute inset-0 z-0" aria-hidden>
         <Image
@@ -70,7 +70,7 @@ export function WaitlistPage() {
             early access and be among the first to experience BONDE.
           </p>
 
-          <WaitlistForm source="waitlist-page" />
+          <div id="waitlist" className="approved-wishlist-form"><WaitlistForm source="waitlist-page" /></div>
         </FadeIn>
       </main>
 

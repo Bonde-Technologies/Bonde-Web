@@ -1,0 +1,1032 @@
+[
+  {
+    "button": {
+      "background": "rgb(255, 87, 34)",
+      "color": "rgb(255, 255, 255)",
+      "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "height": 52,
+      "lineHeight": "20px",
+      "opacity": "1",
+      "radius": "14px",
+      "size": "14px",
+      "weight": "600",
+      "width": 420,
+      "x": 502.5,
+      "y": 818
+    },
+    "description": {
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(200, 200, 201)",
+      "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+      "height": 60,
+      "lineHeight": "30px",
+      "opacity": "1",
+      "radius": "0px",
+      "size": "20px",
+      "weight": "400",
+      "width": 928,
+      "x": 248.5,
+      "y": 442
+    },
+    "documentHeight": 1192,
+    "documentWidth": 1425,
+    "fields": [
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "firstName",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "text",
+        "weight": "400",
+        "width": 203,
+        "x": 502.5,
+        "y": 566
+      },
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "lastName",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "text",
+        "weight": "400",
+        "width": 203,
+        "x": 719.5,
+        "y": 566
+      },
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "email",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "email",
+        "weight": "400",
+        "width": 420,
+        "x": 502.5,
+        "y": 658
+      },
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "phone",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "tel",
+        "weight": "400",
+        "width": 420,
+        "x": 502.5,
+        "y": 750
+      }
+    ],
+    "footer": {
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+      "height": 212,
+      "lineHeight": "24px",
+      "opacity": "1",
+      "radius": "0px",
+      "size": "16px",
+      "weight": "400",
+      "width": 1280,
+      "x": 72.5,
+      "y": 948
+    },
+    "footerLinks": [
+      {
+        "href": "https://www.linkedin.com/company/usebonde/",
+        "label": "LinkedIn"
+      },
+      {
+        "href": "https://x.com/usebonde?s=11",
+        "label": "X (Twitter)"
+      },
+      {
+        "href": "https://www.instagram.com/use_bonde?vrfl=dWs3cnZyOTM2M3hz&utm_source=qr",
+        "label": "Instagram"
+      },
+      {
+        "href": "/privacy",
+        "label": "Privacy"
+      },
+      {
+        "href": "/terms",
+        "label": "Terms"
+      },
+      {
+        "href": "mailto:usebonde@gmail.com",
+        "label": "Contact"
+      }
+    ],
+    "formAnchor": true,
+    "h1": {
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+      "height": 160,
+      "lineHeight": "80px",
+      "opacity": "1",
+      "radius": "0px",
+      "size": "64px",
+      "weight": "700",
+      "width": 1024,
+      "x": 200.5,
+      "y": 258
+    },
+    "height": 1100,
+    "offscreen": [],
+    "socials": [
+      {
+        "background": "rgb(255, 75, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 40,
+        "href": "https://www.linkedin.com/company/usebonde/",
+        "label": "LinkedIn",
+        "lineHeight": "24px",
+        "opacity": "1",
+        "radius": "3.35544e+07px",
+        "size": "16px",
+        "weight": "400",
+        "width": 40,
+        "x": 640.5,
+        "y": 1004
+      },
+      {
+        "background": "rgb(255, 75, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 40,
+        "href": "https://x.com/usebonde?s=11",
+        "label": "X (Twitter)",
+        "lineHeight": "24px",
+        "opacity": "1",
+        "radius": "3.35544e+07px",
+        "size": "16px",
+        "weight": "400",
+        "width": 40,
+        "x": 692.5,
+        "y": 1004
+      },
+      {
+        "background": "rgb(255, 75, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 40,
+        "href": "https://www.instagram.com/use_bonde?vrfl=dWs3cnZyOTM2M3hz&utm_source=qr",
+        "label": "Instagram",
+        "lineHeight": "24px",
+        "opacity": "1",
+        "radius": "3.35544e+07px",
+        "size": "16px",
+        "weight": "400",
+        "width": 40,
+        "x": 744.5,
+        "y": 1004
+      }
+    ],
+    "width": 1440
+  },
+  {
+    "button": {
+      "background": "rgb(255, 87, 34)",
+      "color": "rgb(255, 255, 255)",
+      "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "height": 52,
+      "lineHeight": "20px",
+      "opacity": "1",
+      "radius": "14px",
+      "size": "14px",
+      "weight": "600",
+      "width": 420,
+      "x": 294.5,
+      "y": 818
+    },
+    "description": {
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(200, 200, 201)",
+      "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+      "height": 60,
+      "lineHeight": "30px",
+      "opacity": "1",
+      "radius": "0px",
+      "size": "20px",
+      "weight": "400",
+      "width": 928,
+      "x": 40.5,
+      "y": 442
+    },
+    "documentHeight": 1192,
+    "documentWidth": 1009,
+    "fields": [
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "firstName",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "text",
+        "weight": "400",
+        "width": 203,
+        "x": 294.5,
+        "y": 566
+      },
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "lastName",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "text",
+        "weight": "400",
+        "width": 203,
+        "x": 511.5,
+        "y": 566
+      },
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "email",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "email",
+        "weight": "400",
+        "width": 420,
+        "x": 294.5,
+        "y": 658
+      },
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "phone",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "tel",
+        "weight": "400",
+        "width": 420,
+        "x": 294.5,
+        "y": 750
+      }
+    ],
+    "footer": {
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+      "height": 212,
+      "lineHeight": "24px",
+      "opacity": "1",
+      "radius": "0px",
+      "size": "16px",
+      "weight": "400",
+      "width": 945,
+      "x": 32,
+      "y": 948
+    },
+    "footerLinks": [
+      {
+        "href": "https://www.linkedin.com/company/usebonde/",
+        "label": "LinkedIn"
+      },
+      {
+        "href": "https://x.com/usebonde?s=11",
+        "label": "X (Twitter)"
+      },
+      {
+        "href": "https://www.instagram.com/use_bonde?vrfl=dWs3cnZyOTM2M3hz&utm_source=qr",
+        "label": "Instagram"
+      },
+      {
+        "href": "/privacy",
+        "label": "Privacy"
+      },
+      {
+        "href": "/terms",
+        "label": "Terms"
+      },
+      {
+        "href": "mailto:usebonde@gmail.com",
+        "label": "Contact"
+      }
+    ],
+    "formAnchor": true,
+    "h1": {
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+      "height": 160,
+      "lineHeight": "80px",
+      "opacity": "1",
+      "radius": "0px",
+      "size": "64px",
+      "weight": "700",
+      "width": 945,
+      "x": 32,
+      "y": 258
+    },
+    "height": 768,
+    "offscreen": [],
+    "socials": [
+      {
+        "background": "rgb(255, 75, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 40,
+        "href": "https://www.linkedin.com/company/usebonde/",
+        "label": "LinkedIn",
+        "lineHeight": "24px",
+        "opacity": "1",
+        "radius": "3.35544e+07px",
+        "size": "16px",
+        "weight": "400",
+        "width": 40,
+        "x": 432.5,
+        "y": 1004
+      },
+      {
+        "background": "rgb(255, 75, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 40,
+        "href": "https://x.com/usebonde?s=11",
+        "label": "X (Twitter)",
+        "lineHeight": "24px",
+        "opacity": "1",
+        "radius": "3.35544e+07px",
+        "size": "16px",
+        "weight": "400",
+        "width": 40,
+        "x": 484.5,
+        "y": 1004
+      },
+      {
+        "background": "rgb(255, 75, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 40,
+        "href": "https://www.instagram.com/use_bonde?vrfl=dWs3cnZyOTM2M3hz&utm_source=qr",
+        "label": "Instagram",
+        "lineHeight": "24px",
+        "opacity": "1",
+        "radius": "3.35544e+07px",
+        "size": "16px",
+        "weight": "400",
+        "width": 40,
+        "x": 536.5,
+        "y": 1004
+      }
+    ],
+    "width": 1024
+  },
+  {
+    "button": {
+      "background": "rgb(255, 87, 34)",
+      "color": "rgb(255, 255, 255)",
+      "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "height": 52,
+      "lineHeight": "20px",
+      "opacity": "1",
+      "radius": "14px",
+      "size": "14px",
+      "weight": "600",
+      "width": 420,
+      "x": 166.5,
+      "y": 1008
+    },
+    "description": {
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(200, 200, 201)",
+      "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+      "height": 90,
+      "lineHeight": "30px",
+      "opacity": "1",
+      "radius": "0px",
+      "size": "20px",
+      "weight": "400",
+      "width": 705,
+      "x": 24,
+      "y": 602
+    },
+    "documentHeight": 1382,
+    "documentWidth": 753,
+    "fields": [
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "firstName",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "text",
+        "weight": "400",
+        "width": 203,
+        "x": 166.5,
+        "y": 756
+      },
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "lastName",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "text",
+        "weight": "400",
+        "width": 203,
+        "x": 383.5,
+        "y": 756
+      },
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "email",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "email",
+        "weight": "400",
+        "width": 420,
+        "x": 166.5,
+        "y": 848
+      },
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "phone",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "tel",
+        "weight": "400",
+        "width": 420,
+        "x": 166.5,
+        "y": 940
+      }
+    ],
+    "footer": {
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+      "height": 212,
+      "lineHeight": "24px",
+      "opacity": "1",
+      "radius": "0px",
+      "size": "16px",
+      "weight": "400",
+      "width": 705,
+      "x": 24,
+      "y": 1138
+    },
+    "footerLinks": [
+      {
+        "href": "https://www.linkedin.com/company/usebonde/",
+        "label": "LinkedIn"
+      },
+      {
+        "href": "https://x.com/usebonde?s=11",
+        "label": "X (Twitter)"
+      },
+      {
+        "href": "https://www.instagram.com/use_bonde?vrfl=dWs3cnZyOTM2M3hz&utm_source=qr",
+        "label": "Instagram"
+      },
+      {
+        "href": "/privacy",
+        "label": "Privacy"
+      },
+      {
+        "href": "/terms",
+        "label": "Terms"
+      },
+      {
+        "href": "mailto:usebonde@gmail.com",
+        "label": "Contact"
+      }
+    ],
+    "formAnchor": true,
+    "h1": {
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+      "height": 320,
+      "lineHeight": "80px",
+      "opacity": "1",
+      "radius": "0px",
+      "size": "64px",
+      "weight": "700",
+      "width": 705,
+      "x": 24,
+      "y": 258
+    },
+    "height": 1024,
+    "offscreen": [],
+    "socials": [
+      {
+        "background": "rgb(255, 75, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 40,
+        "href": "https://www.linkedin.com/company/usebonde/",
+        "label": "LinkedIn",
+        "lineHeight": "24px",
+        "opacity": "1",
+        "radius": "3.35544e+07px",
+        "size": "16px",
+        "weight": "400",
+        "width": 40,
+        "x": 304.5,
+        "y": 1194
+      },
+      {
+        "background": "rgb(255, 75, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 40,
+        "href": "https://x.com/usebonde?s=11",
+        "label": "X (Twitter)",
+        "lineHeight": "24px",
+        "opacity": "1",
+        "radius": "3.35544e+07px",
+        "size": "16px",
+        "weight": "400",
+        "width": 40,
+        "x": 356.5,
+        "y": 1194
+      },
+      {
+        "background": "rgb(255, 75, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 40,
+        "href": "https://www.instagram.com/use_bonde?vrfl=dWs3cnZyOTM2M3hz&utm_source=qr",
+        "label": "Instagram",
+        "lineHeight": "24px",
+        "opacity": "1",
+        "radius": "3.35544e+07px",
+        "size": "16px",
+        "weight": "400",
+        "width": 40,
+        "x": 408.5,
+        "y": 1194
+      }
+    ],
+    "width": 768
+  },
+  {
+    "button": {
+      "background": "rgb(255, 87, 34)",
+      "color": "rgb(255, 255, 255)",
+      "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "height": 52,
+      "lineHeight": "20px",
+      "opacity": "1",
+      "radius": "14px",
+      "size": "14px",
+      "weight": "600",
+      "width": 343,
+      "x": 16,
+      "y": 907.875
+    },
+    "description": {
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(200, 200, 201)",
+      "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+      "height": 120,
+      "lineHeight": "24px",
+      "opacity": "1",
+      "radius": "0px",
+      "size": "16px",
+      "weight": "400",
+      "width": 343,
+      "x": 16,
+      "y": 379.875
+    },
+    "documentHeight": 1267,
+    "documentWidth": 375,
+    "fields": [
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "firstName",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "text",
+        "weight": "400",
+        "width": 343,
+        "x": 16,
+        "y": 563.875
+      },
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "lastName",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "text",
+        "weight": "400",
+        "width": 343,
+        "x": 16,
+        "y": 655.875
+      },
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "email",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "email",
+        "weight": "400",
+        "width": 343,
+        "x": 16,
+        "y": 747.875
+      },
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "phone",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "tel",
+        "weight": "400",
+        "width": 343,
+        "x": 16,
+        "y": 839.875
+      }
+    ],
+    "footer": {
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+      "height": 205,
+      "lineHeight": "24px",
+      "opacity": "1",
+      "radius": "0px",
+      "size": "16px",
+      "weight": "400",
+      "width": 343,
+      "x": 16,
+      "y": 1029.875
+    },
+    "footerLinks": [
+      {
+        "href": "https://www.linkedin.com/company/usebonde/",
+        "label": "LinkedIn"
+      },
+      {
+        "href": "https://x.com/usebonde?s=11",
+        "label": "X (Twitter)"
+      },
+      {
+        "href": "https://www.instagram.com/use_bonde?vrfl=dWs3cnZyOTM2M3hz&utm_source=qr",
+        "label": "Instagram"
+      },
+      {
+        "href": "/privacy",
+        "label": "Privacy"
+      },
+      {
+        "href": "/terms",
+        "label": "Terms"
+      },
+      {
+        "href": "mailto:usebonde@gmail.com",
+        "label": "Contact"
+      }
+    ],
+    "formAnchor": true,
+    "h1": {
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+      "height": 169.875,
+      "lineHeight": "42.48px",
+      "opacity": "1",
+      "radius": "0px",
+      "size": "36px",
+      "weight": "700",
+      "width": 343,
+      "x": 16,
+      "y": 186
+    },
+    "height": 844,
+    "offscreen": [],
+    "socials": [
+      {
+        "background": "rgb(255, 75, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 40,
+        "href": "https://www.linkedin.com/company/usebonde/",
+        "label": "LinkedIn",
+        "lineHeight": "24px",
+        "opacity": "1",
+        "radius": "3.35544e+07px",
+        "size": "16px",
+        "weight": "400",
+        "width": 40,
+        "x": 115.5,
+        "y": 1061.875
+      },
+      {
+        "background": "rgb(255, 75, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 40,
+        "href": "https://x.com/usebonde?s=11",
+        "label": "X (Twitter)",
+        "lineHeight": "24px",
+        "opacity": "1",
+        "radius": "3.35544e+07px",
+        "size": "16px",
+        "weight": "400",
+        "width": 40,
+        "x": 167.5,
+        "y": 1061.875
+      },
+      {
+        "background": "rgb(255, 75, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 40,
+        "href": "https://www.instagram.com/use_bonde?vrfl=dWs3cnZyOTM2M3hz&utm_source=qr",
+        "label": "Instagram",
+        "lineHeight": "24px",
+        "opacity": "1",
+        "radius": "3.35544e+07px",
+        "size": "16px",
+        "weight": "400",
+        "width": 40,
+        "x": 219.5,
+        "y": 1061.875
+      }
+    ],
+    "width": 390
+  },
+  {
+    "button": {
+      "background": "rgb(255, 87, 34)",
+      "color": "rgb(255, 255, 255)",
+      "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "height": 52,
+      "lineHeight": "20px",
+      "opacity": "1",
+      "radius": "14px",
+      "size": "14px",
+      "weight": "600",
+      "width": 273,
+      "x": 16,
+      "y": 903.5625
+    },
+    "description": {
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(200, 200, 201)",
+      "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+      "height": 144,
+      "lineHeight": "24px",
+      "opacity": "1",
+      "radius": "0px",
+      "size": "16px",
+      "weight": "400",
+      "width": 273,
+      "x": 16,
+      "y": 351.5625
+    },
+    "documentHeight": 1263,
+    "documentWidth": 305,
+    "fields": [
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "firstName",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "text",
+        "weight": "400",
+        "width": 273,
+        "x": 16,
+        "y": 559.5625
+      },
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "lastName",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "text",
+        "weight": "400",
+        "width": 273,
+        "x": 16,
+        "y": 651.5625
+      },
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "email",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "email",
+        "weight": "400",
+        "width": 273,
+        "x": 16,
+        "y": 743.5625
+      },
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "phone",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "tel",
+        "weight": "400",
+        "width": 273,
+        "x": 16,
+        "y": 835.5625
+      }
+    ],
+    "footer": {
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+      "height": 205,
+      "lineHeight": "24px",
+      "opacity": "1",
+      "radius": "0px",
+      "size": "16px",
+      "weight": "400",
+      "width": 273,
+      "x": 16,
+      "y": 1025.5625
+    },
+    "footerLinks": [
+      {
+        "href": "https://www.linkedin.com/company/usebonde/",
+        "label": "LinkedIn"
+      },
+      {
+        "href": "https://x.com/usebonde?s=11",
+        "label": "X (Twitter)"
+      },
+      {
+        "href": "https://www.instagram.com/use_bonde?vrfl=dWs3cnZyOTM2M3hz&utm_source=qr",
+        "label": "Instagram"
+      },
+      {
+        "href": "/privacy",
+        "label": "Privacy"
+      },
+      {
+        "href": "/terms",
+        "label": "Terms"
+      },
+      {
+        "href": "mailto:usebonde@gmail.com",
+        "label": "Contact"
+      }
+    ],
+    "formAnchor": true,
+    "h1": {
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+      "height": 141.5625,
+      "lineHeight": "35.4px",
+      "opacity": "1",
+      "radius": "0px",
+      "size": "30px",
+      "weight": "700",
+      "width": 273,
+      "x": 16,
+      "y": 186
+    },
+    "height": 568,
+    "offscreen": [],
+    "socials": [
+      {
+        "background": "rgb(255, 75, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 40,
+        "href": "https://www.linkedin.com/company/usebonde/",
+        "label": "LinkedIn",
+        "lineHeight": "24px",
+        "opacity": "1",
+        "radius": "3.35544e+07px",
+        "size": "16px",
+        "weight": "400",
+        "width": 40,
+        "x": 80.5,
+        "y": 1057.5625
+      },
+      {
+        "background": "rgb(255, 75, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 40,
+        "href": "https://x.com/usebonde?s=11",
+        "label": "X (Twitter)",
+        "lineHeight": "24px",
+        "opacity": "1",
+        "radius": "3.35544e+07px",
+        "size": "16px",
+        "weight": "400",
+        "width": 40,
+        "x": 132.5,
+        "y": 1057.5625
+      },
+      {
+        "background": "rgb(255, 75, 0)",
+        "color": "rgb(255, 255, 255)",
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 40,
+        "href": "https://www.instagram.com/use_bonde?vrfl=dWs3cnZyOTM2M3hz&utm_source=qr",
+        "label": "Instagram",
+        "lineHeight": "24px",
+        "opacity": "1",
+        "radius": "3.35544e+07px",
+        "size": "16px",
+        "weight": "400",
+        "width": 40,
+        "x": 184.5,
+        "y": 1057.5625
+      }
+    ],
+    "width": 320
+  }
+]

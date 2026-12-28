@@ -1,0 +1,120 @@
+{
+  "button": {
+    "color": "rgb(255, 255, 255)",
+    "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "lineHeight": "20px",
+    "radius": "14px",
+    "rect": {
+      "bottom": 935.3125,
+      "height": 52,
+      "left": 502.5,
+      "right": 922.5,
+      "top": 883.3125,
+      "width": 420,
+      "x": 502.5,
+      "y": 883.3125
+    },
+    "size": "14px",
+    "text": "Join the waitlist",
+    "weight": "600"
+  },
+  "copy": {
+    "color": "rgb(156, 163, 175)",
+    "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "lineHeight": "29.25px",
+    "radius": "0px",
+    "rect": {
+      "bottom": 567.3125,
+      "height": 87.75,
+      "left": 376.5,
+      "right": 1048.5,
+      "top": 479.5625,
+      "width": 672,
+      "x": 376.5,
+      "y": 479.5625
+    },
+    "size": "18px",
+    "text": "BONDE lets you use AI to shop, pay, and handle financial tasks on your behalf while you stay in control. Join the waitlist to get early access and be among the first to experience BONDE.",
+    "weight": "400"
+  },
+  "documentHeight": 1221,
+  "documentWidth": 1425,
+  "form": {
+    "color": "rgb(255, 255, 255)",
+    "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "lineHeight": "24px",
+    "radius": "0px",
+    "rect": {
+      "bottom": 965.3125,
+      "height": 358,
+      "left": 502.5,
+      "right": 922.5,
+      "top": 607.3125,
+      "width": 420,
+      "x": 502.5,
+      "y": 607.3125
+    },
+    "size": "16px",
+    "text": "First nameLast nameEmail addressPhone numberJoin the waitlistWe'll only email you about Bonde. No spam, unsubscribe any time.",
+    "weight": "400"
+  },
+  "heading": {
+    "color": "rgb(255, 255, 255)",
+    "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "lineHeight": "79.2px",
+    "radius": "0px",
+    "rect": {
+      "bottom": 455.5625,
+      "height": 237.5625,
+      "left": 264.5,
+      "right": 1160.5,
+      "top": 218,
+      "width": 896,
+      "x": 264.5,
+      "y": 218
+    },
+    "size": "72px",
+    "text": "Be the First to Experience the Future of AI-Powered Payments",
+    "weight": "800"
+  },
+  "height": 1038,
+  "input": {
+    "color": "rgb(255, 255, 255)",
+    "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "lineHeight": "20px",
+    "radius": "14px",
+    "rect": {
+      "bottom": 685.3125,
+      "height": 54,
+      "left": 502.5,
+      "right": 705.5,
+      "top": 631.3125,
+      "width": 203,
+      "x": 502.5,
+      "y": 631.3125
+    },
+    "size": "14px",
+    "text": "",
+    "weight": "400"
+  },
+  "logo": {
+    "color": "rgba(0, 0, 0, 0)",
+    "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "lineHeight": "24px",
+    "radius": "0px",
+    "rect": {
+      "bottom": 80,
+      "height": 40,
+      "left": 648,
+      "right": 777,
+      "top": 40,
+      "width": 129,
+      "x": 648,
+      "y": 40
+    },
+    "size": "16px",
+    "text": "",
+    "weight": "400"
+  },
+  "width": 1440
+}

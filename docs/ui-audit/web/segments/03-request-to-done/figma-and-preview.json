@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-27",
+  "desktop": {
+    "node": "1509:15182",
+    "width": 1440,
+    "height": 810,
+    "padding": 100,
+    "gap": 48,
+    "introduction_width": 1240,
+    "heading": {
+      "font": "Geist",
+      "weight": 500,
+      "size": 48,
+      "line_height": "108%",
+      "tracking_inspector": "-200%; suspect, reconcile visually"
+    }
+  },
+  "mobile": {
+    "node": "1654:56442",
+    "width": 390,
+    "height": 1255,
+    "padding_left": 16,
+    "padding_right": 16,
+    "padding_bottom": 32,
+    "padding_top": "spacing-7xl; numeric value not established",
+    "gap": 32,
+    "heading": {
+      "font": "Geist",
+      "weight": 500,
+      "size": 34,
+      "line_height": "108%",
+      "tracking_inspector": "-100%; suspect, reconcile visually"
+    }
+  },
+  "figma_copy": {
+    "eyebrow": "SIMPLE 3-STEP SETUP",
+    "heading": "From Request to Done",
+    "description": "From first instruction to final payment, Bonde helps you get things done with less effort and more control",
+    "steps": [
+      {
+        "title": "Tell us what you need",
+        "description": "Describe a purchase or spending goal. Your AI assistant turns intent into a clear plan."
+      },
+      {
+        "title": "Choose how to pay",
+        "description": "Bonde instantly makes a dedicated virtual card or you choose from an existing card"
+      },
+      {
+        "title": "Purchase made safely",
+        "description": "Complete the transaction knowing your actual bank credentials remain protected"
+      }
+    ]
+  },
+  "reference_provenance": {
+    "desktop": "crop of original export retained in S02, y1022 through1832, no resynthesis",
+    "mobile": "canvas screenshot at84% zoom, clip x585,y40,width326,height1060; scaled only in comparison board; no Figma export preset added"
+  },
+  "preview": {
+    "directory": "/tmp/bonde-main-header-audit",
+    "mode": "landing",
+    "source_byte_identical": true,
+    "backend": "http://127.0.0.1:1",
+    "env_files_copied": false,
+    "mutating_requests": false,
+    "application_changes": false,
+    "deployment": false
+  }
+}

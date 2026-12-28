@@ -8,9 +8,9 @@ export const siteConfig = {
   fullName: "Bonde",
   /** Registered entity name used in copyright lines. */
   legalName: "BONDE TECHNOLOGIES AND INNOVATIONS LIMITED",
-  tagline: "Your money, with an AI that actually gets you.",
+  tagline: "The AI Wallet Protects Your Money",
   description:
-    "Bonde is an AI-powered fintech app that helps you spend, save and move money with confidence — smart insights, virtual cards and instant transfers in one place.",
+    "Bonde is a pre-release AI-powered wallet with assisted purchases, purpose-built virtual cards and spending controls. Join the waitlist for launch updates.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3002",
   logo: "/bonde-logo.png",
   /** White wordmark for dark surfaces (the waitlist hero). */
@@ -26,6 +26,7 @@ export const siteConfig = {
     twitter:
       process.env.NEXT_PUBLIC_TWITTER_URL?.trim() ||
       "https://x.com/usebonde?s=11",
+    facebook: process.env.NEXT_PUBLIC_FACEBOOK_URL?.trim() || "",
     instagram:
       process.env.NEXT_PUBLIC_INSTAGRAM_URL?.trim() ||
       "https://www.instagram.com/use_bonde?vrfl=dWs3cnZyOTM2M3hz&utm_source=qr",

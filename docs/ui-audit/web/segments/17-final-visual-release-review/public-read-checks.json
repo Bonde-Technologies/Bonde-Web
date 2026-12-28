@@ -1,0 +1,86 @@
+[
+  {
+    "url": "https://api.usebonde.com/api/health",
+    "method": "GET",
+    "status": 200,
+    "final_url": "https://api.usebonde.com/api/health",
+    "content_type": "application/json; charset=utf-8",
+    "response": {
+      "status": "ok",
+      "info": {
+        "database": {
+          "status": "up"
+        },
+        "redis": {
+          "message": "pong",
+          "status": "up"
+        }
+      },
+      "error": {},
+      "details": {
+        "database": {
+          "status": "up"
+        },
+        "redis": {
+          "message": "pong",
+          "status": "up"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://www.usebonde.com/api/health",
+    "method": "GET",
+    "status": 200,
+    "final_url": "https://www.usebonde.com/api/health",
+    "content_type": "application/json; charset=utf-8",
+    "response": {
+      "status": "ok",
+      "info": {
+        "database": {
+          "status": "up"
+        },
+        "redis": {
+          "message": "pong",
+          "status": "up"
+        }
+      },
+      "error": {},
+      "details": {
+        "database": {
+          "status": "up"
+        },
+        "redis": {
+          "message": "pong",
+          "status": "up"
+        }
+      }
+    }
+  },
+  {
+    "url": "https://www.usebonde.com/features",
+    "method": "GET",
+    "status": 200,
+    "final_url": "https://www.usebonde.com/features",
+    "content_type": "text/html; charset=utf-8",
+    "has_legacy_marketing": true,
+    "has_wishlist_form": false,
+    "has_faq_target": false
+  },
+  {
+    "url": "https://www.usebonde.com/sitemap.xml",
+    "method": "GET",
+    "status": 200,
+    "final_url": "https://www.usebonde.com/sitemap.xml",
+    "content_type": "application/xml",
+    "listed_urls": [
+      "https://www.usebonde.com",
+      "https://www.usebonde.com/features",
+      "https://www.usebonde.com/how-it-works",
+      "https://www.usebonde.com/about",
+      "https://www.usebonde.com/contact",
+      "https://www.usebonde.com/privacy",
+      "https://www.usebonde.com/terms"
+    ]
+  }
+]

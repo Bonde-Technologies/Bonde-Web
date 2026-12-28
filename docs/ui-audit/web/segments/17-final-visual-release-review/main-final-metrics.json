@@ -1,0 +1,544 @@
+[
+  {
+    "documentWidth": 1425,
+    "footer": {
+      "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+      "height": 376.375,
+      "lineHeight": "24px",
+      "size": "16px",
+      "width": 1425,
+      "x": 0,
+      "y": 6657.046875
+    },
+    "headings": [
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 200,
+        "lineHeight": "100px",
+        "size": "72px",
+        "text": "The AI WalletProtects Your Money",
+        "width": 1373,
+        "x": 26,
+        "y": 217.59375
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 51.828125,
+        "lineHeight": "51.84px",
+        "size": "48px",
+        "text": "From Request to Done",
+        "width": 467.1875,
+        "x": 100,
+        "y": 1175.65625
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 51.828125,
+        "lineHeight": "51.84px",
+        "size": "48px",
+        "text": "More Than a Wallet",
+        "width": 1225,
+        "x": 100,
+        "y": 1990.28125
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 103.65625,
+        "lineHeight": "51.84px",
+        "size": "48px",
+        "text": "One Wallet.Cards With Purpose",
+        "width": 413.28125,
+        "x": 100,
+        "y": 3267.453125
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 103.65625,
+        "lineHeight": "51.84px",
+        "size": "48px",
+        "text": "Beyond ManualPayment",
+        "width": 572.5,
+        "x": 100,
+        "y": 4257.625
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 120.9375,
+        "lineHeight": "60.48px",
+        "size": "56px",
+        "text": "A few thingsworth knowing.",
+        "width": 441.09375,
+        "x": 100,
+        "y": 5343.671875
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 267.8125,
+        "lineHeight": "66.96px",
+        "size": "62px",
+        "text": "Your finances, in your hand.Your future, on your terms.",
+        "width": 647,
+        "x": 100,
+        "y": 6133.234375
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 18.1875,
+        "lineHeight": "18.2px",
+        "size": "14px",
+        "text": "Explore",
+        "width": 220.609375,
+        "x": 567.15625,
+        "y": 6721.046875
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 18.1875,
+        "lineHeight": "18.2px",
+        "size": "14px",
+        "text": "Company & Support",
+        "width": 220.609375,
+        "x": 835.765625,
+        "y": 6721.046875
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 18.1875,
+        "lineHeight": "18.2px",
+        "size": "14px",
+        "text": "Legal",
+        "width": 220.625,
+        "x": 1104.375,
+        "y": 6721.046875
+      }
+    ],
+    "height": 1100,
+    "images": [
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home, AI assistant and virtual cards app previews",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative time-locked virtual card",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept preview",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative monthly spending limit and remaining balance",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative renewal approval. Decline and Approve are part of the preview image",
+        "loaded": true
+      },
+      {
+        "alt": "Standard card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Self-Destruct card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Merchant-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Time-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Category-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Budget-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept, with some planned features",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home app preview",
+        "loaded": true
+      }
+    ],
+    "offscreen": [],
+    "sections": [
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 1024.859375,
+        "id": "hero-title",
+        "lineHeight": "24px",
+        "size": "16px",
+        "width": 1405,
+        "x": 10,
+        "y": 10
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 810.625,
+        "id": "how-it-works",
+        "lineHeight": "24px",
+        "size": "16px",
+        "width": 1425,
+        "x": 0,
+        "y": 1034.859375
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 1277.171875,
+        "id": "features",
+        "lineHeight": "24px",
+        "size": "16px",
+        "width": 1425,
+        "x": 0,
+        "y": 1845.484375
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 775.921875,
+        "id": "cards-title",
+        "lineHeight": "24px",
+        "size": "16px",
+        "width": 1425,
+        "x": 0,
+        "y": 3122.65625
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 1300.296875,
+        "id": "ai",
+        "lineHeight": "24px",
+        "size": "16px",
+        "width": 1425,
+        "x": 0,
+        "y": 3898.578125
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 799.5625,
+        "id": "faq",
+        "lineHeight": "24px",
+        "size": "16px",
+        "width": 1425,
+        "x": 0,
+        "y": 5198.875
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 658.609375,
+        "id": "closing-title",
+        "lineHeight": "24px",
+        "size": "16px",
+        "width": 1425,
+        "x": 0,
+        "y": 5998.4375
+      }
+    ],
+    "width": 1440
+  },
+  {
+    "documentWidth": 375,
+    "footer": {
+      "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+      "height": 771.0625,
+      "lineHeight": "24px",
+      "size": "16px",
+      "width": 375,
+      "x": 0,
+      "y": 7911.265625
+    },
+    "headings": [
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 138.5625,
+        "lineHeight": "46.2px",
+        "size": "42px",
+        "text": "The AI WalletProtects Your Money",
+        "width": 350,
+        "x": 12.5,
+        "y": 136
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 36.71875,
+        "lineHeight": "36.72px",
+        "size": "34px",
+        "text": "From Request to Done",
+        "width": 343,
+        "x": 16,
+        "y": 846.5625
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 36.71875,
+        "lineHeight": "36.72px",
+        "size": "34px",
+        "text": "More Than a Wallet",
+        "width": 343,
+        "x": 16,
+        "y": 2179.59375
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 73.4375,
+        "lineHeight": "36.72px",
+        "size": "34px",
+        "text": "One Wallet.Cards With Purpose",
+        "width": 343,
+        "x": 16,
+        "y": 4230.65625
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 73.4375,
+        "lineHeight": "36.72px",
+        "size": "34px",
+        "text": "Beyond ManualPayment",
+        "width": 343,
+        "x": 16,
+        "y": 4793.671875
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 73.4375,
+        "lineHeight": "36.72px",
+        "size": "34px",
+        "text": "A few thingsworth knowing.",
+        "width": 343,
+        "x": 16,
+        "y": 6300.5625
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 146.875,
+        "lineHeight": "36.72px",
+        "size": "34px",
+        "text": "Your finances, in your hand.Your future, on your terms.",
+        "width": 327,
+        "x": 24,
+        "y": 7315.125
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 18.1875,
+        "lineHeight": "18.2px",
+        "size": "14px",
+        "text": "Explore",
+        "width": 151.5,
+        "x": 24,
+        "y": 8172.359375
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 18.1875,
+        "lineHeight": "18.2px",
+        "size": "14px",
+        "text": "Company & Support",
+        "width": 151.5,
+        "x": 199.5,
+        "y": 8172.359375
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 18.1875,
+        "lineHeight": "18.2px",
+        "size": "14px",
+        "text": "Legal",
+        "width": 327,
+        "x": 24,
+        "y": 8357.546875
+      }
+    ],
+    "height": 844,
+    "images": [
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home, AI assistant and virtual cards app previews",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative time-locked virtual card",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept preview",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative monthly spending limit and remaining balance",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative renewal approval. Decline and Approve are part of the preview image",
+        "loaded": true
+      },
+      {
+        "alt": "Standard card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Self-Destruct card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Merchant-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Time-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Category-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Budget-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept, with some planned features",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home app preview",
+        "loaded": true
+      }
+    ],
+    "offscreen": [],
+    "sections": [
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 740.5625,
+        "id": "hero-title",
+        "lineHeight": "24px",
+        "size": "16px",
+        "width": 365,
+        "x": 5,
+        "y": 8
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 1333.03125,
+        "id": "how-it-works",
+        "lineHeight": "24px",
+        "size": "16px",
+        "width": 375,
+        "x": 0,
+        "y": 748.5625
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 2051.0625,
+        "id": "features",
+        "lineHeight": "24px",
+        "size": "16px",
+        "width": 375,
+        "x": 0,
+        "y": 2081.59375
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 563.015625,
+        "id": "cards-title",
+        "lineHeight": "24px",
+        "size": "16px",
+        "width": 375,
+        "x": 0,
+        "y": 4132.65625
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 1506.890625,
+        "id": "ai",
+        "lineHeight": "24px",
+        "size": "16px",
+        "width": 375,
+        "x": 0,
+        "y": 4695.671875
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 1015.96875,
+        "id": "faq",
+        "lineHeight": "24px",
+        "size": "16px",
+        "width": 375,
+        "x": 0,
+        "y": 6202.5625
+      },
+      {
+        "font": "geistSans, \"geistSans Fallback\", Arial, sans-serif",
+        "height": 692.734375,
+        "id": "closing-title",
+        "lineHeight": "24px",
+        "size": "16px",
+        "width": 375,
+        "x": 0,
+        "y": 7218.53125
+      }
+    ],
+    "width": 390
+  }
+]

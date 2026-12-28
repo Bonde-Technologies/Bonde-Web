@@ -1,0 +1,20 @@
+[
+  {
+    "owner": "desktop",
+    "size": [
+      1440,
+      6605
+    ],
+    "same_pixels_as_retained_reference": true,
+    "retained_reference": "segments/02-header-navigation-hero/reference/landing-desktop-figma.png"
+  },
+  {
+    "owner": "mobile",
+    "size": [
+      390,
+      8283
+    ],
+    "same_pixels_as_retained_reference": true,
+    "retained_reference": "segments/15-consolidated-review/figma-mobile-landing.png"
+  }
+]

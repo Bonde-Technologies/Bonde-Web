@@ -1,0 +1,150 @@
+[
+  {
+    "button": {
+      "background": "rgb(255, 87, 34)",
+      "color": "rgb(255, 255, 255)",
+      "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "height": 52,
+      "lineHeight": "20px",
+      "opacity": "1",
+      "radius": "14px",
+      "size": "14px",
+      "width": 420
+    },
+    "documentWidth": 1425,
+    "formFields": [
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "firstName",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "text",
+        "width": 203
+      },
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "lastName",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "text",
+        "width": 203
+      },
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "email",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "email",
+        "width": 420
+      },
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "phone",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "tel",
+        "width": 420
+      }
+    ],
+    "h1": "Be the First to Experience the Future of AI-Powered Payments",
+    "height": 1100,
+    "mainWebsiteVisible": false,
+    "title": "Bonde — Your money, with an AI that actually gets you.",
+    "url": "https://www.usebonde.com/",
+    "width": 1440
+  },
+  {
+    "button": {
+      "background": "rgb(255, 87, 34)",
+      "color": "rgb(255, 255, 255)",
+      "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "height": 52,
+      "lineHeight": "20px",
+      "opacity": "1",
+      "radius": "14px",
+      "size": "14px",
+      "width": 343
+    },
+    "documentWidth": 375,
+    "formFields": [
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "firstName",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "text",
+        "width": 343
+      },
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "lastName",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "text",
+        "width": 343
+      },
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "email",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "email",
+        "width": 343
+      },
+      {
+        "background": "rgb(20, 13, 11)",
+        "color": "rgb(255, 255, 255)",
+        "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "height": 54,
+        "lineHeight": "20px",
+        "name": "phone",
+        "opacity": "1",
+        "radius": "14px",
+        "size": "14px",
+        "type": "tel",
+        "width": 343
+      }
+    ],
+    "h1": "Be the First to Experience the Future of AI-Powered Payments",
+    "height": 844,
+    "mainWebsiteVisible": false,
+    "title": "Bonde — Your money, with an AI that actually gets you.",
+    "url": "https://www.usebonde.com/",
+    "width": 390
+  }
+]

@@ -1,0 +1,92 @@
+- banner:
+  - link "Bonde home":
+    - /url: /
+    - img "Bonde"
+  - button "Toggle theme":
+  - button "Open menu":
+- main:
+  - text: AI-powered money, finally
+  - heading "Your money, with an AI that actually gets you." [level=1]
+  - paragraph: Bonde brings your spending, saving and sending into one calm place — with an AI that explains your money and keeps you in control.
+  - link "Get started":
+    - /url: /contact
+    - text: Get started
+  - link "See features":
+    - /url: /features
+  - paragraph: Available balance
+  - generic: Wallet
+  - paragraph: ₦248,500.00
+  - list:
+    - generic: Transfer to Ada
+    - generic: Sent
+    - generic: −₦12,000.00
+    - generic: Netflix
+    - generic: Virtual card
+    - generic: −₦4,400.00
+    - generic: Salary
+    - generic: Received
+    - generic: +₦310,000.00
+  - paragraph:
+    - text: Bonde AI
+  - paragraph: You spent 18% less on food this week. Want me to move the difference to savings?
+  - paragraph: Features
+  - heading "Everything your money needs, in one app" [level=2]
+  - paragraph: From everyday spending to savings goals, Bonde gives you the tools — and the intelligence — to stay ahead.
+  - generic: AI money insights
+  - generic: Ask anything about your spending and get clear, plain-language answers — no spreadsheets, no guesswork.
+  - generic: Virtual cards
+  - generic: Spin up secure virtual cards for subscriptions and one-off payments, then freeze them in a tap.
+  - generic: Instant transfers
+  - generic: Send and receive money in seconds, to any bank account, with fees shown up front.
+  - generic: Smart budgets
+  - generic: Budgets that adapt to how you actually spend and nudge you before you overshoot, not after.
+  - generic: Bank-grade security
+  - generic: Biometric login, device approvals and end-to-end encryption keep your money and data locked down.
+  - generic: Real-time alerts
+  - generic: Know the moment money moves. Every transaction is confirmed instantly and explained in context.
+  - paragraph: How it works
+  - heading "Up and running in four simple steps" [level=2]
+  - paragraph: No queues, no paperwork. Open your account and start moving money in minutes.
+  - generic: "1"
+  - heading "Create your account" [level=3]
+  - paragraph: Sign up with your email in under a minute. No paperwork, no branch visits, no waiting.
+  - generic: "2"
+  - heading "Verify your identity" [level=3]
+  - paragraph: A quick, secure check unlocks your account, wallet and virtual card — all provisioned instantly.
+  - generic: "3"
+  - heading "Add money" [level=3]
+  - paragraph: Fund your wallet from your bank or a card. Your balance and deposit details stay in one place.
+  - generic: "4"
+  - heading "Spend and track with AI" [level=3]
+  - paragraph: Pay, send and save as usual while Bonde explains your money and keeps you on budget.
+  - paragraph: Seconds
+  - paragraph: to send money to any bank
+  - paragraph: ₦0
+  - paragraph: hidden fees — every charge is shown up front
+  - paragraph: 24/7
+  - paragraph: AI that answers your money questions
+  - paragraph: 100%
+  - paragraph: of transactions confirmed in real time
+  - heading "Ready to make your money make sense?" [level=2]
+  - paragraph: Create your Bonde account in minutes and let AI take the guesswork out of your money.
+  - link "Get started":
+    - /url: /contact
+    - text: Get started
+- contentinfo:
+  - img "Bonde"
+  - paragraph: Bonde is an AI-powered fintech app that helps you spend, save and move money with confidence — smart insights, virtual cards and instant transfers in one place.
+  - navigation "Legal":
+    - heading "Legal" [level=2]
+    - list:
+      - link "Privacy":
+        - /url: /privacy
+      - link "Terms":
+        - /url: /terms
+      - link "usebonde@gmail.com":
+        - /url: mailto:usebonde@gmail.com
+        - text: usebonde@gmail.com
+  - paragraph: © 2026 BONDE TECHNOLOGIES AND INNOVATIONS LIMITED. All rights reserved.
+  - paragraph: Built in Lagos, for everyone.
+- region "Notifications alt+T"
+- button "Open Next.js Dev Tools":
+- alert

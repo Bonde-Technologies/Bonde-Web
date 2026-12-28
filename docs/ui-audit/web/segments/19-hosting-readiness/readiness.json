@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-28",
+  "source_baseline_commit": "2da535f",
+  "branch": "feat/mobile-figma-ui-remediation",
+  "visuals": "user_approved",
+  "hosting_strategy": "existing_build_time_environment_switch",
+  "separate_main_project_or_origin_required_for_this_merge": false,
+  "new_separate_hosting_tooling": "removed before commit after user clarification",
+  "existing_site_mode_contract": {
+    "default": "waitlist",
+    "main": "landing",
+    "environment_variable": "NEXT_PUBLIC_SITE_MODE",
+    "rebuild_required_to_change_rendered_homepage": true,
+    "live_mode_not_changed": true
+  },
+  "github_preflight": {
+    "repository": "pappycoder/Bonde-Web",
+    "push_permission": true,
+    "remote_main": "1f95676917ce7ddb4ab2cca786e771571a756757",
+    "remote_staging": "20dd4b1",
+    "local_merge_tree_main": "clean",
+    "local_merge_tree_staging": "clean",
+    "VERCEL_AUTO_DEPLOY": "false",
+    "production_secret_names_present": [
+      "BONDE_ENV_JSON",
+      "VERCEL_TOKEN"
+    ],
+    "secret_contents_read": false
+  },
+  "merge_sequence": [
+    "Approved website branch to staging using verified local results under explicit user-authorized Actions exception",
+    "Staging to main using the same verified application tree under the same exception"
+  ],
+  "authoritative_merge_results": "GitHub pull-request merge events and checks linked in the execution section of checklist.md; no deployment inferred from merges",
+  "constraints": [
+    "No form or UI changes",
+    "Keep the live wishlist and existing build-mode separation",
+    "No public origin/project/env changes",
+    "No Vercel denied-read retries or credential workaround",
+    "No signing, workflow dispatch, manual deployment or enabling automatic deployment"
+  ],
+  "deferred_release_checks": [
+    "Vercel hosted settings/access verification: last S17 reads denied; no access correction confirmed",
+    "Controlled wishlist/Contact/email delivery acceptance not executed",
+    "Publishing local route/sitemap boundary fixes to live awaits later deployment authorization",
+    "Mobile signing/store/provider/native acceptance remain deferred"
+  ],
+  "all_previous_product_and_context_source_hashes_unchanged": true,
+  "product_code_changed": false,
+  "deployment": "not_performed",
+  "mobile_signing": "deferred",
+  "opened_staging_pull_request": "https://github.com/pappycoder/Bonde-Web/pull/15",
+  "ci_exception": {
+    "user_instruction": "github actions is suspended for now, so we are bypassing it",
+    "authorized_scope": "Use verified local results for this website staging/main integration only; no deployment or workflow/protection changes.",
+    "github_run": "https://github.com/pappycoder/Bonde-Web/actions/runs/52258517814",
+    "github_status": "Jobs failed before checkout because Actions is unavailable for account billing/spending reasons. No GitHub checks passed.",
+    "local_validation": {
+      "lint": "passed",
+      "typescript": "passed",
+      "website_production_build": "passed",
+      "wishlist_production_build": "passed",
+      "environment_tests": 16,
+      "site_boundary_tests": 13,
+      "read_only_app_link_tests": 21,
+      "total_tests": 50,
+      "application_and_context_hashes_match_approved_source": true,
+      "both_disposable_builds_match_source_and_assets": true
+    },
+    "github_workflow_and_deployment_gates": "unchanged; no status spoofing or protection changes"
+  }
+}

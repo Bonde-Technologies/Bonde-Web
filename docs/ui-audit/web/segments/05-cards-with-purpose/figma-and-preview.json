@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-27",
+  "desktop": {
+    "node": "1514:16442",
+    "width": 1440,
+    "height": 753,
+    "padding": {
+      "top": 104,
+      "bottom": 104,
+      "left": 100,
+      "right": 100
+    },
+    "gap": 48,
+    "heading": {
+      "font": "Geist",
+      "weight": 500,
+      "size": 48,
+      "line_height": "108%",
+      "width": 650,
+      "height": 104
+    }
+  },
+  "mobile": {
+    "node": "1654:56496",
+    "width": 390,
+    "height": 504,
+    "padding": {
+      "top": 64,
+      "bottom": "spacing-7xl",
+      "left": 16,
+      "right": 16
+    },
+    "gap": 32,
+    "heading": {
+      "font": "Geist",
+      "weight": 500,
+      "size": 34,
+      "line_height": "108%",
+      "width": 358,
+      "height": 74
+    },
+    "collection": {
+      "width": 1922,
+      "height": 278.59,
+      "flow": "Horizontal",
+      "gap": 32.74,
+      "scroll_overflow": "Vertical",
+      "interaction": {
+        "trigger": "After delay",
+        "delay_ms": 800,
+        "action": "Scroll to",
+        "animation": "Instant",
+        "target": "not established"
+      }
+    },
+    "offerings_count": 6,
+    "visible_variant_titles": [
+      "Standard Card",
+      "Self-Destruct Card",
+      "Merchant-Locked Card",
+      "Time-Locked Card"
+    ],
+    "fifth_label": "Category-Locked Card exposed in inspector",
+    "sixth_title": "unconfirmed; only spending-limit description exposed"
+  },
+  "reference_provenance": {
+    "desktop": "original export S02 crop y3022..3775",
+    "mobile": "canvas screenshot clip x339,y155,width416,height540 at107% zoom"
+  },
+  "preview": {
+    "directory": "/tmp/bonde-main-header-audit",
+    "mode": "landing",
+    "source_byte_identical": true,
+    "backend": "http://127.0.0.1:1",
+    "env_files_copied": false,
+    "app_changes": false,
+    "deployment": false
+  },
+  "limitations": [
+    "No carousel exists to functionally verify.",
+    "Mobile prototype intent conflicting; no autoplay assumed.",
+    "Full sixth variant title/artwork not certified."
+  ]
+}

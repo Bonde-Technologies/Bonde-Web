@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-28",
+  "desktop": {
+    "node": "1489:15881",
+    "width": 1440,
+    "height": 650,
+    "padding_sides": 50,
+    "inner_frame": {
+      "width": 1325,
+      "height": 500
+    },
+    "text_group": {
+      "width": 647,
+      "height": 395,
+      "gap": 28,
+      "top": 63,
+      "left": 50
+    },
+    "heading": {
+      "font": "Geist",
+      "weight": 500,
+      "size": 62,
+      "line_height": "108%",
+      "width": 647,
+      "height": 268,
+      "color": "#F4F3EF",
+      "alignment": "left",
+      "tracking_inspector": "-200%; suspect"
+    }
+  },
+  "mobile": {
+    "node": "1654:56661",
+    "width": 390,
+    "height": 667,
+    "padding": {
+      "top": 32,
+      "bottom": 32,
+      "left": 8,
+      "right": 8
+    },
+    "heading": {
+      "font": "Geist",
+      "weight": 500,
+      "size": 34,
+      "line_height": "108%",
+      "width": 342,
+      "height": 148,
+      "color": "#FFFFFF",
+      "alignment": "center",
+      "tracking_inspector": "-100%; suspect"
+    }
+  },
+  "copy": {
+    "eyebrow": "MAKE ROOM FOR WHAT’S NEXT.",
+    "heading": "Your finances, in your hand. Your future, on your terms.",
+    "actions": [
+      "Google Play",
+      "App Store"
+    ]
+  },
+  "shared_decisions": [
+    "WEB-003 waitlist target",
+    "WEB-024 acquisition destination",
+    "WEB-026 pre-release store links/treatment"
+  ],
+  "reference_provenance": {
+    "desktop": "Original S02 landing export crop y5601..6251",
+    "mobile": "Canvas clip x339,y69,width416,height711 at107% zoom; no export preset added"
+  },
+  "preview": {
+    "directory": "/tmp/bonde-main-header-audit",
+    "mode": "landing",
+    "source_byte_identical": true,
+    "backend": "http://127.0.0.1:1",
+    "env_files_copied": false,
+    "app_changes": false,
+    "deployment": false
+  }
+}

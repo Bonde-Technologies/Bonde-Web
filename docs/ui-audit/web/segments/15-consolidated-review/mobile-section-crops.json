@@ -1,0 +1,38 @@
+{
+  "source": "figma-mobile-landing.png",
+  "size": [
+    390,
+    8283
+  ],
+  "bounds": {
+    "hero-title": [
+      8,
+      747
+    ],
+    "how-it-works": [
+      747,
+      2002
+    ],
+    "features": [
+      2002,
+      3928.8
+    ],
+    "cards-title": [
+      3928.8,
+      4432.8
+    ],
+    "ai": [
+      4432.8,
+      5820.53
+    ],
+    "faq": [
+      5820.53,
+      6884.53
+    ],
+    "closing-title": [
+      6884.53,
+      7551.53
+    ]
+  },
+  "basis": "Accumulated 8px frame top padding and measured section heights from S02\u2013S08; rounded to source pixels. No fixed-height implementation required."
+}

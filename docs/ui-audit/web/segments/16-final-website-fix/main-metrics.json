@@ -1,0 +1,2402 @@
+[
+  {
+    "arrowsVisible": true,
+    "cards": [
+      {
+        "border": "1px",
+        "height": 359.46875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "18px",
+        "size": "16px",
+        "title": "Standard Card",
+        "width": 362,
+        "x": 100,
+        "y": 3419.109375
+      },
+      {
+        "border": "1px",
+        "height": 359.46875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "18px",
+        "size": "16px",
+        "title": "Self-Destruct Card",
+        "width": 362,
+        "x": 486,
+        "y": 3419.109375
+      },
+      {
+        "border": "1px",
+        "height": 359.46875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "18px",
+        "size": "16px",
+        "title": "Merchant-Locked Card",
+        "width": 362,
+        "x": 872,
+        "y": 3419.109375
+      },
+      {
+        "border": "1px",
+        "height": 359.46875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "18px",
+        "size": "16px",
+        "title": "Time-Locked Card",
+        "width": 362,
+        "x": 1258,
+        "y": 3419.109375
+      },
+      {
+        "border": "1px",
+        "height": 359.46875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "18px",
+        "size": "16px",
+        "title": "Category-Locked Card",
+        "width": 362,
+        "x": 1644,
+        "y": 3419.109375
+      },
+      {
+        "border": "1px",
+        "height": 359.46875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "18px",
+        "size": "16px",
+        "title": "Budget-Locked Card",
+        "width": 362,
+        "x": 2030,
+        "y": 3419.109375
+      }
+    ],
+    "documentHeight": 7033,
+    "documentWidth": 1425,
+    "h1": {
+      "border": "0px",
+      "height": 200,
+      "lineHeight": "100px",
+      "radius": "0px",
+      "size": "72px",
+      "width": 1373,
+      "x": 26,
+      "y": 217.59375
+    },
+    "height": 1100,
+    "images": [
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home, AI assistant and virtual cards app previews",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative time-locked virtual card",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept preview",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative monthly spending limit and remaining balance",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative renewal approval. Decline and Approve are part of the preview image",
+        "loaded": true
+      },
+      {
+        "alt": "Standard card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Self-Destruct card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Merchant-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Time-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Category-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Budget-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept, with some planned features",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home app preview",
+        "loaded": true
+      }
+    ],
+    "lastAiDivider": "1px",
+    "numerals": [
+      {
+        "loaded": true,
+        "opacity": "1"
+      },
+      {
+        "loaded": true,
+        "opacity": "1"
+      },
+      {
+        "loaded": true,
+        "opacity": "1"
+      }
+    ],
+    "offscreen": [],
+    "sections": [
+      {
+        "border": "0px",
+        "height": 1024.859375,
+        "lineHeight": "24px",
+        "radius": "33px",
+        "selector": "hero-title",
+        "size": "16px",
+        "width": 1405,
+        "x": 10,
+        "y": 10
+      },
+      {
+        "border": "0px",
+        "height": 810.625,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "how-it-works",
+        "size": "16px",
+        "width": 1425,
+        "x": 0,
+        "y": 1034.859375
+      },
+      {
+        "border": "0px",
+        "height": 1277.171875,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "features",
+        "size": "16px",
+        "width": 1425,
+        "x": 0,
+        "y": 1845.484375
+      },
+      {
+        "border": "0px",
+        "height": 775.921875,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "cards-title",
+        "size": "16px",
+        "width": 1425,
+        "x": 0,
+        "y": 3122.65625
+      },
+      {
+        "border": "0px",
+        "height": 1300.296875,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "ai",
+        "size": "16px",
+        "width": 1425,
+        "x": 0,
+        "y": 3898.578125
+      },
+      {
+        "border": "0px",
+        "height": 799.5625,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "faq",
+        "size": "16px",
+        "width": 1425,
+        "x": 0,
+        "y": 5198.875
+      },
+      {
+        "border": "0px",
+        "height": 658.609375,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "closing-title",
+        "size": "16px",
+        "width": 1425,
+        "x": 0,
+        "y": 5998.4375
+      }
+    ],
+    "steps": [
+      {
+        "border": "1px",
+        "height": 470,
+        "lineHeight": "24px",
+        "radius": "24px",
+        "size": "16px",
+        "width": 395,
+        "x": 100,
+        "y": 1275.484375
+      },
+      {
+        "border": "1px",
+        "height": 470,
+        "lineHeight": "24px",
+        "radius": "24px",
+        "size": "16px",
+        "width": 395,
+        "x": 515,
+        "y": 1275.484375
+      },
+      {
+        "border": "1px",
+        "height": 470,
+        "lineHeight": "24px",
+        "radius": "24px",
+        "size": "16px",
+        "width": 395,
+        "x": 930,
+        "y": 1275.484375
+      }
+    ],
+    "width": 1440
+  },
+  {
+    "arrowsVisible": true,
+    "cards": [
+      {
+        "border": "1px",
+        "height": 359.46875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "18px",
+        "size": "16px",
+        "title": "Standard Card",
+        "width": 362,
+        "x": 40,
+        "y": 3104.453125
+      },
+      {
+        "border": "1px",
+        "height": 359.46875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "18px",
+        "size": "16px",
+        "title": "Self-Destruct Card",
+        "width": 362,
+        "x": 426,
+        "y": 3104.453125
+      },
+      {
+        "border": "1px",
+        "height": 359.46875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "18px",
+        "size": "16px",
+        "title": "Merchant-Locked Card",
+        "width": 362,
+        "x": 812,
+        "y": 3104.453125
+      },
+      {
+        "border": "1px",
+        "height": 359.46875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "18px",
+        "size": "16px",
+        "title": "Time-Locked Card",
+        "width": 362,
+        "x": 1198,
+        "y": 3104.453125
+      },
+      {
+        "border": "1px",
+        "height": 359.46875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "18px",
+        "size": "16px",
+        "title": "Category-Locked Card",
+        "width": 362,
+        "x": 1584,
+        "y": 3104.453125
+      },
+      {
+        "border": "1px",
+        "height": 359.46875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "18px",
+        "size": "16px",
+        "title": "Budget-Locked Card",
+        "width": 362,
+        "x": 1970,
+        "y": 3104.453125
+      }
+    ],
+    "documentHeight": 6355,
+    "documentWidth": 1009,
+    "h1": {
+      "border": "0px",
+      "height": 155,
+      "lineHeight": "77.5px",
+      "radius": "0px",
+      "size": "62px",
+      "width": 957,
+      "x": 26,
+      "y": 217.59375
+    },
+    "height": 768,
+    "images": [
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home, AI assistant and virtual cards app previews",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative time-locked virtual card",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept preview",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative monthly spending limit and remaining balance",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative renewal approval. Decline and Approve are part of the preview image",
+        "loaded": true
+      },
+      {
+        "alt": "Standard card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Self-Destruct card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Merchant-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Time-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Category-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Budget-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept, with some planned features",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home app preview",
+        "loaded": true
+      }
+    ],
+    "lastAiDivider": "1px",
+    "numerals": [
+      {
+        "loaded": true,
+        "opacity": "1"
+      },
+      {
+        "loaded": true,
+        "opacity": "1"
+      },
+      {
+        "loaded": true,
+        "opacity": "1"
+      }
+    ],
+    "offscreen": [],
+    "sections": [
+      {
+        "border": "0px",
+        "height": 848.609375,
+        "lineHeight": "24px",
+        "radius": "33px",
+        "selector": "hero-title",
+        "size": "16px",
+        "width": 989,
+        "x": 10,
+        "y": 10
+      },
+      {
+        "border": "0px",
+        "height": 770.625,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "how-it-works",
+        "size": "16px",
+        "width": 1009,
+        "x": 0,
+        "y": 858.609375
+      },
+      {
+        "border": "0px",
+        "height": 1202.765625,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "features",
+        "size": "16px",
+        "width": 1009,
+        "x": 0,
+        "y": 1629.234375
+      },
+      {
+        "border": "0px",
+        "height": 727.921875,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "cards-title",
+        "size": "16px",
+        "width": 1009,
+        "x": 0,
+        "y": 2832
+      },
+      {
+        "border": "0px",
+        "height": 1043.03125,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "ai",
+        "size": "16px",
+        "width": 1009,
+        "x": 0,
+        "y": 3559.921875
+      },
+      {
+        "border": "0px",
+        "height": 775.5625,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "faq",
+        "size": "16px",
+        "width": 1009,
+        "x": 0,
+        "y": 4602.953125
+      },
+      {
+        "border": "0px",
+        "height": 600,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "closing-title",
+        "size": "16px",
+        "width": 1009,
+        "x": 0,
+        "y": 5378.515625
+      }
+    ],
+    "steps": [
+      {
+        "border": "1px",
+        "height": 470,
+        "lineHeight": "24px",
+        "radius": "24px",
+        "size": "16px",
+        "width": 296.328125,
+        "x": 40,
+        "y": 1079.234375
+      },
+      {
+        "border": "1px",
+        "height": 470,
+        "lineHeight": "24px",
+        "radius": "24px",
+        "size": "16px",
+        "width": 296.328125,
+        "x": 356.328125,
+        "y": 1079.234375
+      },
+      {
+        "border": "1px",
+        "height": 470,
+        "lineHeight": "24px",
+        "radius": "24px",
+        "size": "16px",
+        "width": 296.34375,
+        "x": 672.65625,
+        "y": 1079.234375
+      }
+    ],
+    "width": 1024
+  },
+  {
+    "arrowsVisible": true,
+    "cards": [
+      {
+        "border": "1px",
+        "height": 359.46875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "18px",
+        "size": "16px",
+        "title": "Standard Card",
+        "width": 362,
+        "x": 40,
+        "y": 4521.703125
+      },
+      {
+        "border": "1px",
+        "height": 359.46875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "18px",
+        "size": "16px",
+        "title": "Self-Destruct Card",
+        "width": 362,
+        "x": 426,
+        "y": 4521.703125
+      },
+      {
+        "border": "1px",
+        "height": 359.46875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "18px",
+        "size": "16px",
+        "title": "Merchant-Locked Card",
+        "width": 362,
+        "x": 812,
+        "y": 4521.703125
+      },
+      {
+        "border": "1px",
+        "height": 359.46875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "18px",
+        "size": "16px",
+        "title": "Time-Locked Card",
+        "width": 362,
+        "x": 1198,
+        "y": 4521.703125
+      },
+      {
+        "border": "1px",
+        "height": 359.46875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "18px",
+        "size": "16px",
+        "title": "Category-Locked Card",
+        "width": 362,
+        "x": 1584,
+        "y": 4521.703125
+      },
+      {
+        "border": "1px",
+        "height": 359.46875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "18px",
+        "size": "16px",
+        "title": "Budget-Locked Card",
+        "width": 362,
+        "x": 1970,
+        "y": 4521.703125
+      }
+    ],
+    "documentHeight": 8778,
+    "documentWidth": 753,
+    "h1": {
+      "border": "0px",
+      "height": 155,
+      "lineHeight": "77.5px",
+      "radius": "0px",
+      "size": "62px",
+      "width": 701,
+      "x": 26,
+      "y": 217.59375
+    },
+    "height": 1024,
+    "images": [
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home, AI assistant and virtual cards app previews",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative time-locked virtual card",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept preview",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative monthly spending limit and remaining balance",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative renewal approval. Decline and Approve are part of the preview image",
+        "loaded": true
+      },
+      {
+        "alt": "Standard card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Self-Destruct card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Merchant-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Time-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Category-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Budget-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept, with some planned features",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home app preview",
+        "loaded": true
+      }
+    ],
+    "lastAiDivider": "1px",
+    "numerals": [
+      {
+        "loaded": true,
+        "opacity": "1"
+      },
+      {
+        "loaded": true,
+        "opacity": "1"
+      },
+      {
+        "loaded": true,
+        "opacity": "1"
+      }
+    ],
+    "offscreen": [],
+    "sections": [
+      {
+        "border": "0px",
+        "height": 795.84375,
+        "lineHeight": "24px",
+        "radius": "33px",
+        "selector": "hero-title",
+        "size": "16px",
+        "width": 733,
+        "x": 10,
+        "y": 10
+      },
+      {
+        "border": "0px",
+        "height": 1355.015625,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "how-it-works",
+        "size": "16px",
+        "width": 753,
+        "x": 0,
+        "y": 805.84375
+      },
+      {
+        "border": "0px",
+        "height": 2088.390625,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "features",
+        "size": "16px",
+        "width": 753,
+        "x": 0,
+        "y": 2160.859375
+      },
+      {
+        "border": "0px",
+        "height": 727.921875,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "cards-title",
+        "size": "16px",
+        "width": 753,
+        "x": 0,
+        "y": 4249.25
+      },
+      {
+        "border": "0px",
+        "height": 1731.109375,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "ai",
+        "size": "16px",
+        "width": 753,
+        "x": 0,
+        "y": 4977.171875
+      },
+      {
+        "border": "0px",
+        "height": 833.125,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "faq",
+        "size": "16px",
+        "width": 753,
+        "x": 0,
+        "y": 6708.28125
+      },
+      {
+        "border": "0px",
+        "height": 841.59375,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "closing-title",
+        "size": "16px",
+        "width": 753,
+        "x": 0,
+        "y": 7541.40625
+      }
+    ],
+    "steps": [
+      {
+        "border": "1px",
+        "height": 303.578125,
+        "lineHeight": "24px",
+        "radius": "24px",
+        "size": "16px",
+        "width": 673,
+        "x": 40,
+        "y": 1130.125
+      },
+      {
+        "border": "1px",
+        "height": 303.578125,
+        "lineHeight": "24px",
+        "radius": "24px",
+        "size": "16px",
+        "width": 673,
+        "x": 40,
+        "y": 1453.703125
+      },
+      {
+        "border": "1px",
+        "height": 303.578125,
+        "lineHeight": "24px",
+        "radius": "24px",
+        "size": "16px",
+        "width": 673,
+        "x": 40,
+        "y": 1777.28125
+      }
+    ],
+    "width": 768
+  },
+  {
+    "arrowsVisible": false,
+    "cards": [
+      {
+        "border": "1px",
+        "height": 311.578125,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "14px",
+        "size": "16px",
+        "title": "Standard Card",
+        "width": 294,
+        "x": 16,
+        "y": 4336.09375
+      },
+      {
+        "border": "1px",
+        "height": 311.578125,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "14px",
+        "size": "16px",
+        "title": "Self-Destruct Card",
+        "width": 294,
+        "x": 342.734375,
+        "y": 4336.09375
+      },
+      {
+        "border": "1px",
+        "height": 311.578125,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "14px",
+        "size": "16px",
+        "title": "Merchant-Locked Card",
+        "width": 294,
+        "x": 669.46875,
+        "y": 4336.09375
+      },
+      {
+        "border": "1px",
+        "height": 311.578125,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "14px",
+        "size": "16px",
+        "title": "Time-Locked Card",
+        "width": 294,
+        "x": 996.203125,
+        "y": 4336.09375
+      },
+      {
+        "border": "1px",
+        "height": 311.578125,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "14px",
+        "size": "16px",
+        "title": "Category-Locked Card",
+        "width": 294,
+        "x": 1322.9375,
+        "y": 4336.09375
+      },
+      {
+        "border": "1px",
+        "height": 311.578125,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "14px",
+        "size": "16px",
+        "title": "Budget-Locked Card",
+        "width": 294,
+        "x": 1649.671875,
+        "y": 4336.09375
+      }
+    ],
+    "documentHeight": 8682,
+    "documentWidth": 375,
+    "h1": {
+      "border": "0px",
+      "height": 138.5625,
+      "lineHeight": "46.2px",
+      "radius": "0px",
+      "size": "42px",
+      "width": 350,
+      "x": 12.5,
+      "y": 136
+    },
+    "height": 844,
+    "images": [
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home, AI assistant and virtual cards app previews",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative time-locked virtual card",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept preview",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative monthly spending limit and remaining balance",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative renewal approval. Decline and Approve are part of the preview image",
+        "loaded": true
+      },
+      {
+        "alt": "Standard card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Self-Destruct card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Merchant-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Time-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Category-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Budget-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept, with some planned features",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home app preview",
+        "loaded": true
+      }
+    ],
+    "lastAiDivider": "1px",
+    "numerals": [
+      {
+        "loaded": true,
+        "opacity": "1"
+      },
+      {
+        "loaded": true,
+        "opacity": "1"
+      },
+      {
+        "loaded": true,
+        "opacity": "1"
+      }
+    ],
+    "offscreen": [],
+    "sections": [
+      {
+        "border": "0px",
+        "height": 740.5625,
+        "lineHeight": "24px",
+        "radius": "16px",
+        "selector": "hero-title",
+        "size": "16px",
+        "width": 365,
+        "x": 5,
+        "y": 8
+      },
+      {
+        "border": "0px",
+        "height": 1333.03125,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "how-it-works",
+        "size": "16px",
+        "width": 375,
+        "x": 0,
+        "y": 748.5625
+      },
+      {
+        "border": "0px",
+        "height": 2051.0625,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "features",
+        "size": "16px",
+        "width": 375,
+        "x": 0,
+        "y": 2081.59375
+      },
+      {
+        "border": "0px",
+        "height": 563.015625,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "cards-title",
+        "size": "16px",
+        "width": 375,
+        "x": 0,
+        "y": 4132.65625
+      },
+      {
+        "border": "0px",
+        "height": 1506.890625,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "ai",
+        "size": "16px",
+        "width": 375,
+        "x": 0,
+        "y": 4695.671875
+      },
+      {
+        "border": "0px",
+        "height": 1015.96875,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "faq",
+        "size": "16px",
+        "width": 375,
+        "x": 0,
+        "y": 6202.5625
+      },
+      {
+        "border": "0px",
+        "height": 692.734375,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "closing-title",
+        "size": "16px",
+        "width": 375,
+        "x": 0,
+        "y": 7218.53125
+      }
+    ],
+    "steps": [
+      {
+        "border": "1px",
+        "height": 338.4375,
+        "lineHeight": "24px",
+        "radius": "24px",
+        "size": "16px",
+        "width": 343,
+        "x": 16,
+        "y": 1002.28125
+      },
+      {
+        "border": "1px",
+        "height": 338.4375,
+        "lineHeight": "24px",
+        "radius": "24px",
+        "size": "16px",
+        "width": 343,
+        "x": 16,
+        "y": 1356.71875
+      },
+      {
+        "border": "1px",
+        "height": 338.4375,
+        "lineHeight": "24px",
+        "radius": "24px",
+        "size": "16px",
+        "width": 343,
+        "x": 16,
+        "y": 1711.15625
+      }
+    ],
+    "width": 390
+  },
+  {
+    "arrowsVisible": false,
+    "cards": [
+      {
+        "border": "1px",
+        "height": 280.796875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "14px",
+        "size": "16px",
+        "title": "Standard Card",
+        "width": 240.234375,
+        "x": 16,
+        "y": 4528.703125
+      },
+      {
+        "border": "1px",
+        "height": 280.796875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "14px",
+        "size": "16px",
+        "title": "Self-Destruct Card",
+        "width": 240.234375,
+        "x": 288.96875,
+        "y": 4528.703125
+      },
+      {
+        "border": "1px",
+        "height": 280.796875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "14px",
+        "size": "16px",
+        "title": "Merchant-Locked Card",
+        "width": 240.234375,
+        "x": 561.9375,
+        "y": 4528.703125
+      },
+      {
+        "border": "1px",
+        "height": 280.796875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "14px",
+        "size": "16px",
+        "title": "Time-Locked Card",
+        "width": 240.234375,
+        "x": 834.90625,
+        "y": 4528.703125
+      },
+      {
+        "border": "1px",
+        "height": 280.796875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "14px",
+        "size": "16px",
+        "title": "Category-Locked Card",
+        "width": 240.234375,
+        "x": 1107.875,
+        "y": 4528.703125
+      },
+      {
+        "border": "1px",
+        "height": 280.796875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "14px",
+        "size": "16px",
+        "title": "Budget-Locked Card",
+        "width": 240.234375,
+        "x": 1380.84375,
+        "y": 4528.703125
+      }
+    ],
+    "documentHeight": 8859,
+    "documentWidth": 305,
+    "h1": {
+      "border": "0px",
+      "height": 118.78125,
+      "lineHeight": "39.6px",
+      "radius": "0px",
+      "size": "36px",
+      "width": 295,
+      "x": 5,
+      "y": 136
+    },
+    "height": 568,
+    "images": [
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home, AI assistant and virtual cards app previews",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative time-locked virtual card",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept preview",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative monthly spending limit and remaining balance",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative renewal approval. Decline and Approve are part of the preview image",
+        "loaded": true
+      },
+      {
+        "alt": "Standard card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Self-Destruct card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Merchant-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Time-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Category-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Budget-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept, with some planned features",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home app preview",
+        "loaded": true
+      }
+    ],
+    "lastAiDivider": "1px",
+    "numerals": [
+      {
+        "loaded": true,
+        "opacity": "1"
+      },
+      {
+        "loaded": true,
+        "opacity": "1"
+      },
+      {
+        "loaded": true,
+        "opacity": "1"
+      }
+    ],
+    "offscreen": [],
+    "sections": [
+      {
+        "border": "0px",
+        "height": 693.71875,
+        "lineHeight": "24px",
+        "radius": "16px",
+        "selector": "hero-title",
+        "size": "16px",
+        "width": 295,
+        "x": 5,
+        "y": 8
+      },
+      {
+        "border": "0px",
+        "height": 1427.78125,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "how-it-works",
+        "size": "16px",
+        "width": 305,
+        "x": 0,
+        "y": 701.71875
+      },
+      {
+        "border": "0px",
+        "height": 2159.046875,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "features",
+        "size": "16px",
+        "width": 305,
+        "x": 0,
+        "y": 2129.5
+      },
+      {
+        "border": "0px",
+        "height": 568.953125,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "cards-title",
+        "size": "16px",
+        "width": 305,
+        "x": 0,
+        "y": 4288.546875
+      },
+      {
+        "border": "0px",
+        "height": 1475.234375,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "ai",
+        "size": "16px",
+        "width": 305,
+        "x": 0,
+        "y": 4857.5
+      },
+      {
+        "border": "0px",
+        "height": 1070.53125,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "faq",
+        "size": "16px",
+        "width": 305,
+        "x": 0,
+        "y": 6332.734375
+      },
+      {
+        "border": "0px",
+        "height": 684.875,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "closing-title",
+        "size": "16px",
+        "width": 305,
+        "x": 0,
+        "y": 7403.265625
+      }
+    ],
+    "steps": [
+      {
+        "border": "1px",
+        "height": 350.78125,
+        "lineHeight": "24px",
+        "radius": "24px",
+        "size": "16px",
+        "width": 273,
+        "x": 16,
+        "y": 1013.15625
+      },
+      {
+        "border": "1px",
+        "height": 350.78125,
+        "lineHeight": "24px",
+        "radius": "24px",
+        "size": "16px",
+        "width": 273,
+        "x": 16,
+        "y": 1379.9375
+      },
+      {
+        "border": "1px",
+        "height": 350.78125,
+        "lineHeight": "24px",
+        "radius": "24px",
+        "size": "16px",
+        "width": 273,
+        "x": 16,
+        "y": 1746.71875
+      }
+    ],
+    "width": 320
+  },
+  {
+    "arrowsVisible": false,
+    "cards": [
+      {
+        "border": "1px",
+        "height": 311.578125,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "14px",
+        "size": "16px",
+        "title": "Standard Card",
+        "width": 294,
+        "x": 16,
+        "y": 4077.921875
+      },
+      {
+        "border": "1px",
+        "height": 311.578125,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "14px",
+        "size": "16px",
+        "title": "Self-Destruct Card",
+        "width": 294,
+        "x": 342.734375,
+        "y": 4077.921875
+      },
+      {
+        "border": "1px",
+        "height": 311.578125,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "14px",
+        "size": "16px",
+        "title": "Merchant-Locked Card",
+        "width": 294,
+        "x": 669.46875,
+        "y": 4077.921875
+      },
+      {
+        "border": "1px",
+        "height": 311.578125,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "14px",
+        "size": "16px",
+        "title": "Time-Locked Card",
+        "width": 294,
+        "x": 996.203125,
+        "y": 4077.921875
+      },
+      {
+        "border": "1px",
+        "height": 311.578125,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "14px",
+        "size": "16px",
+        "title": "Category-Locked Card",
+        "width": 294,
+        "x": 1322.9375,
+        "y": 4077.921875
+      },
+      {
+        "border": "1px",
+        "height": 311.578125,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "14px",
+        "size": "16px",
+        "title": "Budget-Locked Card",
+        "width": 294,
+        "x": 1649.671875,
+        "y": 4077.921875
+      }
+    ],
+    "documentHeight": 8222,
+    "documentWidth": 705,
+    "h1": {
+      "border": "0px",
+      "height": 138.5625,
+      "lineHeight": "46.2px",
+      "radius": "0px",
+      "size": "42px",
+      "width": 350,
+      "x": 177.5,
+      "y": 136
+    },
+    "height": 550,
+    "images": [
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home, AI assistant and virtual cards app previews",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative time-locked virtual card",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept preview",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative monthly spending limit and remaining balance",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative renewal approval. Decline and Approve are part of the preview image",
+        "loaded": true
+      },
+      {
+        "alt": "Standard card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Self-Destruct card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Merchant-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Time-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Category-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Budget-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept, with some planned features",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home app preview",
+        "loaded": true
+      }
+    ],
+    "lastAiDivider": "1px",
+    "numerals": [
+      {
+        "loaded": true,
+        "opacity": "1"
+      },
+      {
+        "loaded": true,
+        "opacity": "1"
+      },
+      {
+        "loaded": true,
+        "opacity": "1"
+      }
+    ],
+    "offscreen": [],
+    "sections": [
+      {
+        "border": "0px",
+        "height": 706.25,
+        "lineHeight": "24px",
+        "radius": "16px",
+        "selector": "hero-title",
+        "size": "16px",
+        "width": 695,
+        "x": 5,
+        "y": 8
+      },
+      {
+        "border": "0px",
+        "height": 1117.875,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "how-it-works",
+        "size": "16px",
+        "width": 705,
+        "x": 0,
+        "y": 714.25
+      },
+      {
+        "border": "0px",
+        "height": 2042.359375,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "features",
+        "size": "16px",
+        "width": 705,
+        "x": 0,
+        "y": 1832.125
+      },
+      {
+        "border": "0px",
+        "height": 563.015625,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "cards-title",
+        "size": "16px",
+        "width": 705,
+        "x": 0,
+        "y": 3874.484375
+      },
+      {
+        "border": "0px",
+        "height": 1422.90625,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "ai",
+        "size": "16px",
+        "width": 705,
+        "x": 0,
+        "y": 4437.5
+      },
+      {
+        "border": "0px",
+        "height": 962.78125,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "faq",
+        "size": "16px",
+        "width": 705,
+        "x": 0,
+        "y": 5860.40625
+      },
+      {
+        "border": "0px",
+        "height": 644.8125,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "closing-title",
+        "size": "16px",
+        "width": 705,
+        "x": 0,
+        "y": 6823.1875
+      }
+    ],
+    "steps": [
+      {
+        "border": "1px",
+        "height": 259.71875,
+        "lineHeight": "24px",
+        "radius": "24px",
+        "size": "16px",
+        "width": 673,
+        "x": 16,
+        "y": 946.96875
+      },
+      {
+        "border": "1px",
+        "height": 280.71875,
+        "lineHeight": "24px",
+        "radius": "24px",
+        "size": "16px",
+        "width": 673,
+        "x": 16,
+        "y": 1222.6875
+      },
+      {
+        "border": "1px",
+        "height": 280.71875,
+        "lineHeight": "24px",
+        "radius": "24px",
+        "size": "16px",
+        "width": 673,
+        "x": 16,
+        "y": 1519.40625
+      }
+    ],
+    "width": 720
+  },
+  {
+    "arrowsVisible": false,
+    "cards": [
+      {
+        "border": "1px",
+        "height": 280.796875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "14px",
+        "size": "16px",
+        "title": "Standard Card",
+        "width": 240.234375,
+        "x": 16,
+        "y": 4528.703125
+      },
+      {
+        "border": "1px",
+        "height": 280.796875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "14px",
+        "size": "16px",
+        "title": "Self-Destruct Card",
+        "width": 240.234375,
+        "x": 288.96875,
+        "y": 4528.703125
+      },
+      {
+        "border": "1px",
+        "height": 280.796875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "14px",
+        "size": "16px",
+        "title": "Merchant-Locked Card",
+        "width": 240.234375,
+        "x": 561.9375,
+        "y": 4528.703125
+      },
+      {
+        "border": "1px",
+        "height": 280.796875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "14px",
+        "size": "16px",
+        "title": "Time-Locked Card",
+        "width": 240.234375,
+        "x": 834.90625,
+        "y": 4528.703125
+      },
+      {
+        "border": "1px",
+        "height": 280.796875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "14px",
+        "size": "16px",
+        "title": "Category-Locked Card",
+        "width": 240.234375,
+        "x": 1107.875,
+        "y": 4528.703125
+      },
+      {
+        "border": "1px",
+        "height": 280.796875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "14px",
+        "size": "16px",
+        "title": "Budget-Locked Card",
+        "width": 240.234375,
+        "x": 1380.84375,
+        "y": 4528.703125
+      }
+    ],
+    "documentHeight": 8859,
+    "documentWidth": 305,
+    "h1": {
+      "border": "0px",
+      "height": 118.78125,
+      "lineHeight": "39.6px",
+      "radius": "0px",
+      "size": "36px",
+      "width": 295,
+      "x": 5,
+      "y": 136
+    },
+    "height": 280,
+    "images": [
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home, AI assistant and virtual cards app previews",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative time-locked virtual card",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept preview",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative monthly spending limit and remaining balance",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative renewal approval. Decline and Approve are part of the preview image",
+        "loaded": true
+      },
+      {
+        "alt": "Standard card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Self-Destruct card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Merchant-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Time-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Category-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Budget-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept, with some planned features",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home app preview",
+        "loaded": true
+      }
+    ],
+    "lastAiDivider": "1px",
+    "numerals": [
+      {
+        "loaded": true,
+        "opacity": "1"
+      },
+      {
+        "loaded": true,
+        "opacity": "1"
+      },
+      {
+        "loaded": true,
+        "opacity": "1"
+      }
+    ],
+    "offscreen": [],
+    "sections": [
+      {
+        "border": "0px",
+        "height": 693.71875,
+        "lineHeight": "24px",
+        "radius": "16px",
+        "selector": "hero-title",
+        "size": "16px",
+        "width": 295,
+        "x": 5,
+        "y": 8
+      },
+      {
+        "border": "0px",
+        "height": 1427.78125,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "how-it-works",
+        "size": "16px",
+        "width": 305,
+        "x": 0,
+        "y": 701.71875
+      },
+      {
+        "border": "0px",
+        "height": 2159.046875,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "features",
+        "size": "16px",
+        "width": 305,
+        "x": 0,
+        "y": 2129.5
+      },
+      {
+        "border": "0px",
+        "height": 568.953125,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "cards-title",
+        "size": "16px",
+        "width": 305,
+        "x": 0,
+        "y": 4288.546875
+      },
+      {
+        "border": "0px",
+        "height": 1475.234375,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "ai",
+        "size": "16px",
+        "width": 305,
+        "x": 0,
+        "y": 4857.5
+      },
+      {
+        "border": "0px",
+        "height": 1070.53125,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "faq",
+        "size": "16px",
+        "width": 305,
+        "x": 0,
+        "y": 6332.734375
+      },
+      {
+        "border": "0px",
+        "height": 684.875,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "closing-title",
+        "size": "16px",
+        "width": 305,
+        "x": 0,
+        "y": 7403.265625
+      }
+    ],
+    "steps": [
+      {
+        "border": "1px",
+        "height": 350.78125,
+        "lineHeight": "24px",
+        "radius": "24px",
+        "size": "16px",
+        "width": 273,
+        "x": 16,
+        "y": 1013.15625
+      },
+      {
+        "border": "1px",
+        "height": 350.78125,
+        "lineHeight": "24px",
+        "radius": "24px",
+        "size": "16px",
+        "width": 273,
+        "x": 16,
+        "y": 1379.9375
+      },
+      {
+        "border": "1px",
+        "height": 350.78125,
+        "lineHeight": "24px",
+        "radius": "24px",
+        "size": "16px",
+        "width": 273,
+        "x": 16,
+        "y": 1746.71875
+      }
+    ],
+    "width": 320
+  },
+  {
+    "arrowsVisible": true,
+    "cards": [
+      {
+        "border": "1px",
+        "height": 359.46875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "18px",
+        "size": "16px",
+        "title": "Standard Card",
+        "width": 362,
+        "x": 40,
+        "y": 4428.828125
+      },
+      {
+        "border": "1px",
+        "height": 359.46875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "18px",
+        "size": "16px",
+        "title": "Self-Destruct Card",
+        "width": 362,
+        "x": 426,
+        "y": 4428.828125
+      },
+      {
+        "border": "1px",
+        "height": 359.46875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "18px",
+        "size": "16px",
+        "title": "Merchant-Locked Card",
+        "width": 362,
+        "x": 812,
+        "y": 4428.828125
+      },
+      {
+        "border": "1px",
+        "height": 359.46875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "18px",
+        "size": "16px",
+        "title": "Time-Locked Card",
+        "width": 362,
+        "x": 1198,
+        "y": 4428.828125
+      },
+      {
+        "border": "1px",
+        "height": 359.46875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "18px",
+        "size": "16px",
+        "title": "Category-Locked Card",
+        "width": 362,
+        "x": 1584,
+        "y": 4428.828125
+      },
+      {
+        "border": "1px",
+        "height": 359.46875,
+        "imageLoaded": true,
+        "lineHeight": "24px",
+        "radius": "18px",
+        "size": "16px",
+        "title": "Budget-Locked Card",
+        "width": 362,
+        "x": 1970,
+        "y": 4428.828125
+      }
+    ],
+    "documentHeight": 8673,
+    "documentWidth": 829,
+    "h1": {
+      "border": "0px",
+      "height": 155,
+      "lineHeight": "77.5px",
+      "radius": "0px",
+      "size": "62px",
+      "width": 777,
+      "x": 26,
+      "y": 217.59375
+    },
+    "height": 390,
+    "images": [
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home, AI assistant and virtual cards app previews",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative time-locked virtual card",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept preview",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative monthly spending limit and remaining balance",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative renewal approval. Decline and Approve are part of the preview image",
+        "loaded": true
+      },
+      {
+        "alt": "Standard card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Self-Destruct card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Merchant-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Time-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Category-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Budget-Locked card illustration",
+        "loaded": true
+      },
+      {
+        "alt": "Illustrative Bonde AI concept, with some planned features",
+        "loaded": true
+      },
+      {
+        "alt": "Google Play",
+        "loaded": true
+      },
+      {
+        "alt": "App Store",
+        "loaded": true
+      },
+      {
+        "alt": "Bonde Home app preview",
+        "loaded": true
+      }
+    ],
+    "lastAiDivider": "1px",
+    "numerals": [
+      {
+        "loaded": true,
+        "opacity": "1"
+      },
+      {
+        "loaded": true,
+        "opacity": "1"
+      },
+      {
+        "loaded": true,
+        "opacity": "1"
+      }
+    ],
+    "offscreen": [],
+    "sections": [
+      {
+        "border": "0px",
+        "height": 791.8125,
+        "lineHeight": "24px",
+        "radius": "33px",
+        "selector": "hero-title",
+        "size": "16px",
+        "width": 809,
+        "x": 10,
+        "y": 10
+      },
+      {
+        "border": "0px",
+        "height": 1260,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "how-it-works",
+        "size": "16px",
+        "width": 829,
+        "x": 0,
+        "y": 801.8125
+      },
+      {
+        "border": "0px",
+        "height": 2094.5625,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "features",
+        "size": "16px",
+        "width": 829,
+        "x": 0,
+        "y": 2061.8125
+      },
+      {
+        "border": "0px",
+        "height": 727.921875,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "cards-title",
+        "size": "16px",
+        "width": 829,
+        "x": 0,
+        "y": 4156.375
+      },
+      {
+        "border": "0px",
+        "height": 1731.109375,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "ai",
+        "size": "16px",
+        "width": 829,
+        "x": 0,
+        "y": 4884.296875
+      },
+      {
+        "border": "0px",
+        "height": 799.5625,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "faq",
+        "size": "16px",
+        "width": 829,
+        "x": 0,
+        "y": 6615.40625
+      },
+      {
+        "border": "0px",
+        "height": 881.75,
+        "lineHeight": "24px",
+        "radius": "0px",
+        "selector": "closing-title",
+        "size": "16px",
+        "width": 829,
+        "x": 0,
+        "y": 7414.96875
+      }
+    ],
+    "steps": [
+      {
+        "border": "1px",
+        "height": 281.984375,
+        "lineHeight": "24px",
+        "radius": "24px",
+        "size": "16px",
+        "width": 749,
+        "x": 40,
+        "y": 1074.265625
+      },
+      {
+        "border": "1px",
+        "height": 281.984375,
+        "lineHeight": "24px",
+        "radius": "24px",
+        "size": "16px",
+        "width": 749,
+        "x": 40,
+        "y": 1376.25
+      },
+      {
+        "border": "1px",
+        "height": 303.578125,
+        "lineHeight": "24px",
+        "radius": "24px",
+        "size": "16px",
+        "width": 749,
+        "x": 40,
+        "y": 1678.234375
+      }
+    ],
+    "width": 844
+  }
+]

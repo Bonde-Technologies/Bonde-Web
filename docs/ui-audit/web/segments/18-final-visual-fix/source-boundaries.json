@@ -1,0 +1,22 @@
+{
+  "baseline_commit": "370c894",
+  "only_product_changes": [
+    "public/design/hero-background-desktop.png",
+    "src/components/marketing/figma-sections.tsx",
+    "src/styles/website-finish.css"
+  ],
+  "all_other_previous_source_and_context_hashes_equal": true,
+  "form_and_shared_input_unchanged": true,
+  "mobile_unchanged": true,
+  "preview_checks": [
+    {
+      "preview": "/tmp/bonde-gap-website",
+      "source_and_assets_identical": true
+    },
+    {
+      "preview": "/tmp/bonde-gap-wishlist",
+      "source_and_assets_identical": true
+    }
+  ],
+  "no_remote_mutations": true
+}

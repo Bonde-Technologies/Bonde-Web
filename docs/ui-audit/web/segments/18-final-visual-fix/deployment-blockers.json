@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-28",
+  "mode": "read_only_no_release",
+  "local_web_production_manifest": "validated",
+  "local_backend_production_manifest": "validated",
+  "local_configuration": {
+    "wishlist_origin": "https://www.usebonde.com",
+    "api_origin": "https://api.usebonde.com",
+    "mode": "waitlist",
+    "support_destination_present": true,
+    "app_store_and_play_store": "empty_intentionally_coming_soon",
+    "main_origin": "not_separately_configured",
+    "hosting": "one linked wishlist project; two local builds do not establish two hosted sites"
+  },
+  "github": {
+    "VERCEL_AUTO_DEPLOY": "false",
+    "production_variable_names_present": [
+      "VERCEL_ORG_ID",
+      "VERCEL_PROJECT_ID"
+    ],
+    "production_secret_names_present": [
+      "BONDE_ENV_JSON",
+      "VERCEL_TOKEN"
+    ],
+    "secret_values_read": false,
+    "contents_or_validity_proven": false
+  },
+  "hosted_reads": {
+    "project_inspect": "forbidden",
+    "production_env_list": "forbidden",
+    "scoped_project_retry": "forbidden",
+    "provider_message": "Not authorized",
+    "reason": "Current CLI identity cannot inspect the configured project. No further retries or alternate credentials used. This is a provider authorization denial, not an automatic approval-review rejection.",
+    "hosted_environment_and_domain_assignments": "unverified",
+    "ci_token_status": "unknown; CLI denial does not establish CI-token failure"
+  },
+  "blockers": [
+    {
+      "id": "RELEASE-01",
+      "status": "decision_and_configuration_needed",
+      "title": "Separate main-site target and origin",
+      "detail": "Keep www.usebonde.com as wishlist. Confirm a separate main site project/hosting target and public origin; configure its landing mode, canonical/sitemap base and wishlist destination. Current local public URL and API are already set for the wishlist."
+    },
+    {
+      "id": "RELEASE-02",
+      "status": "access_blocked",
+      "title": "Hosted environment/domain verification",
+      "detail": "An authorized project owner must provide read access or verify hosted settings. Current CLI reads are forbidden; secret-name presence and local validation do not certify hosted values or domains."
+    },
+    {
+      "id": "RELEASE-03",
+      "status": "locally_fixed_not_released",
+      "title": "Live wishlist route/SEO separation",
+      "detail": "Live root remains wishlist, but /features serves legacy marketing and sitemap lists main routes. Local guards and mode-aware sitemap fixes are present and tested; eventually release only the wishlist artifact to its existing target, independently from main."
+    },
+    {
+      "id": "RELEASE-04",
+      "status": "delivery_acceptance_deferred",
+      "title": "Wishlist and Contact delivery",
+      "detail": "Direct API and same-origin rewrite health both200 with database/Redis healthy. Valid signup, duplicate/error and confirmation/team/contact delivery were not exercised. Backend email is best-effort, so response success alone is insufficient. A controlled account and delivery acceptance remain needed; no live form/email sent."
+    },
+    {
+      "id": "RELEASE-05",
+      "status": "awaiting_user_visual_acceptance_and_separate_release_authorization",
+      "title": "Strict visual acceptance and deliberate publication",
+      "detail": "The three residual UI findings are resolved locally in S18. Review the final before/after and Figma images; publication still requires a separate deliberate authorization. No release performed."
+    }
+  ],
+  "deferred_excluded_from_current_prerelease_web_blockers": [
+    "Android/iOS signing and verified native associations",
+    "Store listing destinations while Coming soon remains visible",
+    "Native/provider acceptance and physical-device/preference validation"
+  ],
+  "remote_mutations": false,
+  "signing": "deferred",
+  "deployment": "deferred",
+  "review_source": "../17-final-visual-release-review/deployment-blockers.json",
+  "current_ui_segment": "S18"
+}
