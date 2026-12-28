@@ -17,11 +17,11 @@ assert not subprocess.check_output(['git', '-C', '../Bonde-Mobile', 'status', '-
 audit = json.loads((HERE / 'audit.json').read_text())
 assert len(audit['findings']) == 63
 assert [x['id'] for x in audit['findings']] == [f'WEB-{i:03}' for i in range(1, 64)]
-assert not any(x['status'] == 'open' for x in audit['findings'])
+assert {x['id'] for x in audit['findings'] if x['status'] == 'open'} == {'WEB-021','WEB-035','WEB-045'}
 assert {x['id'] for x in audit['findings'] if x['status'] == 'approved_exception'} == {'WEB-007', 'WEB-008', 'WEB-009', 'WEB-013'}
 checklist = (HERE / 'checklist.md').read_text()
-assert len(re.findall(r'^- \[ \] \*\*WEB-', checklist, re.M)) == 0
-assert len(re.findall(r'^- \[x\] \*\*WEB-', checklist, re.M)) == 63
+assert len(re.findall(r'^- \[ \] \*\*WEB-', checklist, re.M)) == 3
+assert len(re.findall(r'^- \[x\] \*\*WEB-', checklist, re.M)) == 60
 for f in audit['findings']:
     checked = 'x' if f['status'] in ['approved_exception','resolved_locally'] else ' '
     assert f"- [{checked}] **{f['id']} — {f['title']}**" in checklist
@@ -113,7 +113,7 @@ assert ui['menu'] == {'expanded':'false','focus':'Open menu'}
 assert ui['carouselEnd']['endDisabled'] and ui['carouselEnd']['lastRight'] <= ui['carouselEnd']['trackRight']
 assert ui['faqKeyboard'] and ui['sectionNavigation'] == {'hash':'#features','menuOpen':False,'target':True}
 assert {x['id'] for x in audit['findings'] if x['status'] == 'resolved_locally'} == {
-    f'WEB-{n:03}' for n in range(1,64) if n not in [7,8,9,13]
+    f'WEB-{n:03}' for n in range(1,64) if n not in [7,8,9,13,21,35,45]
 }
 s14 = HERE / 'segments/14-remaining-gaps'
 main = json.loads((s14 / 'main-metrics.json').read_text())
@@ -223,4 +223,20 @@ for doc in [HERE / 'checklist.md', *HERE.glob('segments/*/index.html')]:
         if link.startswith(('https:', 'http:', '#')):
             continue
         assert (doc.parent / link.split('#')[0]).is_file(), (doc, link)
-print('Verified S01–S16: all9 finishing groups locally implemented; footer approved;59 locally resolved findings and4 protected form exceptions;66 responsive observations;34 routing tests; both builds; protected form and mobile unchanged; no signing/deployment.')
+s17 = HERE / 'segments/17-final-visual-release-review'
+final_review = json.loads((s17 / 'review.json').read_text())
+assert final_review['product_code_changed'] is False
+assert {r['id'] for r in final_review['residuals']} == {'WEB-021','WEB-035','WEB-045'}
+assert len(final_review['reviewed_sections']) == 8
+assert all(r['same_pixels_as_retained_reference'] for r in json.loads((s17 / 'reference-pixel-checks.json').read_text()))
+for r in json.loads((s17 / 'main-final-metrics.json').read_text()):
+    assert r['documentWidth'] <= r['width'] and not r['offscreen']
+    assert all(i['loaded'] for i in r['images'])
+assert all(r['all_captured_field_and_button_properties_equal_to_live'] for r in json.loads((s17 / 'form-preservation.json').read_text())['matches'])
+release = json.loads((s17 / 'deployment-blockers.json').read_text())
+assert len(release['blockers']) == 5 and release['remote_mutations'] is False
+assert release['github']['VERCEL_AUTO_DEPLOY'] == 'false'
+assert release['hosted_reads']['project_inspect'] == 'forbidden'
+assert release['deployment'] == release['signing'] == 'deferred'
+assert len([f for f in audit['findings'] if f['status'] == 'resolved_locally']) == 56
+print('Verified S01–S17:3 residual UI findings in one finish group;56 locally resolved and4 protected form exceptions. Fresh Figma references and form match; prior66 responsive observations/34 tests/builds retained. Five release gates recorded; product/mobile unchanged; no signing/deployment.')
